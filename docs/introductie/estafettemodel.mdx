@@ -1,0 +1,57 @@
+---
+title: Estafettemodel
+hide_title: true
+hide_table_of_contents: true
+navigation_order: 4
+pagination_label: Estafettemodel
+description: Overheidsorganisaties dragen elk eigen componenten bij aan het federatieve design system. Het Estafettemodel brengt die bijdragen naar een gedragen standaard.
+keywords:
+  - estafettemodel
+  - federatief
+  - open source
+  - samenwerken
+  - community
+---
+
+import { Paragraph } from "@nl-design-system-community/documentation-components/src/paragraph/paragraph";
+import {
+  RelayModel,
+  RelaySection,
+} from "@nl-design-system-community/documentation-components/src/relay-model/relay-model";
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import helpWanted from "./_estafettemodel/_help-wanted.md?raw";
+import community from "./_estafettemodel/_community.md?raw";
+import candidate from "./_estafettemodel/_candidate.md?raw";
+import hallOfFame from "./_estafettemodel/_hall-of-fame.md?raw";
+
+{/* @license CC0-1.0 */}
+
+# Estafettemodel
+
+<Paragraph purpose="lead">
+  Het Estafettemodel is een door NL Design System ontwikkelde aanpak die samenwerken aan open source makkelijk maakt.
+  Oplossingen die zich in de praktijk bewijzen, groeien hiermee uit tot breed inzetbare bouwblokken voor digitale
+  dienstverlening.
+</Paragraph>
+
+Het kernteam en de community werken samen aan een design system dat voor iedereen werkt. Daarbij is het belangrijk om
+niet steeds opnieuw te beginnen, maar elkaar ook niet te vertragen bij de ontwikkeling van nieuwe applicaties.
+
+<RelayModel>
+  <RelaySection relayLevel="help-wanted" headingLevel={3}>
+    <Markdown omitH1 headingLevel={4} content={helpWanted} />
+  </RelaySection>
+  <RelaySection relayLevel="community" headingLevel={3}>
+    <Markdown omitH1 headingLevel={4} content={community} />
+  </RelaySection>
+  <RelaySection relayLevel="candidate" headingLevel={3}>
+    <Markdown omitH1 headingLevel={4} content={candidate} />
+  </RelaySection>
+  <RelaySection relayLevel="hall-of-fame" headingLevel={3}>
+    <Markdown omitH1 headingLevel={4} content={hallOfFame} />
+  </RelaySection>
+</RelayModel>
+
+## Resultaat
+
+Het resultaat: minder dubbel werk, meer samenwerking tussen verschillende organisaties en digitale diensten die voor gebruikers herkenbaarder, toegankelijker en makkelijker te gebruiken zijn.
