@@ -155,7 +155,7 @@ export {
   ContentSVG,
   DesignerSVG,
   DeveloperSVG,
-  ExamplesSVG,
+  TemplateSVG,
   GuidelineSVG,
   ManagerSVG,
   UserResearchSVG,
