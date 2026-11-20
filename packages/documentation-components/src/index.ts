@@ -167,7 +167,6 @@ export { RichTextEditor } from './components/RichTextEditor.tsx';
 export { SessionTable, type Session } from './components/SessionTable.tsx';
 export { StatusVisual } from './components/StatusVisual.tsx';
 export { Story, type StoryProps } from './components/Story.tsx';
-export { TermsList, type Term } from './components/TermsList.tsx';
 export { TokenIcon, type IconType } from './components/TokenIcon.tsx';
 export { VideoPlayer } from './components/VideoPlayer.tsx';
 
