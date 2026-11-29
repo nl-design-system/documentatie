@@ -65,6 +65,8 @@ import { DesignTokens } from "@nl-design-system-community/documentation-componen
 import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
 import usage from "./_usage.md?raw";
 import tokens from "@nl-design-system-candidate/code-tokens";
+import { TokenGroupTable } from "@nl-design-system-community/documentation-components/src/token-group-table/token-group-table";
+import voorbeeldTokens from "@nl-design-system-unstable/voorbeeld-design-tokens/dist/tokens.json";
 
 export const title = "Code";
 export const issueNumber = 326;
@@ -131,7 +133,9 @@ Gebruik de [Code Block](/code-block) component als de code meerdere regels besla
 
 ## Design tokens
 
-<DesignTokens tokens={tokens} />
+<TokenGroupTable path="nl.code" tokens={voorbeeldTokens}>
+  <DesignTokens tokens={tokens} />
+</TokenGroupTable>
 
 ## Definition of Done
 
