@@ -104,6 +104,14 @@
 .rhc-card {
   /* rhc-card.inline-size */
   inline-size: 100%;
+  padding-block-start: var(--rhc-card-padding-block-start);
+  padding-inline-end: var(--rhc-card-padding-inline-end);
+  padding-inline-start: var(--rhc-card-padding-inline-start);
+
+  .rhc-card__content {
+    padding-block-start: 0;
+    padding-inline: 0;
+  }
 }
 
 .rhc-card__heading:not(:has(a)) {
