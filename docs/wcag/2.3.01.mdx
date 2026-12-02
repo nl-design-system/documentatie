@@ -29,26 +29,27 @@ keywords:
 
 {/* @license CC0-1.0 */}
 
-import { Markdown } from "@site/src/components/Markdown";
-import { WcagHeadingGroup } from "@site/src/components/WcagHeadingGroup";
-import { Guideline } from "@site/src/components/Guideline";
+import { Guideline } from "@nl-design-system-community/documentation-components/src/components/Guideline";
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
-import WCAGFooterInfo from "./_wcag_footer_info.md";
+import disclaimer from "./_wcag-disclaimer.md?raw";
+import wcagFooterInfo from "./_wcag_footer_info.md?raw";
 import Summary from "./summaries/_2.3.1-summary.md";
 
-<WcagHeadingGroup level={1} conformanceLevel="Niveau A">
-  {"WCAG-succescriterium 2.3.1 Drie flitsen of beneden drempelwaarde"}
-</WcagHeadingGroup>
+# Uitleg
 
 <Summary />
 
-Een flits is een snelle wisseling van licht naar donker en terug. Bij mensen met fotosensitieve epilepsie kan zo'n wisseling een epileptische aanval veroorzaken. Flitsend beeld kan ook migraine, duizeligheid en misselijkheid geven. Een aanval kan sneller komen dan iemand de video kan stoppen. Een pauzeknop is dus geen oplossing: de flits mag er niet zijn.
+Een flits is een snelle wisseling van fel licht naar niet fel en weer terug.
 
-Dit geldt voor alles op de pagina. Ook voor een video die je van een andere website insluit, en ook als er naast de flitsende versie een versie zonder flitsen staat.
+Bij mensen met fotosensitieve epilepsie kan zo'n wisseling een epileptische aanval veroorzaken. Flitsend beeld kan ook migraine, duizeligheid en misselijkheid geven. Een aanval kan sneller komen dan iemand de video kan stoppen.
 
-Flitst iets hooguit 3 keer per seconde, dan hoef je niets te meten. Gaat het sneller, dan kijk je naar 2 grenzen. De eerste is de grootte: alle flitsen die tegelijk te zien zijn, beslaan samen niet meer dan een vlak van 341 bij 256 CSS-pixels. De tweede is de kleur: voor verzadigd rood geldt een aparte grens, want mensen zijn gevoeliger voor rode flitsen dan voor andere kleuren. Die grenzen meet je met een tool.
+Flitst iets hooguit 3 keer per seconde, dan hoef je niets te meten. Gaat het sneller, dan kijk je naar 2 grenzen. De eerste is het formaat van het flitsende schermoppervlakte: heel kleine oppervlaktes kunnen acceptabel zijn. De tweede is de kleur: voor verzadigd rood geldt een aparte grens, want mensen zijn gevoeliger voor rode flitsen dan voor andere kleuren.
 
-Er is 1 uitzondering: een fijn, gelijkmatig patroon dat flikkert, zoals beeldruis of een schaakbord met heel kleine vakjes.
+Die grenzen meet je met een tool, want de regels zijn complex. Op andere websites kun je meer lezen over de details.
+
+Een mogelijkheid om de flitsen te voorkomen of te stoppen is geen oplossing. Ook is een alternatief aanbieden niet voldoende, zoals een tekst in plaats van een video met flitsen. Wanneer er een flits is die niet acceptabel is, dan moet de content aangepast of verwijderd worden.
 
 ## Veelgemaakte fouten
 
@@ -58,21 +59,21 @@ In een video volgen lichte en donkere beelden elkaar zo snel op dat het beeld fl
 
 **Hoe te testen:** bekijk de hele video op volledig scherm. Zie je ergens beelden die meer dan 3 keer per seconde wisselen tussen licht en donker? Controleer dat stuk dan met een tool die flitsen meet.
 
-<Guideline appearance="dont" title="Video met overgangen die meer dan 3 keer per seconde flitsen">
-  Een video eindigt met een reeks shots van een halve seconde of korter, afgewisseld met een wit beeld. Het beeld
-  wisselt meer dan 3 keer per seconde tussen licht en donker, over het hele scherm.
-</Guideline>
-
-<Guideline appearance="do" title="Video zonder flitsende overgangen">
-  Dezelfde video eindigt met rustige overgangen. Het beeld wisselt niet meer dan 3 keer per seconde tussen licht en
-  donker.
-</Guideline>
-
 **Wie kan dit oplossen:** de maker van de video past de montage aan. Die haalt de flitsende overgangen weg, of knipt de scènes met snel wisselend licht eruit. Kan een scène niet weg, dan maakt de maker het flitsende deel zo klein dat het onder de grens blijft, of brengt het aantal flitsen terug tot hooguit 3 per seconde. Een contentbeheerder zet de video pas online als die is gecontroleerd.
 
-Dit geldt ook voor een video van een andere partij die je op de pagina insluit. Wisselt de inhoud daarvan, zoals bij een nieuwspagina, dan controleer je elke nieuwe video.
+Dit geldt ook voor een video van een andere partij die je op de pagina publiceert. Wisselt de inhoud daarvan, zoals bij een nieuwspagina, dan controleer je elke nieuwe video.
 
 ## Hoe te testen
+
+In de praktijk is het testen op flitsen erg moeilijk. Sommige flitsen zijn zo duidelijk te herkennen dat het veel mensen zal opvallen. Maar veel flitsen gaan over de acceptabele grens terwijl mensen zich dit niet realiseren.
+
+Er zijn bijna geen [toegangelijkheidsverklaringen](https://www.toegankelijkheidsverklaring.nl/) waar een probleem met flitsen is gevonden. Dat het zo moeilijk is om te testen, is hiervoor gedeeltelijk een verklaring.
+
+Een ideale manier om te testen zou zijn: een schermopname maken van het browservenster terwijl de website gebruikt wordt, er gescrolld wordt, er video's bekeken worden, enzovoorts. Speciale software zou in die opname onacceptabele flitsen kunnen herkennen. Er is nog geen (gratis) software bekend die dit kan.
+
+Er bestaat sterk verouderde software om mee te testen: [<span lang="en">Photosensitive Epilepsy Analysis Tool (PEAT)</span>](https://trace.umd.edu/peat/). PEAT is een tool van het Trace Center om video's en animaties te controleren op flitsen. Deze software werkt alleen op Windows en ondersteunt geen moderne videoformaten zoals HDR.
+
+Weet jij een betere tool? Laat het ons weten!
 
 ### Voor iedereen
 
@@ -85,13 +86,13 @@ Dit geldt ook voor een video van een andere partij die je op de pagina insluit. 
 ### Voor developers
 
 1. Controleer animaties die je zelf maakt met CSS of JavaScript. Laat geen onderdeel meer dan 3 keer per seconde wisselen tussen licht en donker. Een animatie van 1 wisseling heen en terug die korter duurt dan 333 milliseconden en zich herhaalt, flitst al te vaak.
-2. Meet video's en animaties die sneller wisselen met een tool, zoals PEAT van het Trace Center. PEAT staat voor <span lang="en">Photosensitive Epilepsy Analysis Tool</span>. Die tool controleert de algemene flitsgrens en de grens voor rode flitsen.
+2. Meet video's en animaties die sneller wisselen met een tool, zoals PEAT van het Trace Center. Die tool controleert de algemene flitsgrens en de grens voor rode flitsen.
 3. Moet een flitsend deel blijven, controleer dan de grootte. Alle flitsen die tegelijk in beeld zijn, passen samen in een vlak van 341 bij 256 CSS-pixels, gemeten op volledig scherm.
-4. Controleer video's en animaties van andere partijen die je insluit op dezelfde manier als je eigen content.
+4. Controleer video's en animaties van andere partijen die je op je webpagina toont op dezelfde manier als je eigen content.
 
 ## Gerelateerde succescriteria
 
-- [2.2.2 Pauzeren, stoppen, verbergen](/wcag/2.2.2/): gaat over content die knippert of beweegt en die je moet kunnen stoppen. Knippert iets sneller dan 3 keer per seconde, dan telt het als flits en is stoppen niet genoeg.
+- [2.2.2 Pauzeren, stoppen, verbergen](/wcag/2.2.2/): gaat over content die knippert of beweegt en die je moet kunnen stoppen.
 
 ## Gerelateerde NL Design System-richtlijnen
 
@@ -99,7 +100,11 @@ Dit geldt ook voor een video van een andere partij die je op de pagina insluit. 
 
 ## Relevante bronnen
 
-- [<span lang="en">Photosensitive Epilepsy Analysis Tool (PEAT)</span>](https://trace.umd.edu/peat/): gebruik de tool van het Trace Center om video's en animaties te controleren op flitsen (Engels).
+- [<span lang="en">Web accessibility for seizures and physical reactions</span>
+  ](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Seizure_disorders): niet alleen video's en animaties
+  kunnen flitsen veroorzaken, maar ook statische afbeeldingen en patronen. Denk bijvoorbeeld aan een strepenpatroon dat
+  afwisselend zwart en wit is, waar langs gescrolld word. Dit kan ervaren worden als flitsen. Deze zeer uitgebreide
+  pagina van MDN gaat hier dieper op in.
 
 ## Gebruikersonderzoek
 
@@ -108,7 +113,7 @@ Dit geldt ook voor een video van een andere partij die je op de pagina insluit. 
 ## W3C-referenties
 
 - [WCAG 2.2: Succescriterium 2.3.1 Drie flitsen of beneden drempelwaarde](https://www.w3.org/Translations/WCAG22-nl/#three-flashes-or-below-threshold): de officiële Nederlandstalige vertaling van het succescriterium, met de definitie van de flitsgrenzen. Gebruik dit als referentie voor de exacte eisen.
-- [<span lang="en">Understanding SC 2.3.1: Three Flashes or Below Threshold</span>](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html): de W3C-uitleg bij het succescriterium, met de berekening van de grenzen en de technieken om te meten (Engels).
+- [<span lang="en">Understanding SC 2.3.1: Three Flashes or Below Threshold</span>](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html): de W3C-uitleg bij het succescriterium, met de berekening van de grenzen en veel praktische tips en technieken om te meten (Engels).
 - [<span lang="en">Quick Reference 2.3.1 Three Flashes or Below Threshold</span>](https://www.w3.org/WAI/WCAG22/quickref/#three-flashes-or-below-threshold): snelreferentie met technieken (Engels).
 
 <Note>
