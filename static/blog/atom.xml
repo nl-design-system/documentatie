@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <!-- Placeholder for Atom feed, until we restore it with Events information -->
+  <title>NL Design System</title>
+  <link href="https://nldesignsystem.nl/blog/atom.xml" rel="self" />
+  <link href="https://nldesignsystem.nl/" />
+  <id>urn:uuid:5ff7b740-1dd4-45d4-8bac-8464f4a26420</id>
+  <updated>2026-12-03T12:00:00Z</updated>
+</feed>
