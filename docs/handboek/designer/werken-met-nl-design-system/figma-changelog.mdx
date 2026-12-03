@@ -31,6 +31,1057 @@ Wil je meer weten over hoe je deze changelog gebruikt? Bekijk dan de [uitleg ove
 - [Versienummer wijzigen in Figma](https://youtu.be/PPPT6oxIdWo)
 - [Changesets voor designers](https://youtu.be/A68Ntz4qlAE)
 
+## 25.0.0
+
+5 december 2026
+
+### Basis-tokens uitgebreid
+
+Er zijn nieuwe Basis-tokens toegevoegd. Hiermee kun je onder andere een vloeiende schaal gebruiken in je thema. Daarnaast zijn 2 Basis-tokens uitgefaseerd.
+
+De volgende Basis-tokens zijn verwijderd:
+
+- `basis.text.font-family.default`
+- `basis.text.font-weight.default`
+
+De volgende Basis-tokens zijn toegevoegd:
+
+**Font-family**
+
+- `basis.text.font-family.primary`
+- `basis.text.font-family.secondary`
+
+**Font-weight**
+
+- `basis.text.font-weight.normal`
+- `basis.text.font-weight.semi-bold`
+
+**Font-size**
+
+- `basis.text.font-size.min.sm` tot `basis.text.font-size.min.4xl`
+- `basis.text.font-size.max.sm` tot `basis.text.font-size.max.4xl`
+
+**Size**
+
+- `basis.size.min.5xs` tot `basis.size.min.2xl`
+- `basis.size.max.5xs` tot `basis.size.max.2xl`
+
+**Icon-size**
+
+- `basis.icon-size.min.sm` tot `basis.icon-size.min.4xl`
+- `basis.icon-size.max.sm` tot `basis.icon-size.max.4xl`
+
+Wat moet je doen?
+
+- [Bekijk Basis-tokens in de NL Design System - Bibliotheek](https://www.figma.com/design/FqAr99wvrlHxTJYAHkFRQN/NL-Design-System---Bibliotheek?node-id=21501-5391).
+- [Bekijk de video 'Changelog: Basis-tokens uitbreiding'](https://youtu.be/9sjvAQVYYhA) waarin wordt uitgelegd hoe je deze uitbreiding zelf kunt doorvoeren.
+- Hieronder vind je de bijbehorende design tokens als json code.
+
+**json code voor font-size:**
+
+```json
+"font-size": {
+  "sm": {
+    "$type": "fontSizes",
+    "$value": "{basis.text.font-size.min.sm}"
+  },
+  "md": {
+    "$type": "fontSizes",
+    "$value": "{basis.text.font-size.min.md}"
+  },
+  "lg": {
+    "$type": "fontSizes",
+    "$value": "{basis.text.font-size.min.lg}"
+  },
+  "xl": {
+    "$type": "fontSizes",
+    "$value": "{basis.text.font-size.min.xl}"
+  },
+  "2xl": {
+    "$type": "fontSizes",
+    "$value": "{basis.text.font-size.min.2xl}"
+  },
+  "3xl": {
+    "$type": "fontSizes",
+    "$value": "{basis.text.font-size.min.3xl}"
+  },
+  "4xl": {
+    "$type": "fontSizes",
+    "$value": "{basis.text.font-size.min.4xl}"
+  },
+  "min": {
+    "sm": {
+      "$type": "fontSizes",
+      "$value": "0.875rem"
+    },
+    "md": {
+      "$type": "fontSizes",
+      "$value": "1rem"
+    },
+    "lg": {
+      "$type": "fontSizes",
+      "$value": "1.25rem"
+    },
+    "xl": {
+      "$type": "fontSizes",
+      "$value": "1.5rem"
+    },
+    "2xl": {
+      "$type": "fontSizes",
+      "$value": "1.75rem"
+    },
+    "3xl": {
+      "$type": "fontSizes",
+      "$value": "2rem"
+    },
+    "4xl": {
+      "$type": "fontSizes",
+      "$value": "2.5rem"
+    }
+  },
+  "max": {
+    "sm": {
+      "$type": "fontSizes",
+      "$value": "1.09375rem",
+      "$description": "{basis.text.font-size.min.sm} * 1.25"
+    },
+    "md": {
+      "$type": "fontSizes",
+      "$value": "1.25rem",
+      "$description": "{basis.text.font-size.min.md} * 1.25"
+    },
+    "lg": {
+      "$type": "fontSizes",
+      "$value": "1.5625rem",
+      "$description": "{basis.text.font-size.min.lg} * 1.25"
+    },
+    "xl": {
+      "$type": "fontSizes",
+      "$value": "1.875rem",
+      "$description": "{basis.text.font-size.min.xl} * 1.25"
+    },
+    "2xl": {
+      "$type": "fontSizes",
+      "$value": "2.1875rem",
+      "$description": "{basis.text.font-size.min.2xl} * 1.25"
+    },
+    "3xl": {
+      "$type": "fontSizes",
+      "$value": "2.5rem",
+      "$description": "{basis.text.font-size.min.3xl} * 1.25"
+    },
+    "4xl": {
+      "$type": "fontSizes",
+      "$value": "3.125rem",
+      "$description": "{basis.text.font-size.min.4xl} * 1.25"
+    }
+  }
+},
+```
+
+**json code voor space:**
+
+```json
+"space": {
+  "none": {
+    "$type": "dimension",
+    "$value": "0px"
+  },
+  "inline": {
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.2xs}"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.xs}"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.sm}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.md}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.lg}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.xl}"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.2xl}"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.3xl}"
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.4xl}"
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.5xl}"
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.inline.min.6xl}"
+    },
+    "min": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "48px"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "64px"
+      }
+    },
+    "max": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px",
+        "$description": "{basis.space.inline.min.2xs}"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px",
+        "$description": "{basis.space.inline.min.xs}"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "5px",
+        "$description": "{basis.space.inline.min.sm} * 1.25"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "10px",
+        "$description": "{basis.space.inline.min.md} * 1.25"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "15px",
+        "$description": "{basis.space.inline.min.lg} * 1.25"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "{basis.space.inline.min.xl} * 1.25"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "25px",
+        "$description": "{basis.space.inline.min.2xl} * 1.25"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "30px",
+        "$description": "{basis.space.inline.min.3xl} * 1.25"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "40px",
+        "$description": "{basis.space.inline.min.4xl} * 1.25"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "60px",
+        "$description": "{basis.space.inline.min.5xl} * 1.25"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "80px",
+        "$description": "{basis.space.inline.min.6xl} * 1.25"
+      }
+    }
+  },
+  "block": {
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.2xs}"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.xs}"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.sm}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.md}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.lg}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.xl}"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.2xl}"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.3xl}"
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.4xl}"
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.5xl}"
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.block.min.6xl}"
+    },
+    "min": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "48px"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "64px"
+      }
+    },
+    "max": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px",
+        "$description": "{basis.space.block.min.2xs}"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px",
+        "$description": "{basis.space.block.min.xs}"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "5px",
+        "$description": "{basis.space.block.min.sm} * 1.25"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "10px",
+        "$description": "{basis.space.block.min.md} * 1.25"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "15px",
+        "$description": "{basis.space.block.min.lg} * 1.25"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "{basis.space.block.min.xl} * 1.25"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "25px",
+        "$description": "{basis.space.block.min.2xl} * 1.25"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "30px",
+        "$description": "{basis.space.block.min.3xl} * 1.25"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "40px",
+        "$description": "{basis.space.block.min.4xl} * 1.25"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "60px",
+        "$description": "{basis.space.block.min.5xl} * 1.25"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "80px",
+        "$description": "{basis.space.block.min.6xl} * 1.25"
+      }
+    }
+  },
+  "text": {
+    "3xs": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$description": "0.125ch"
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "0.25ch"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "0.5ch"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "6px",
+      "$description": "0.75ch"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "1ch"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "1.5ch"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "14px",
+      "$description": "1.75ch"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "2ch"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "3ch"
+    }
+  },
+  "column": {
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.2xs}"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.xs}"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.sm}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.md}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.lg}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.xl}"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.2xl}"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.3xl}"
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.4xl}"
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.5xl}"
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.column.min.6xl}"
+    },
+    "min": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "64px"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "160px"
+      }
+    },
+    "max": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px",
+        "$description": "{basis.space.column.min.2xs}"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px",
+        "$description": "{basis.space.column.min.xs}"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "5px",
+        "$description": "{basis.space.column.min.sm} * 1.25"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "10px",
+        "$description": "{basis.space.column.min.md} * 1.25"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "15px",
+        "$description": "{basis.space.column.min.lg} * 1.25"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "{basis.space.column.min.xl} * 1.25"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "25px",
+        "$description": "{basis.space.column.min.2xl} * 1.25"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "30px",
+        "$description": "{basis.space.column.min.3xl} * 1.25"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "40px",
+        "$description": "{basis.space.column.min.4xl} * 1.25"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "80px",
+        "$description": "{basis.space.column.min.5xl} * 1.25"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "200px",
+        "$description": "{basis.space.column.min.6xl} * 1.25"
+      }
+    }
+  },
+  "row": {
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.2xs}"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.xs}"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.sm}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.md}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.lg}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.xl}"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.2xl}"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.3xl}"
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.4xl}"
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.5xl}"
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{basis.space.row.min.6xl}"
+    },
+    "min": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "64px"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "160px"
+      }
+    },
+    "max": {
+      "2xs": {
+        "$type": "dimension",
+        "$value": "1px",
+        "$description": "{basis.space.row.min.2xs}"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "2px",
+        "$description": "{basis.space.row.min.xs}"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "5px",
+        "$description": "{basis.space.row.min.sm} * 1.25"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "10px",
+        "$description": "{basis.space.row.min.md} * 1.25"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "15px",
+        "$description": "{basis.space.row.min.lg} * 1.25"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "{basis.space.row.min.xl} * 1.25"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "25px",
+        "$description": "{basis.space.row.min.2xl} * 1.25"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "30px",
+        "$description": "{basis.space.row.min.3xl} * 1.25"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "40px",
+        "$description": "{basis.space.row.min.4xl} * 1.25"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "80px",
+        "$description": "{basis.space.row.min.5xl} * 1.25"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "200px",
+        "$description": "{basis.space.row.min.6xl} * 1.25"
+      }
+    }
+  }
+},
+```
+
+**json code voor icon-size:**
+
+```json
+"icon": {
+  "sm": {
+    "$type": "dimension",
+    "$value": "{basis.size.icon.min.sm}"
+  },
+  "md": {
+    "$type": "dimension",
+    "$value": "{basis.size.icon.min.md}"
+  },
+  "lg": {
+    "$type": "dimension",
+    "$value": "{basis.size.icon.min.lg}"
+  },
+  "xl": {
+    "$type": "dimension",
+    "$value": "{basis.size.icon.min.xl}"
+  },
+  "2xl": {
+    "$type": "dimension",
+    "$value": "{basis.size.icon.min.2xl}"
+  },
+  "3xl": {
+    "$type": "dimension",
+    "$value": "{basis.size.icon.min.3xl}"
+  },
+  "4xl": {
+    "$type": "dimension",
+    "$value": "{basis.size.icon.min.4xl}"
+  },
+  "min": {
+    "sm": {
+      "$type": "dimension",
+      "$value": "1.3125rem",
+      "$description": "{basis.text.font-size.min.sm} * {basis.text.line-height.sm}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "1.5rem",
+      "$description": "{basis.text.font-size.min.md} * {basis.text.line-height.md}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "1.5625rem",
+      "$description": "{basis.text.font-size.min.lg} * {basis.text.line-height.lg}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "1.875rem",
+      "$description": "{basis.text.font-size.min.xl} * {basis.text.line-height.xl}"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "2.1875rem",
+      "$description": "{basis.text.font-size.min.2xl} * {basis.text.line-height.2xl}"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "2.5rem",
+      "$description": "{basis.text.font-size.min.3xl} * {basis.text.line-height.3xl}"
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "3.125rem",
+      "$description": "{basis.text.font-size.min.4xl} * {basis.text.line-height.4xl}"
+    }
+  },
+  "max": {
+    "sm": {
+      "$type": "dimension",
+      "$value": "1.640625rem",
+      "$description": "{basis.text.font-size.max.sm} * {basis.text.line-height.sm}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "1.875rem",
+      "$description": "{basis.text.font-size.max.md} * {basis.text.line-height.md}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "1.953125rem",
+      "$description": "{basis.text.font-size.max.lg} * {basis.text.line-height.lg}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "2.34375rem",
+      "$description": "{basis.text.font-size.max.xl} * {basis.text.line-height.xl}"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "2.734375rem",
+      "$description": "{basis.text.font-size.max.2xl} * {basis.text.line-height.2xl}"
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "3.125rem",
+      "$description": "{basis.text.font-size.max.3xl} * {basis.text.line-height.3xl}"
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "3.90625rem",
+      "$description": "{basis.text.font-size.max.4xl} * {basis.text.line-height.4xl}"
+    }
+  }
+}
+```
+
+**json code voor size:**
+
+```json
+"size": {
+  "5xs": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.5xs}"
+  },
+  "4xs": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.4xs}"
+  },
+  "3xs": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.3xs}"
+  },
+  "2xs": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.2xs}"
+  },
+  "xs": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.xs}"
+  },
+  "sm": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.sm}"
+  },
+  "md": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.md}"
+  },
+  "lg": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.lg}"
+  },
+  "xl": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.xl}"
+  },
+  "2xl": {
+    "$type": "dimension",
+    "$value": "{basis.size.min.2xl}"
+  },
+  "min": {
+    "5xs": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "4xs": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "3xs": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "96px"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "160px"
+    }
+  },
+  "max": {
+    "5xs": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "{basis.size.min.5xs}"
+    },
+    "4xs": {
+      "$type": "dimension",
+      "$value": "5px",
+      "$description": "{basis.size.min.4xs} * 1.25"
+    },
+    "3xs": {
+      "$type": "dimension",
+      "$value": "10px",
+      "$description": "{basis.size.min.3xs} * 1.25"
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "{basis.size.min.2xs} * 1.25"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "30px",
+      "$description": "{basis.size.min.xs} * 1.25"
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "40px",
+      "$description": "{basis.size.min.sm} * 1.25"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "60px",
+      "$description": "{basis.size.min.md} * 1.25"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "80px",
+      "$description": "{basis.size.min.lg} * 1.25"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "120px",
+      "$description": "{basis.size.min.xl} * 1.25"
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "200px",
+      "$description": "{basis.size.min.2xl} * 1.25"
+    }
+  },
+```
+
 ## 24.1.0
 
 13 november 2026
