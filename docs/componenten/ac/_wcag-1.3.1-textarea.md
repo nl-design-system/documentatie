@@ -13,7 +13,7 @@ Koppel alle zichtbare instructies en foutmeldingen ook aan de Text Area met het 
 <p><label for="message">Je bericht</label></p>
 <p id="message-description">Wat is je vraag, opmerking of klacht?</p>
 <p id="message-error">Invoerfout: Het veld Je bericht is niet ingevuld. Vul hier iets in.</p>
-<textarea id="message" aria-describedby="message-description message-error"></textarea>
+<p><textarea id="message" aria-describedby="message-description message-error"></textarea></p>
 ```
 
 NL Design System richtlijnen:
