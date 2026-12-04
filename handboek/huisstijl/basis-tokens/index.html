@@ -9,13 +9,13 @@
 <li class="ams-unordered-list__item">Prefix (basis)</li>
 <li class="ams-unordered-list__item">Groep (optioneel, bijvoorbeeld text of space)</li>
 <li class="ams-unordered-list__item">Eigenschap (bijvoorbeeld font-family, font-size of border-width)</li>
-<li class="ams-unordered-list__item">Optie (bijvoorbeeld default, bold, sm, md of lg)</li>
+<li class="ams-unordered-list__item">Optie (bijvoorbeeld primary, bold, sm, md of lg)</li>
 </ul>
 <p class="nl-paragraph">Dat resulteert in naamgeving zoals:</p>
 <ul class="ams-unordered-list" role="list">
-<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.default</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.primary</code></li>
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.monospace</code></li>
-<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-weight.default</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-weight.normal</code></li>
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-weight.bold</code></li>
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.md</code></li>
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.lg</code></li>
@@ -40,10 +40,10 @@
 <p class="nl-paragraph">Omdat we uiteenlopende huisstijlen willen ondersteunen, is de set basis-tokens ruim opgezet. Maar als je een eenvoudig thema hebt, is het mogelijk om basis-tokens onderling naar elkaar te laten verwijzen. Dit gebeurt bijvoorbeeld ook bij het <a href="/handboek/huisstijl/themas/start-thema/" class="nl-link">Start-thema</a>.</p>
 <h4 class="nl-heading nl-heading--level-4" id="voorbeeld-a">Voorbeeld A</h4>
 <ul class="ams-unordered-list" role="list">
-<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.default</code> heeft als waarde <code class="nl-code" dir="ltr" translate="no">IBM Plex Sans, sans-serif</code>.</li>
-<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.heading.font-family</code> heeft als waarde <code class="nl-code" dir="ltr" translate="no">{basis.text.font-family.default}</code>.</li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.primary</code> heeft als waarde <code class="nl-code" dir="ltr" translate="no">IBM Plex Sans, sans-serif</code>.</li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.heading.font-family</code> heeft als waarde <code class="nl-code" dir="ltr" translate="no">{basis.text.font-family.primary}</code>.</li>
 </ul>
-<p class="nl-paragraph">Gebruikt jouw organisatie één lettertype voor zowel tekst als koppen? Dan hoef je enkel de waarde van <code class="nl-code" dir="ltr" translate="no">basis.text.font-family.default</code> aan te passen.</p>
+<p class="nl-paragraph">Gebruikt jouw organisatie één lettertype voor zowel tekst als koppen? Dan hoef je enkel de waarde van <code class="nl-code" dir="ltr" translate="no">basis.text.font-family.primary</code> aan te passen.</p>
 <p class="nl-paragraph">Wil je koppen een ander lettertype geven? Dan pas je <code class="nl-code" dir="ltr" translate="no">basis.heading.font-family</code> afzonderlijk aan.</p>
 <p class="nl-paragraph"><img src="https://raw.githubusercontent.com/nl-design-system/documentatie/assets/img_basis-tokens_voorbeeld-a.png" alt="De afbeelding toont 2 voorbeelden. Links wordt voor tekst en headings hetzelfde lettertype gebruikt. Rechts wordt voor de headings een ander lettertype gebruikt." class="utrecht-img utrecht-img--scale-down" loading="lazy"></p>
 <h4 class="nl-heading nl-heading--level-4" id="voorbeeld-b">Voorbeeld B</h4>
@@ -65,30 +65,40 @@
 </ul>
 <h3 class="nl-heading nl-heading--level-3" id="lettertype">Lettertype</h3>
 <!-- @license CC0-1.0 -->
-<p class="nl-paragraph">Er zijn twee basis-tokens beschikbaar voor lettertype: het standaard-lettertype en een lettertype waarmee code goed leesbaar is.</p>
+<p class="nl-paragraph">Er zijn drie basis-tokens beschikbaar voor lettertype: een primair lettertype, een secundair lettertype en een lettertype voor code.</p>
 <ul class="ams-unordered-list" role="list">
-<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.default</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.primary</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.secondary</code></li>
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-family.monospace</code></li>
 </ul>
-<h4 class="nl-heading nl-heading--level-4" id="default">Default</h4>
+<h4 class="nl-heading nl-heading--level-4" id="primary">Primary</h4>
 <!-- @license CC0-1.0 -->
-<p class="nl-paragraph">Standaard lettertype voor tekst.</p>
+<p class="nl-paragraph">Het primaire lettertype van de huisstijl. Gebruik dit als uitgangspunt voor reguliere tekst.</p>
+<h4 class="nl-heading nl-heading--level-4" id="secondary">Secondary</h4>
+<!-- @license CC0-1.0 -->
+<p class="nl-paragraph">Een aanvullend lettertype van de huisstijl. Bijvoorbeeld voor koppen die een ander lettertype gebruiken dan reguliere tekst.</p>
+<p class="nl-paragraph">Gebruikt jouw organisatie één lettertype? Dan kun je secondary naar primary laten verwijzen.</p>
 <h4 class="nl-heading nl-heading--level-4" id="monospace">Monospace</h4>
 <!-- @license CC0-1.0 -->
 <p class="nl-paragraph">Voor tekst die als code wordt weergegeven.</p>
 <h3 class="nl-heading nl-heading--level-3" id="lettergewicht">Lettergewicht</h3>
 <!-- @license CC0-1.0 -->
-<p class="nl-paragraph">Er zijn twee basis-tokens beschikbaar om lettergewicht te bepalen: het standaard gewicht en een gewicht om tekst vetgedrukt te maken.</p>
+<p class="nl-paragraph">Er zijn drie basis-tokens beschikbaar om lettergewicht te bepalen.</p>
 <ul class="ams-unordered-list" role="list">
-<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-weight.default</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-weight.normal</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-weight.semi-bold</code></li>
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-weight.bold</code></li>
 </ul>
-<h4 class="nl-heading nl-heading--level-4" id="default-1">Default</h4>
+<h4 class="nl-heading nl-heading--level-4" id="normal">Normal</h4>
 <!-- @license CC0-1.0 -->
-<p class="nl-paragraph">Standaard gewicht voor reguliere tekst.</p>
+<p class="nl-paragraph">Gewicht voor reguliere tekst.</p>
+<h4 class="nl-heading nl-heading--level-4" id="semi-bold">Semi-bold</h4>
+<!-- @license CC0-1.0 -->
+<p class="nl-paragraph">Gewicht tussen normal en bold. Bijvoorbeeld voor tekst die iets meer nadruk nodig heeft.</p>
 <h4 class="nl-heading nl-heading--level-4" id="bold">Bold</h4>
 <!-- @license CC0-1.0 -->
 <p class="nl-paragraph">Gewicht voor vetgedrukte tekst.</p>
+<div class="utrecht-note utrecht-note--success"><strong class="ma-strong">Tip</strong><p class="nl-paragraph">Kies gewichten die het gebruikte lettertype ondersteunt. Heeft jouw lettertype geen afzonderlijk semi-bold gewicht? Dan kun je semi-bold naar een ander passend gewicht laten verwijzen.</p></div>
 <h3 class="nl-heading nl-heading--level-3" id="lettergrootte">Lettergrootte</h3>
 <!-- @license CC0-1.0 -->
 <p class="nl-paragraph">Er zijn zeven basis-tokens beschikbaar om lettergrootte te bepalen.</p>
@@ -101,6 +111,16 @@
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.3xl</code></li>
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.4xl</code></li>
 </ul>
+<h3 class="nl-heading nl-heading--level-3" id="minimale-en-maximale-lettergrootte">Minimale en maximale lettergrootte</h3>
+<p class="nl-paragraph">Voor elke maat zijn ook basis-tokens met ‘min’ en ‘max’ beschikbaar. Bijvoorbeeld:</p>
+<ul class="ams-unordered-list" role="list">
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.min.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.max.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.min.md</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.text.font-size.max.md</code></li>
+<li class="ams-unordered-list__item">etcetera</li>
+</ul>
+<p class="nl-paragraph">Hiermee leg je per maat de onder- en bovengrens vast waartussen de lettergrootte vloeiend kan schalen.</p>
 <div class="utrecht-note utrecht-note--success"><strong class="ma-strong">Tip</strong><p class="nl-paragraph">Bij het <a href="/handboek/huisstijl/themas/start-thema/" class="nl-link">Start-thema</a> zijn de waarden van deze tokens in <code class="nl-code" dir="ltr" translate="no">rem</code> genoteerd zodat tekst automatisch schaalt als men behoefte heeft aan grotere of kleinere letters.</p></div>
 <h3 class="nl-heading nl-heading--level-3" id="regelhoogte">Regelhoogte</h3>
 <!-- @license CC0-1.0 -->
@@ -152,7 +172,7 @@
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">selected</code></li>
 </ul>
 <p class="nl-paragraph"><img src="https://raw.githubusercontent.com/nl-design-system/documentatie/assets/img_basis-tokens_kleur-as-1.png" alt="De afbeelding toont as 1, enkele termen verticaal uitgelijnd. Horizontaal zijn de termen van as 2 niet goed zichtbaar." class="utrecht-img utrecht-img--scale-down" loading="lazy"></p>
-<h4 class="nl-heading nl-heading--level-4" id="default-2">Default</h4>
+<h4 class="nl-heading nl-heading--level-4" id="default">Default</h4>
 <!-- @license CC0-1.0 -->
 <p class="nl-paragraph">Voor het aanbrengen van structuur.</p>
 <p class="nl-paragraph">Bijvoorbeeld bij componenten zoals <a href="/paragraph/" class="nl-link">Paragraph</a>, <a href="/heading/" class="nl-link">Heading</a> of <a href="/table/" class="nl-link">Table</a>.</p>
@@ -384,7 +404,16 @@
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.space.text.lg</code></li>
 <li class="ams-unordered-list__item">etcetera</li>
 </ul>
-<div class="utrecht-note utrecht-note--success"><strong class="ma-strong">Tip</strong><p class="nl-paragraph">Er zijn ook tokens voor ruimte beschikbaar met de termen <code class="nl-code" dir="ltr" translate="no">min</code> en <code class="nl-code" dir="ltr" translate="no">max</code>. Hiermee bereiden we ons voor op de mogelijkheid om ruimte vloeiend te laten groeien afhankelijk van de grootte van een scherm.</p></div>
+<h3 class="nl-heading nl-heading--level-3" id="minimale-en-maximale-ruimte">Minimale en maximale ruimte</h3>
+<p class="nl-paragraph">Voor Block, Inline, Row en Column zijn ook basis-tokens met ‘min’ en ‘max’ beschikbaar. Bijvoorbeeld:</p>
+<ul class="ams-unordered-list" role="list">
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.min.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.max.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.min.md</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.max.md</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">etcetera</code></li>
+</ul>
+<p class="nl-paragraph">Hiermee leg je per maat de onder- en bovengrens vast waartussen de ruimte vloeiend kan schalen.</p>
 <h2 class="nl-heading nl-heading--level-2" id="basis-tokens-voor-afmeting">Basis-tokens voor afmeting</h2>
 <p class="nl-paragraph">Wil je componenten een specifieke afmeting (<code class="nl-code" dir="ltr" translate="no">size</code>) geven? Ook daar zijn basis-tokens voor beschikbaar. En ook hier wordt gebruikgemaakt van t-shirt sizing.</p>
 <ul class="ams-unordered-list" role="list">
@@ -393,6 +422,16 @@
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.lg</code></li>
 <li class="ams-unordered-list__item">etcetera</li>
 </ul>
+<h3 class="nl-heading nl-heading--level-3" id="minimale-en-maximale-afmeting">Minimale en maximale afmeting</h3>
+<p class="nl-paragraph">Voor elke maat zijn ook basis-tokens met ‘min’ en ‘max’ beschikbaar. Bijvoorbeeld:</p>
+<ul class="ams-unordered-list" role="list">
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.min.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.max.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.min.md</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.max.md</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">etcetera</code></li>
+</ul>
+<p class="nl-paragraph">Hiermee leg je per maat de onder- en bovengrens vast waartussen een afmeting vloeiend kan schalen.</p>
 <h3 class="nl-heading nl-heading--level-3" id="afmeting-van-iconen">Afmeting van iconen</h3>
 <p class="nl-paragraph">Voor het formaat van iconen is een specifieke set basis-tokens beschikbaar:</p>
 <ul class="ams-unordered-list" role="list">
@@ -401,6 +440,16 @@
 <li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.icon.lg</code></li>
 <li class="ams-unordered-list__item">etcetera</li>
 </ul>
+<h3 class="nl-heading nl-heading--level-3" id="minimale-en-maximale-afmeting-1">Minimale en maximale afmeting</h3>
+<p class="nl-paragraph">Voor elke maat zijn ook basis-tokens met ‘min’ en ‘max’ beschikbaar. Bijvoorbeeld:</p>
+<ul class="ams-unordered-list" role="list">
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.icon.min.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.icon.max.sm</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.icon.min.md</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">basis.size.icon.max.md</code></li>
+<li class="ams-unordered-list__item"><code class="nl-code" dir="ltr" translate="no">etcetera</code></li>
+</ul>
+<p class="nl-paragraph">Hiermee leg je per maat de onder- en bovengrens vast waartussen het icoonformaat vloeiend kan schalen.</p>
 <div class="utrecht-note utrecht-note--success"><strong class="ma-strong">Tip</strong><p class="nl-paragraph">Het aantal basis-tokens voor icoonformaten komt overeen met het aantal basis-tokens voor lettergrootte en regelhoogte. Hierdoor kun je iconen eenvoudig afstemmen op de tekst die ernaast staat. Voor het <a href="/handboek/huisstijl/themas/start-thema/" class="nl-link">Start-thema</a> is de relatie tussen deze tokens als volgt vastgelegd:</p><p class="nl-paragraph"><code class="nl-code" dir="ltr" translate="no">font-size</code> × <code class="nl-code" dir="ltr" translate="no">line-height</code> = formaat van icoon</p><p class="nl-paragraph">De waarde is vastgelegd in <code class="nl-code" dir="ltr" translate="no">rem</code>. Hierdoor schaalt een icoon mee wanneer men behoefte heeft aan grotere letters.</p></div>
 <h3 class="nl-heading nl-heading--level-3" id="afmeting-van-interactieve-componenten">Afmeting van interactieve componenten</h3>
 <p class="nl-paragraph">Interactieve elementen zoals knoppen en links hebben baat bij een minimale afmeting. Dit maakt ze beter bruikbaar, vooral voor mensen met motorische beperkingen of bij gebruik van touchscreens.</p>
