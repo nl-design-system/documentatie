@@ -23,4 +23,4 @@ textarea {
 Gebruik daarnaast in CSS geen:
 
 - `resize: none`. Hiermee verdwijnt de resize handle, waardoor bezoekers het tekstveld niet meer zelf groter kunnen maken. Met een vergrootbaar veld hoeven bezoekers niet te scrollen om langere teksten na te lezen en te controleren.
-- `min-inline-size`. Bij hogere zoomniveaus past de Text Area hierdoor mogelijk niet meer op de pagina, waardoor een horizontale scrollbar ontstaat.
+- `min-inline-size` met grote afmetingen . Bij hogere zoomniveaus past de Text Area hierdoor mogelijk niet meer op de pagina, waardoor een horizontale scrollbar ontstaat.
