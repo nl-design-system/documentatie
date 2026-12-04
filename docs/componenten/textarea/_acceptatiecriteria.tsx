@@ -2,7 +2,6 @@ import Wcag258 from '@nl-design-system-unstable/documentation//componenten/ac/_w
 import Wcag131Required from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.3.1-textarea-required.md';
 import Wcag131 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.3.1-textarea.md';
 import Wcag132 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.3.2-textarea.md';
-import Wcag135 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.3.5-textarea.md';
 import Wcag141 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.1-textarea.md';
 import Wcag1410 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.10-textarea.md';
 import Wcag1411 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.11-textarea.md';
@@ -46,13 +45,6 @@ export const usage = [
     status: '',
     tags: ['developer', 'designer', 'contentmaker'],
     title: 'Instructies bij de Text Area staan op een logische plek.',
-  },
-  {
-    component: Wcag135,
-    sc: '1.3.5',
-    status: '',
-    tags: ['developer'],
-    title: 'Een Text Area die om persoonlijke gegevens vraagt heeft het juiste autocomplete-attribuut.',
   },
   {
     component: Wcag141,
@@ -179,13 +171,6 @@ export const usage = [
 ];
 
 export const component = [
-  {
-    component: Wcag135,
-    sc: '1.3.5',
-    status: '',
-    tags: ['developer'],
-    title: 'Het is mogelijk om autocomplete in te stellen bij de Text Area.',
-  },
   {
     component: Wcag1412,
     sc: '1.4.12',
