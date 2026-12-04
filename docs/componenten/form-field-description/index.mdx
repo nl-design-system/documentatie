@@ -56,6 +56,8 @@ import usage from "./\_usage.md?raw";
 import { DesignTokens } from "@nl-design-system-community/documentation-components/src/components/DesignTokens";
 
 import tokens from "@nl-design-system-candidate/form-field-description-tokens";
+import { TokenGroupTable } from "@nl-design-system-community/documentation-components/src/token-group-table/token-group-table";
+import voorbeeldTokens from "@nl-design-system-unstable/voorbeeld-design-tokens/dist/tokens.json";
 
 export const title = "Form Field Description";
 export const issueNumber = 174;
@@ -118,7 +120,9 @@ export const component = componentProgress.find((item) => item.number === issueN
 
 ## Design tokens
 
-<DesignTokens tokens={tokens} />
+<TokenGroupTable path="nl.form-field-description" tokens={voorbeeldTokens}>
+  <DesignTokens tokens={tokens} />
+</TokenGroupTable>
 
 ## Definition of Done
 
