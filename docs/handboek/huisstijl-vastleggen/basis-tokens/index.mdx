@@ -38,11 +38,13 @@ import BasisSpaceColumnIntro from "./_basis-space-column-intro.md";
 import BasisSpaceTextIntro from "./_basis-space-text-intro.md";
 
 import BasisTextFontFamilyIntro from "./_basis-text-font-family-intro.md";
-import BasisTextFontFamilyDefaultIntro from "./_basis-text-font-family-default-intro.md";
+import BasisTextFontFamilyPrimaryIntro from "./_basis-text-font-family-primary-intro.md";
+import BasisTextFontFamilySecondaryIntro from "./_basis-text-font-family-secondary-intro.md";
 import BasisTextFontFamilyMonospaceIntro from "./_basis-text-font-family-monospace-intro.md";
 import BasisTextFontSizeIntro from "./_basis-text-font-size-intro.md";
 import BasisTextFontWeightIntro from "./_basis-text-font-weight-intro.md";
-import BasisTextFontWeightDefaultIntro from "./_basis-text-font-weight-default-intro.md";
+import BasisTextFontWeightNormalIntro from "./_basis-text-font-weight-normal-intro.md";
+import BasisTextFontWeightSemiBoldIntro from "./_basis-text-font-weight-semi-bold-intro.md";
 import BasisTextFontWeightBoldIntro from "./_basis-text-font-weight-bold-intro.md";
 import BasisTextLineHeightIntro from "./_basis-text-line-height-intro.md";
 import BasisHeadingIntro from "./_basis-heading-intro.md";
@@ -86,13 +88,13 @@ De basis-tokens zijn voorzien van duidelijke, voorspelbare namen. Die naamgeving
 - Prefix (basis)
 - Groep (optioneel, bijvoorbeeld text of space)
 - Eigenschap (bijvoorbeeld font-family, font-size of border-width)
-- Optie (bijvoorbeeld default, bold, sm, md of lg)
+- Optie (bijvoorbeeld primary, bold, sm, md of lg)
 
 Dat resulteert in naamgeving zoals:
 
-- `basis.text.font-family.default`
+- `basis.text.font-family.primary`
 - `basis.text.font-family.monospace`
-- `basis.text.font-weight.default`
+- `basis.text.font-weight.normal`
 - `basis.text.font-weight.bold`
 - `basis.text.font-size.md`
 - `basis.text.font-size.lg`
@@ -119,10 +121,10 @@ Omdat we uiteenlopende huisstijlen willen ondersteunen, is de set basis-tokens r
 
 #### Voorbeeld A
 
-- `basis.text.font-family.default` heeft als waarde `IBM Plex Sans, sans-serif`.
-- `basis.heading.font-family` heeft als waarde `{basis.text.font-family.default}`.
+- `basis.text.font-family.primary` heeft als waarde `IBM Plex Sans, sans-serif`.
+- `basis.heading.font-family` heeft als waarde `{basis.text.font-family.primary}`.
 
-Gebruikt jouw organisatie één lettertype voor zowel tekst als koppen? Dan hoef je enkel de waarde van `basis.text.font-family.default` aan te passen.
+Gebruikt jouw organisatie één lettertype voor zowel tekst als koppen? Dan hoef je enkel de waarde van `basis.text.font-family.primary` aan te passen.
 
 Wil je koppen een ander lettertype geven? Dan pas je `basis.heading.font-family` afzonderlijk aan.
 
@@ -153,12 +155,19 @@ Voor typografie zijn er basis-tokens beschikbaar voor het instellen van:
 
 <BasisTextFontFamilyIntro />
 
-- `basis.text.font-family.default`
+- `basis.text.font-family.primary`
+- `basis.text.font-family.secondary`
 - `basis.text.font-family.monospace`
 
-#### Default
+#### Primary
 
-<BasisTextFontFamilyDefaultIntro />
+<BasisTextFontFamilyPrimaryIntro />
+
+#### Secondary
+
+<BasisTextFontFamilySecondaryIntro />
+
+Gebruikt jouw organisatie één lettertype? Dan kun je secondary naar primary laten verwijzen.
 
 #### Monospace
 
@@ -168,16 +177,27 @@ Voor typografie zijn er basis-tokens beschikbaar voor het instellen van:
 
 <BasisTextFontWeightIntro />
 
-- `basis.text.font-weight.default`
+- `basis.text.font-weight.normal`
+- `basis.text.font-weight.semi-bold`
 - `basis.text.font-weight.bold`
 
-#### Default
+#### Normal
 
-<BasisTextFontWeightDefaultIntro />
+<BasisTextFontWeightNormalIntro />
+
+#### Semi-bold
+
+<BasisTextFontWeightSemiBoldIntro />
 
 #### Bold
 
 <BasisTextFontWeightBoldIntro />
+
+:::tip[Tip]
+
+Kies gewichten die het gebruikte lettertype ondersteunt. Heeft jouw lettertype geen afzonderlijk semi-bold gewicht? Dan kun je semi-bold naar een ander passend gewicht laten verwijzen.
+
+:::
 
 ### Lettergrootte
 
@@ -190,6 +210,18 @@ Voor typografie zijn er basis-tokens beschikbaar voor het instellen van:
 - `basis.text.font-size.2xl`
 - `basis.text.font-size.3xl`
 - `basis.text.font-size.4xl`
+
+### Minimale en maximale lettergrootte
+
+Voor elke maat zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
+
+- `basis.text.font-size.min.sm`
+- `basis.text.font-size.max.sm`
+- `basis.text.font-size.min.md`
+- `basis.text.font-size.max.md`
+- etcetera
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen de lettergrootte vloeiend kan schalen.
 
 :::tip[Tip]
 
@@ -571,11 +603,17 @@ Dit zorgt voor tokens met termen zoals `inline`, `block`, `text`, `column` en `r
 - `basis.space.text.lg`
 - etcetera
 
-:::tip[Tip]
+### Minimale en maximale ruimte
 
-Er zijn ook tokens voor ruimte beschikbaar met de termen `min` en `max`. Hiermee bereiden we ons voor op de mogelijkheid om ruimte vloeiend te laten groeien afhankelijk van de grootte van een scherm.
+Voor Block, Inline, Row en Column zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
 
-:::
+- `basis.size.min.sm`
+- `basis.size.max.sm`
+- `basis.size.min.md`
+- `basis.size.max.md`
+- `etcetera`
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen de ruimte vloeiend kan schalen.
 
 ## Basis-tokens voor afmeting
 
@@ -586,6 +624,18 @@ Wil je componenten een specifieke afmeting (`size`) geven? Ook daar zijn basis-t
 - `basis.size.lg`
 - etcetera
 
+### Minimale en maximale afmeting
+
+Voor elke maat zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
+
+- `basis.size.min.sm`
+- `basis.size.max.sm`
+- `basis.size.min.md`
+- `basis.size.max.md`
+- `etcetera`
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen een afmeting vloeiend kan schalen.
+
 ### Afmeting van iconen
 
 Voor het formaat van iconen is een specifieke set basis-tokens beschikbaar:
@@ -594,6 +644,18 @@ Voor het formaat van iconen is een specifieke set basis-tokens beschikbaar:
 - `basis.size.icon.md`
 - `basis.size.icon.lg`
 - etcetera
+
+### Minimale en maximale afmeting
+
+Voor elke maat zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
+
+- `basis.size.icon.min.sm`
+- `basis.size.icon.max.sm`
+- `basis.size.icon.min.md`
+- `basis.size.icon.max.md`
+- `etcetera`
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen het icoonformaat vloeiend kan schalen.
 
 :::tip[Tip]
 
