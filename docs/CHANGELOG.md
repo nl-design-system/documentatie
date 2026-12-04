@@ -1,5 +1,16 @@
 # @nl-design-system-unstable/documentation
 
+## 2.3.0
+
+### Minor Changes
+
+- 7668289: Toevoegen acceptatiecriteria voor toegankelijkheid voor Text Area.
+
+### Patch Changes
+
+- Updated dependencies [97a0207]
+  - @nl-design-system-community/documentation-components@2.1.0
+
 ## 2.2.1
 
 ### Patch Changes
