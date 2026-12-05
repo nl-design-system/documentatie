@@ -117,7 +117,7 @@
     "@utrecht/unordered-list-css": "3.1.1",
     "clsx": "2.1.1",
     "color": "5.0.3",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "es-toolkit": "1.45.1",
     "prettier": "3.8.1",
     "prism-react-renderer": "2.4.1",
