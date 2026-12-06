@@ -89,53 +89,48 @@ export const Implementations = ({ component, headingLevel }: ComponentPageSectio
           );
 
           return (
-            <Card
-              key={project.title}
-              heading={project.title.replace(/^Community/i, '')}
-              headingLevel={headingLevel}
-              description={
-                <div className="ma-flow">
-                  <Paragraph>
-                    <ComponentProgress
-                      checked={project.progress.value}
-                      unchecked={project.progress.max - project.progress.value}
+            <Card key={project.title} heading={project.title.replace(/^Community/i, '')} headingLevel={headingLevel}>
+              <div className="ma-flow">
+                <Paragraph>
+                  <ComponentProgress
+                    checked={project.progress.value}
+                    unchecked={project.progress.max - project.progress.value}
+                  />
+                  {project.progress.value} van {project.progress.max} stappen gedocumenteerd op het{' '}
+                  <Link href={project.url}>{project.title} projectbord</Link>
+                </Paragraph>
+                <div>
+                  {(links.length > 0 || frameworks.length > 0) && (
+                    <Heading level={Math.min(headingLevel + 1, 6) as HeadingProps['level']}>Snel aan de slag</Heading>
+                  )}
+                  {links.length > 0 && (
+                    <LinkList
+                      links={links.flatMap((item) => {
+                        const url = urlMap.get(item.name);
+                        return url
+                          ? [{ children: url.desciption, href: item.value, icon: <BrandIcon brand={url.brand} /> }]
+                          : [];
+                      })}
                     />
-                    {project.progress.value} van {project.progress.max} stappen gedocumenteerd op het{' '}
-                    <Link href={project.url}>{project.title} projectbord</Link>
-                  </Paragraph>
-                  <div>
-                    {(links.length > 0 || frameworks.length > 0) && (
-                      <Heading level={Math.min(headingLevel + 1, 6) as HeadingProps['level']}>Snel aan de slag</Heading>
-                    )}
-                    {links.length > 0 && (
-                      <LinkList
-                        links={links.flatMap((item) => {
-                          const url = urlMap.get(item.name);
-                          return url
-                            ? [{ children: url.desciption, href: item.value, icon: <BrandIcon brand={url.brand} /> }]
-                            : [];
-                        })}
-                      />
-                    )}
-                  </div>
-                  {frameworks.length > 0 &&
-                    frameworks.map(({ frameworkName, tasks }) => (
-                      <section key={frameworkName}>
-                        <Heading level={Math.min(headingLevel + 2, 6) as HeadingProps['level']}>
-                          {alias} in {frameworkName}
-                        </Heading>
-                        <LinkList
-                          links={tasks.map((frameworkTask) => ({
-                            children: frameworkTask.description,
-                            href: frameworkTask.value,
-                            icon: <BrandIcon brand={frameworkTask.brand ?? ''} />,
-                          }))}
-                        />
-                      </section>
-                    ))}
+                  )}
                 </div>
-              }
-            />
+                {frameworks.length > 0 &&
+                  frameworks.map(({ frameworkName, tasks }) => (
+                    <section key={frameworkName}>
+                      <Heading level={Math.min(headingLevel + 2, 6) as HeadingProps['level']}>
+                        {alias} in {frameworkName}
+                      </Heading>
+                      <LinkList
+                        links={tasks.map((frameworkTask) => ({
+                          children: frameworkTask.description,
+                          href: frameworkTask.value,
+                          icon: <BrandIcon brand={frameworkTask.brand ?? ''} />,
+                        }))}
+                      />
+                    </section>
+                  ))}
+              </div>
+            </Card>
           );
         })}
     </CardGroup>
