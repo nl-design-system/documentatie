@@ -184,10 +184,10 @@ export const NewsletterSignUp = ({
               <FormLabel htmlFor={talkTitleId}>
                 {IS_ENGLISH ? 'Title of your talk' : 'Titel van je presentatie'}
               </FormLabel>
-              <FormFieldDescription id={`${talkTitleId}-description`}>
-                {IS_ENGLISH ? 'What would you name your talk?' : 'Hoe zou jij je presentatie noemen?'}
-              </FormFieldDescription>
             </Paragraph>
+            <FormFieldDescription id={`${talkTitleId}-description`}>
+              {IS_ENGLISH ? 'What would you name your talk?' : 'Hoe zou jij je presentatie noemen?'}
+            </FormFieldDescription>
             <Paragraph>
               <Textbox
                 id={talkTitleId}
@@ -211,12 +211,12 @@ export const NewsletterSignUp = ({
               <FormLabel htmlFor={talkDescriptionId}>
                 {IS_ENGLISH ? 'Descibe your talk' : 'Beschrijf je presentatie'}
               </FormLabel>
-              <FormFieldDescription id={`${talkDescriptionId}-description`}>
-                {IS_ENGLISH
-                  ? 'What is it about? Who would be your intended audience? Have you spoken about this topic before?'
-                  : 'Waar gaat het over? Voor wie is het interessant? Heb je al vaker over dit onderwerp gesproken?'}
-              </FormFieldDescription>
             </Paragraph>
+            <FormFieldDescription id={`${talkDescriptionId}-description`}>
+              {IS_ENGLISH
+                ? 'What is it about? Who would be your intended audience? Have you spoken about this topic before?'
+                : 'Waar gaat het over? Voor wie is het interessant? Heb je al vaker over dit onderwerp gesproken?'}
+            </FormFieldDescription>
             <Paragraph>
               <Textarea
                 id={talkDescriptionId}
@@ -293,10 +293,10 @@ export const NewsletterSignUp = ({
           <FormField type="text">
             <Paragraph>
               <FormLabel htmlFor={workAreasId}>Aan wat voor projecten werk je? (niet verplicht)</FormLabel>
-              <FormFieldDescription id={`${workAreasId}-description`}>
-                Denk aan mijn-omgevingen, formulieren en/of kaarten.
-              </FormFieldDescription>
             </Paragraph>
+            <FormFieldDescription id={`${workAreasId}-description`}>
+              Denk aan mijn-omgevingen, formulieren en/of kaarten.
+            </FormFieldDescription>
             <Paragraph>
               <Textarea id={workAreasId} name={workAreasId} aria-describedby={`${workAreasId}-description`}></Textarea>
             </Paragraph>
