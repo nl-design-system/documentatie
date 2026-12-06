@@ -20,3 +20,14 @@ export const siteLang = 'nl';
 export const siteDir = 'ltr';
 
 export const twitterCard = 'summary_large_image';
+
+const isEnabledEnv = (value: string): boolean => ['1', 'true'].includes(value);
+
+/**
+ * Display authoring tools, for example in a test environment.
+ * Enabled in a Node.js development environment by default but with opt-out setting,
+ * otherwise the authoring tools are opt-in.
+ */
+export const siteAuthoringTools = isEnabledEnv(
+  process.env['ENABLE_AUTHORING_TOOLS'] ?? (process.env['NODE_ENV'] === 'development' ? '1' : '0'),
+);
