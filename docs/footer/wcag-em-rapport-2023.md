@@ -156,7 +156,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-124">
@@ -166,7 +166,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-125">
@@ -176,7 +176,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -194,7 +194,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-132">1.3.2: Betekenisvolle volgorde</th>
@@ -202,7 +202,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-133">
@@ -212,7 +212,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-134">1.3.4: Weergavestand</th>
@@ -220,7 +220,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-135">
@@ -230,7 +230,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -248,7 +248,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-142">1.4.2: Geluidsbediening</th>
@@ -256,7 +256,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-143">1.4.3: Contrast (minimum)</th>
@@ -293,7 +293,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-1410">1.4.10: Reflow</th>
@@ -328,7 +328,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-1412">1.4.12: Tekstafstand</th>
@@ -336,7 +336,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-1413">
@@ -346,7 +346,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -365,7 +365,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-212">2.1.2: Geen toetsenbordval</th>
@@ -373,7 +373,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-214">2.1.4: Enkel teken sneltoetsen</th>
@@ -411,7 +411,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-222">
@@ -421,7 +421,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -441,7 +441,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -459,7 +459,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-242">2.4.2: Paginatitel</th>
@@ -467,7 +467,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-243">2.4.3: Focus volgorde</th>
@@ -507,7 +507,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-246">2.4.6: Koppen en labels</th>
@@ -515,7 +515,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-247">2.4.7: Focus zichtbaar</th>
@@ -549,7 +549,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-252">2.5.2: Aanwijzerannulering</th>
@@ -557,7 +557,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-253">2.5.3: Label in naam</th>
@@ -580,7 +580,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -599,7 +599,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-312">3.1.2: Taal van onderdelen</th>
@@ -607,7 +607,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -625,7 +625,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-322">3.2.2: Bij input</th>
@@ -633,7 +633,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-323">3.2.3: Consistente navigatie</th>
@@ -641,7 +641,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-324">3.2.4: Consistente identificatie</th>
@@ -649,7 +649,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -667,7 +667,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-332">3.3.2: Labels of instructies</th>
@@ -675,7 +675,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-333">3.3.3: Foutsuggestie</th>
@@ -683,7 +683,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-334">
@@ -693,7 +693,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
@@ -712,7 +712,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-412">4.1.2: Naam, rol, waarde</th>
@@ -720,7 +720,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Voldoende</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
       <tr>
         <th scope="row" id="criterion-413">4.1.3: Statusberichten</th>
@@ -728,7 +728,7 @@ Gerelateerd: [toegankelijkheidsverklaring NLDesignSystem.nl](/toegankelijkheidsv
           <h6>Hele sample</h6>
           <p><span>Uitkomst:</span> Niet van toepassing</p>
         </td>
-        <td></td>
+        <td>Geen.</td>
       </tr>
     </tbody>
   </table>
