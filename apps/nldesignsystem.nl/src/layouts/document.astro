@@ -10,6 +10,7 @@ import {
   siteTitleSeparator,
   siteLang,
   siteDir,
+  siteAuthoringTools,
 } from '../seo.config.ts';
 import { formatTitle } from '@nl-design-system-community/documentation-components/src/page-title/format.js';
 import { PageHeader } from '@nl-design-system-community/documentation-components/src/page-header/page-header.js';
@@ -111,6 +112,7 @@ export interface Props {
   index?: boolean;
   follow?: boolean;
   class?: string;
+  authoringTools?: boolean;
 }
 
 const {
@@ -124,6 +126,7 @@ const {
   seoImage,
   seoImageAlt,
   index = true,
+  authoringTools = siteAuthoringTools,
   follow,
   class: className,
 } = Astro.props;
@@ -294,6 +297,7 @@ the `meta[charset]` element is rendered to late, the font preloads will be remov
     <script src="@nl-design-system-community/documentation-components/src/side-navigation/side-navigation.client.ts"
     ></script>
     <script src="@nl-design-system-community/documentation-components/src/copy-button/copy-button.client.ts"></script>
+    {authoringTools && <script src="./editor-preview.client.ts" />}
     <script>
       import 'invokers-polyfill';
     </script>

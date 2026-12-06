@@ -419,6 +419,9 @@ importers:
       '@nl-design-system-community/documentation-index':
         specifier: workspace:*
         version: link:../../packages/documentation-index
+      '@nl-design-system-community/editor':
+        specifier: 4.0.4
+        version: 4.0.4(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@nl-design-system-community/ma-design-tokens':
         specifier: 9.2.0
         version: 9.2.0
@@ -433,7 +436,7 @@ importers:
         version: 1.0.0
       '@rijkshuisstijl-community/card-react':
         specifier: 1.0.0
-        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@utrecht/accordion-css':
         specifier: 4.0.1
         version: 4.0.1
@@ -629,7 +632,7 @@ importers:
         version: 10.4.2
       '@testing-library/jest-dom':
         specifier: 7.0.1
-        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@testing-library/react':
         specifier: 16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.27))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -734,7 +737,7 @@ importers:
         version: 8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+        version: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   apps/praatmee.codefor.nl:
     dependencies:
@@ -981,7 +984,7 @@ importers:
         version: 1.0.0
       '@rijkshuisstijl-community/card-react':
         specifier: 1.0.0
-        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@tabler/icons-react':
         specifier: 3.36.1
         version: 3.36.1(react@18.3.1)
@@ -1183,7 +1186,7 @@ importers:
         version: 10.4.2
       '@testing-library/jest-dom':
         specifier: 7.0.1
-        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@testing-library/react':
         specifier: 16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.27))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -1243,7 +1246,7 @@ importers:
         version: 5.1.2(esbuild@0.28.2)(rolldown@1.5.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+        version: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   packages/documentation-i18n:
     dependencies:
@@ -1325,7 +1328,7 @@ importers:
         version: 6.0.3
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+        version: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   packages/nlds-design-tokens:
     dependencies:
@@ -1958,16 +1961,24 @@ packages:
     resolution: {integrity: sha512-IZOnD8uQMPUmVSYZcr7wKtZ31xDFuI1ftpAqZ7oHkKmy681jJstugmVqL/mlKU6s4CjC3r3gv2W9go6wancHPA==}
     engines: {node: ^22.11 || ^24 || >=26}
 
+  '@clack/core@1.5.1':
+    resolution: {integrity: sha512-iHTrHA8MtVuLl2TfZySmcKv1qO2PoyC9Z7pfSDozEuV5vtY3/wcOPKJXlqJ5Oq2Cx5DDGQGAMVx6HZfRRoVEbQ==}
+    engines: {node: '>= 20.12.0'}
+
   '@clack/core@1.6.0':
     resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
+    engines: {node: '>= 20.12.0'}
+
+  '@clack/prompts@1.8.1':
+    resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
     engines: {node: '>= 20.12.0'}
 
   '@clack/prompts@1.9.0':
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@colordx/core@7.6.0':
-    resolution: {integrity: sha512-I0GzHX+4cH2kbCBk/qwbghnlKnmURE8X3TcSPPHpuwHnmIRQkusoll//W6gnXA19xcSe0uxxgm7t4MtU3KY71g==}
+  '@colordx/core@7.6.1':
+    resolution: {integrity: sha512-sp827Ru6AUeNPUvpdxtjONhD+YZxsM1ilwSP4f5rSt6XHMtfOK9OhavfjHik0iwfJKXNRmveEtcbQujA42y07Q==}
     engines: {node: '>=18'}
 
   '@csstools/cascade-layer-name-parser@3.0.3':
@@ -2327,6 +2338,15 @@ packages:
       '@noble/hashes':
         optional: true
 
+  '@floating-ui/core@1.8.1':
+    resolution: {integrity: sha512-ICELHXRERaMRzWhB8/3NbOyS+2C/bCmb1xblaZnXoI8Uv5L1vRLtw7ZHKKWC3OXstsWfBxQQRYFWnJbE4pR1lA==}
+
+  '@floating-ui/dom@1.8.1':
+    resolution: {integrity: sha512-KNnegGZCJPfvsRRI8EdkX2iV2VLeUgpRg2H7kN4a7YlYLHP1bT3KtN9PDMVdHRbKVSNiZTtyo+fLuVWFJ+RvxQ==}
+
+  '@floating-ui/utils@0.2.13':
+    resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
+
   '@fontsource/fira-code@5.2.7':
     resolution: {integrity: sha512-tnB9NNund9TwIym8/7DMJe573nlPEQb+fKUV5GL8TBYXjIhDvL0D7mgmNVNQUPhXp+R7RylQeiBdkA4EbOHPGQ==}
 
@@ -2350,6 +2370,12 @@ packages:
 
   '@formatjs/intl-localematcher@0.6.2':
     resolution: {integrity: sha512-XOMO2Hupl0wdd172Y06h6kLpBz6Dv+J4okPLl4LPtzbr8f66WbIoy4ev98EBuZ6ZK4h5ydTN6XneT4QVpD7cdA==}
+
+  '@gemeente-denhaag/descriptionlist@4.1.2':
+    resolution: {integrity: sha512-O5FTWu6LLqTPYqIRhdu62k3jGFgIlB5UkHGNElzH4FDuPwBOAHtfM8HJumh148SD6y/LSrtNuKVxyGBj5rFsbg==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
 
   '@gemeente-denhaag/iconbutton@3.1.0':
     resolution: {integrity: sha512-pPH5yW5i3M2e7MWvLopP9i2Qsqt9GIZvCYqJCYXUmJQPw3pRAsVk2WtKuGsam5t0Led6mMxsVN6LxVDTVHLixw==}
@@ -2393,6 +2419,12 @@ packages:
       react: 18 || 19
       react-dom: 18 || 19
 
+  '@gemeente-denhaag/number-badge@2.2.2':
+    resolution: {integrity: sha512-PA1/JNz28SQCXTKFOK3q1NxeXhhhMQLdrbnIIhuFYlz4AvM83BaKrNMEfBjLxm6N0SuNjAy1lZOjgF/DZXryOg==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
   '@gemeente-denhaag/number-badge@2.2.3':
     resolution: {integrity: sha512-x8t6/FhHVDC78jwa+aX9Fji2EShwUz4RtuApYixI7mjk7GOAAs7OzR3WYUPwBnGNXo1pUR36xvEfXfJ/NhlaQA==}
     peerDependencies:
@@ -2401,6 +2433,12 @@ packages:
 
   '@gemeente-denhaag/side-navigation@4.1.0':
     resolution: {integrity: sha512-/a29KJCbP4JVcDHJPFmQib5+0NdbhWX5q94cJ8OKYCKaE559PdycUtrfEOD6pf99gNKckfUdF6AdZVRjuRGheg==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
+
+  '@gemeente-denhaag/side-navigation@4.3.0':
+    resolution: {integrity: sha512-b6n834tKtW4u0lKH9/13JSODYzKBvSH1g3ZC78CJxNQXOEYRg2ITJ6b6fAhy6+60dyIxJBtrXPGdvN5YxcReCg==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -2771,8 +2809,8 @@ packages:
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
     engines: {node: '>=12'}
 
-  '@isaacs/nonrecursive-glob-match@1.1.9':
-    resolution: {integrity: sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA==}
+  '@isaacs/nonrecursive-glob-match@1.1.10':
+    resolution: {integrity: sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==}
 
   '@istanbuljs/schema@0.1.6':
     resolution: {integrity: sha512-+Sg6GCR/wy1oSmQDFq4LQDAhm3ETKnorxN+y5nbLULOR3P0c14f2Wurzj3/xqPXtasLFfHd5iRFQ7AJt4KH2cw==}
@@ -2938,6 +2976,9 @@ packages:
 
   '@lit/context@1.1.6':
     resolution: {integrity: sha512-M26qDE6UkQbZA2mQ3RjJ3Gzd8TxP+/0obMgE5HfkfLhEEyYE3Bui4A5XHiGPjy0MUGAyxB3QgVuw2ciS0kHn6A==}
+
+  '@lit/localize@0.12.2':
+    resolution: {integrity: sha512-Qv9kvgJKDq/JVSwXOxuWvQnnOBysHA99ti9im9a4fImCmx+fto+XXcUYQbjZHqiueEEc4V20PcRDPO+1g/6seQ==}
 
   '@lit/reactive-element@2.1.2':
     resolution: {integrity: sha512-pbCDiVMnne1lYUIaYNN5wrwQXDtHaYtg7YEFPeW+hws6U47WeFvISGUWekPGKWOP1ygrs0ef0o1VJMk1exos5A==}
@@ -3110,6 +3151,9 @@ packages:
   '@nl-design-system-candidate/number-badge-css@1.1.3':
     resolution: {integrity: sha512-G5fgcJ4GOvFkGGHD8p8xRbWwgsvqsWq3foCXcZITb6KMcIJP2LTD5XHSNjsovURDkr9wyaY37O1nVzCt5I0wTw==}
 
+  '@nl-design-system-candidate/number-badge-css@1.1.6':
+    resolution: {integrity: sha512-xmyX+CJy8YCMHvPGF8HhQngrH7TE0FBkSWxUKGHLLjvYCJMOHyWXXoHbQGVNG6WxEkMwIjVcxbXWllKDjVThBw==}
+
   '@nl-design-system-candidate/number-badge-docs@1.2.1':
     resolution: {integrity: sha512-qv7zQEYfL1A1bc2CERvY23GRuSUdbiFoCFYUm85Sn7qsAIBtWbLJVK0aU5bzcTRd7N/PDj52RFcttS5CNrPXFw==}
 
@@ -3161,14 +3205,42 @@ packages:
   '@nl-design-system-candidate/unordered-list-tokens@1.0.1':
     resolution: {integrity: sha512-tIbUKepABZicv6Y4CgRgJuyiD06DyQIwFMnny88MqKC9ehVV/JsKAeAVTv4xclTtE3R/DTMsCbCX6zuP75ZuGw==}
 
+  '@nl-design-system-community/clippy-a11y-validator@1.0.0':
+    resolution: {integrity: sha512-9KiXHs4y7g4Bq1AzQjWlQnz1Dn3ojbStyi4lZ7p+iGSWfJr/2wl/FQuMD+vzO3M+eRS3A0whUamwIE2tz+TF1A==}
+    hasBin: true
+
+  '@nl-design-system-community/clippy-alt-text-wizard@0.2.4':
+    resolution: {integrity: sha512-I3jaVsHLedn6/A8rb9/GGbqcZw0JCHK4HGZSwUM85gmDcw/CjigI7mjLQ7XuBAGrpbGyq/qMsNZU4r+WjSonMg==}
+
+  '@nl-design-system-community/clippy-components@3.10.1':
+    resolution: {integrity: sha512-Y7+JZ4kOaw2Ex9IbtnGfuiD2malApWGoC/oDCXv4P4fT2s1M1v4DNCnlzXi07sgrIVOi/cTfRr7F0uYYicik2g==}
+
+  '@nl-design-system-community/clippy-components@3.11.2':
+    resolution: {integrity: sha512-Rv+5vS8QudlMu+QkRg2w1AoTp8wbCC4F4n3sCEd8kn17ETKKc7ZMHKGLihg4/8aZfTuXWkZRcz2AcKydbU9Y9w==}
+
   '@nl-design-system-community/clippy-components@3.16.1':
     resolution: {integrity: sha512-vG74h0pzfxRfCM7j7XjeJbuWbt1Japft5eFO/ZsBHclYQFvzCJ073pYxcZB1AGdku1WmBZe9mVJiEzPehkIivQ==}
 
   '@nl-design-system-community/design-tokens-schema@2.10.0':
     resolution: {integrity: sha512-5dD7qTSfFR/tHjIL+IoL8FM+OOjSaHijTH/x4zVZh/+nRoOvCtL80zOe/60NJSoxZnCfAtBSvKpRH32yfaEnOQ==}
 
+  '@nl-design-system-community/design-tokens-schema@2.8.0':
+    resolution: {integrity: sha512-7PwDw4Kmb8ohV2IbtcRp8E5AyVUqgBcxtpW7Dz0i9Uc6srUxnQqbBGeJBIim5wnv1ENZQk+fVga3ZVPIPyxzZg==}
+
+  '@nl-design-system-community/design-tokens-schema@2.8.1':
+    resolution: {integrity: sha512-aw7TrS37NGRITm03kyGSswpQpiboI+GEjkyUt/A8eoQgs6oKSg5n0YNxjGMx6CFfw/UIt66U3B+cVZJJ49CRCg==}
+
   '@nl-design-system-community/design-tokens-schema@2.9.0':
     resolution: {integrity: sha512-F697ai/D5i4991v2F3rfpv5rcNqd/0jHi6+p9XkUs+CjkLnIQUVBjp78QsGzU2srJr/9B1Zvh9iHbXwXAYT8tQ==}
+
+  '@nl-design-system-community/documentation-components@1.0.0':
+    resolution: {integrity: sha512-p0VrtsHLqn+dE64nsi5Q9o4q8ILOfdMrxWxnUe2/1gJL/hCWGwyjk3TKCq/flG/f8dlp/69FPlX8+qp1JgNcGA==}
+
+  '@nl-design-system-community/documentation-i18n@0.0.0':
+    resolution: {integrity: sha512-0kOsaMYpkKsjB9ohHAww1msXeTgsvOTxxjEAy0GJttsaLmelQ9d9Fy1h1BRWoPcfIc6AKzj5K52IdSoadjSh0w==}
+
+  '@nl-design-system-community/documentation-index@0.0.0':
+    resolution: {integrity: sha512-wYsPsqWuxEDOmLA7fZCpBgqhjkZIWWnmW2oQ+f9vU0eACqb4h6U4X0Wq2H/FJ0T2ZIU96OcbpbgGWdGum9BJDQ==}
 
   '@nl-design-system-community/editor-react@1.2.0':
     resolution: {integrity: sha512-ilO1nIK1iagNUbtQvkySBk6gmgbEfaRdAqI2POkWI81ZgxAbKnkct5DgL2X9bZdMRjHDgQFsdLqE+T+WBb3ULA==}
@@ -3178,6 +3250,9 @@ packages:
 
   '@nl-design-system-community/editor@1.3.1':
     resolution: {integrity: sha512-PeMjFnhnaDa+vhgLsheYxfQizMc2MsQcmYaLsVvfdOzMxZ0HIQK+bswAlLNj1a14uPNRSS/SEVxz+fB0Udj0sw==}
+
+  '@nl-design-system-community/editor@4.0.4':
+    resolution: {integrity: sha512-whv0GkD1r0EhYyLciGycba5UdfmFQGK6aERyQGvvVMlqutXtIqIr//UZRSrHwlV8IDgwUEHYZpZnEsCOFUXdDQ==}
 
   '@nl-design-system-community/ma-design-tokens@9.2.0':
     resolution: {integrity: sha512-y9VCaYmwxZuXzRGycwnbZno42bnysLlxLbEFZ1XB07Vka7XPB6zhzFNGHa7iWOrusVqU9xKTBxTT7qa+3t4D4w==}
@@ -3197,11 +3272,17 @@ packages:
   '@nl-design-system-unstable/basis-design-tokens@3.1.1':
     resolution: {integrity: sha512-eENh3scHg7ZXGERZy9SL7wdVi56sg1gqnSEAhC2QpWf60pd5p3FClPoQTI4/hISFnpFKvlHLsl4xJgjT/gLsmg==}
 
+  '@nl-design-system-unstable/documentation@2.2.0':
+    resolution: {integrity: sha512-zc4l2QJsdwHLNdUdos/U5kMrcg05YCHryzASiEfi+zWRdqanneUnLBSrAAKEHhXtTSVCSI2GyDRJr/RzVTm1Ag==}
+
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2':
     resolution: {integrity: sha512-nIgtDusYF1UpiefHojQCJ7BhT3dlH5xBDGfB0j4MG9WlJaFK4rXuSpZMWlpmxe6KgRotUXL6k5QLbJ6aGCVZxg==}
 
   '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0':
     resolution: {integrity: sha512-VFHnPZaFQCr5AvabF96DI+Gz3XXWA5wOYI7I1HCCIXt/qek6eFj7v82GpsIzgt4ErWdbrkyXBUGQDjg//F4eJQ==}
+
+  '@nl-design-system/component-progress@1.1.20':
+    resolution: {integrity: sha512-rhc9my/rCVVn5IASt6303sGxF0FccVqTDvOg62kMR3md3NpWZQIuu1DdUf+NU62d86VxINai3NaWeWW7nz7Xdw==}
 
   '@nl-design-system/component-progress@1.1.24':
     resolution: {integrity: sha512-oHGBraPYqXvR6TLq6U8EBb+VaQNTbtn+zxiHEEihXttkeIHDw4w36uFrFfJ6BsnisHy6zUpZ9RivccrDFV2aVw==}
@@ -3351,20 +3432,24 @@ packages:
     resolution: {integrity: sha512-yBHv8jSNWUG4KF/G+3AgA4dCR3M/KPSQ4xCTQTZMo2Gq3p0+9mCwavHVp3nJfUGpCFCgojcF3BbS+v8erYAYwg==}
     engines: {node: '>=18.0.0'}
 
-  '@projectwallace/css-analyzer@10.2.0':
-    resolution: {integrity: sha512-GvDVzJ+4duVnq9bmrKqfrqOWlX5hd8tMt7xK9drtD9MtJ6DHPib3ryu57jPPs+BDcfdvf3jgkg3pbHcn/MrXEQ==}
+  '@projectwallace/css-analyzer@10.2.1':
+    resolution: {integrity: sha512-IRNfE14KZchdyPjCkCyNkD+AfNgVuNuVc+2DF8Affk5AO0wd7Xq83EA/PZ636CNA9eqhME0FYKB3mLb/45hZ7A==}
     engines: {node: '>=22.18.0', pnpm: '>=11.0.0'}
 
   '@projectwallace/css-design-tokens@0.12.3':
     resolution: {integrity: sha512-4LqdPJ2K4IsmxALNR1TPBkNryC/Zl8xKhXeFqSBtkSnFocs9yr57YX53b2wS4hGCVhJ+cpakEcLKu8db5a0r4g==}
     engines: {node: '>=22', pnpm: '>=11.1.0'}
 
+  '@projectwallace/css-parser@0.19.3':
+    resolution: {integrity: sha512-bK6pbuWMXGbrUru4a/nu9h/6SrSPPtUg5VU0bXYqG7hnp4+8d8PeF21T3gU+Lf5I8+jVakDggBoZHxeSRx2HjQ==}
+    engines: {pnpm: '>=11.0.0'}
+
   '@projectwallace/css-parser@0.20.0':
     resolution: {integrity: sha512-DACi18aYryfiiEs/orFYB+1aE9uPkq8DmwwOkrKZydbwqPnP0hUl+0xESnIfbld2p2zF23ufJNfBZyV3HQD0/g==}
     engines: {pnpm: '>=11.0.0'}
 
-  '@projectwallace/css-parser@0.20.1':
-    resolution: {integrity: sha512-l4xpTYqRpn1rnzAbTwIT2bqgvlYWyrWYox217MFXoV8Fv+UcRDuX9ewQywKfCaZZ60E5xpJ49PO3stoD5hzOOw==}
+  '@projectwallace/css-parser@0.21.0':
+    resolution: {integrity: sha512-v1sJgii+TrDyQ9x+qa4XJBIekVbO3A5SzamONJ2GR40GoZvK32bp8Kz3XgATRXQMqxThayUxGoDF8egYYu0q1g==}
     engines: {pnpm: '>=11.0.0'}
 
   '@puppeteer/browsers@2.13.2':
@@ -3794,6 +3879,9 @@ packages:
   '@tabler/icons@3.35.0':
     resolution: {integrity: sha512-yYXe+gJ56xlZFiXwV9zVoe3FWCGuZ/D7/G4ZIlDtGxSx5CGQK110wrnT29gUj52kEZoxqF7oURTk97GQxELOFQ==}
 
+  '@tabler/icons@3.50.0':
+    resolution: {integrity: sha512-HflLxyrH1cqC7s7jzQGSjpsTAVIoaf7+/yHjbdM59rJQBMjliibp+LYhDPFxOMcwa1M8DNpOk6ENzQiWn9a1Dg==}
+
   '@tabler/icons@3.55.0':
     resolution: {integrity: sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg==}
 
@@ -3834,30 +3922,117 @@ packages:
     peerDependencies:
       '@tiptap/pm': ^3.10.2
 
+  '@tiptap/core@3.32.2':
+    resolution: {integrity: sha512-EitM8KY3agYfnp/bqhfxcaReVq4CUqVzMqoSIl7xSfYABTGYoTDtVXUdYSGutcCBFjc86BbXjrOlDlqkgC8BsQ==}
+    peerDependencies:
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-blockquote@3.32.2':
+    resolution: {integrity: sha512-VLcdnbOm7G52NpUhgbyo3XIOz6Eky7/DyGYuYnCpEUe0TE5xk7Qs6ukrh9vaf2XhyeLDHsmVZuzybGrdtqoC0w==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
   '@tiptap/extension-bold@3.10.2':
     resolution: {integrity: sha512-lgUpWuBhlZwf+/pVKfqVUpHfA5PDECDyobcXmMrRSpreM+58psZtWDZMZ21K94SmJukRidW7vdNWoTSRSEiY4Q==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
+
+  '@tiptap/extension-bold@3.32.2':
+    resolution: {integrity: sha512-5Q8bScZEZbIBB2tBgnc7Cr6XuH2Nt/6l1HP3FO0wWO7nqXPOcodEbjslePI3v1iag+LNWX16BZ8fDrJr/PbxXA==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-bubble-menu@3.32.2':
+    resolution: {integrity: sha512-mwxWtLHiwhtzXpvdjoegH10eIA8CJr5INGAzUSfzRp4v13zH3rDbsoafljwEi+V5JfcSY/bbXf1akOtsny4yXw==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-code-block@3.32.2':
+    resolution: {integrity: sha512-KFkPMMgXEgXImGpbUsrHNaERtvOGbJ/JiWn0zHNGSJCf6frn44OLeRFPpEMptmwMqtJxftBVFbEbcPOlATYqDw==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-code@3.32.2':
+    resolution: {integrity: sha512-jm7qXuDmBzQYPemm/9chLepQjCNVtZhaoU9N2f4GxdUi8u/fi3AQLP7xlXjRCQUyam50FVqIIWgD567mLQ3sMg==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
 
   '@tiptap/extension-document@3.10.2':
     resolution: {integrity: sha512-+H+H/8OMgTK59QSQeWRqiBB2nufh4rglVCP/RW+iZ8GTH5P5w3dObXVp2OBLdtUG2BRKIVmGcuCxLBI2jer+Tg==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
 
+  '@tiptap/extension-document@3.32.2':
+    resolution: {integrity: sha512-zKWj8jh1kpckfSwle+kqFn0ZnYvkhb7nz89nrNvpnnsQMbbGU2/+bUAfYU3XSEKZr3VBvW176FtlMPD8ggC3Cg==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-dropcursor@3.32.2':
+    resolution: {integrity: sha512-mE9muf4KSY3s+LCaHG/G957pVHVF2q46i+YkZF3ZG70errQcyZ5YFKnce9PSL1fiL0VLL+2UhMAL2QDM5oDiNA==}
+    peerDependencies:
+      '@tiptap/extensions': 3.32.2
+
+  '@tiptap/extension-file-handler@3.32.2':
+    resolution: {integrity: sha512-gQVpdX9ZMPkrqJVj1AWxxzYOVlK4sPM7+ADGBK69oIMczcVuD0iY2awvaTW2KvMZg5cp1kMDLNJgZK7iRUWqGA==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/extension-text-style': 3.32.2
+      '@tiptap/pm': 3.32.2
+
   '@tiptap/extension-hard-break@3.10.2':
     resolution: {integrity: sha512-gQdfzTcDb43JNxqpj83v/XAzIRlgsX2oSf5WPPtSoHj9xpgSbFv87W2PnVxUbzlTYH6Cb44iED+jwI1Sexn6LA==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
+
+  '@tiptap/extension-hard-break@3.32.2':
+    resolution: {integrity: sha512-oIdXmya2XBzp3Cw9Nr36agPvr9ZXP3p2fQXaFflxYYBKOG3UUzw38CId7J6K1jYxBf8c1zodbiKFEL7rttJ6fQ==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
 
   '@tiptap/extension-heading@3.10.2':
     resolution: {integrity: sha512-f4NaJHYejn88IN8Q7yeGT2sdS+jb5fLUhj5zKiqC4fWqVeXa4Sh4TpA8Be13Un8KBRY4KSrVLBjcuF121hEYCw==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
 
+  '@tiptap/extension-heading@3.32.2':
+    resolution: {integrity: sha512-AE2WNA3jVnPV/cVyTwTmtmGZqX8LiiGicDHXX4bdvfzv+Aez4sgzdkuFjOGWtnEy43NnXdoI1UX7y/984NM0iA==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-highlight@3.32.2':
+    resolution: {integrity: sha512-tgoIFlGNgVpmGhHOFHktMsl/EdERHMQ/yLEgWdoCfACsPDJt6aTG3mzkn15tbcRBH5LXA1qDrJuplu2jxD0dPg==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-horizontal-rule@3.32.2':
+    resolution: {integrity: sha512-Pl0YRS60R339yHrAWGhPT9WHIlD72BO6SGVdj8lBs2OAaYw5RQL/1BGZi+7UvAyc2yJxaRC4XN9X4jdQHDUq9A==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-image@3.32.2':
+    resolution: {integrity: sha512-TRjp//2r1MTE1emLXxEki6+D0bOPYaX41CnM1hrUnp1iw/cS0a4XBXAWXxK/EFEl94zrqWrafkarU9rXpnBHeg==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
   '@tiptap/extension-italic@3.10.2':
     resolution: {integrity: sha512-MnRbTSNtjLE56E7k0CFprIIfr2yaT0Yd0dwYH7pvWePmSYeVFQDwu9CcVOzF58iv5BasyXc3sO2yhWlXRTY7Ig==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
+
+  '@tiptap/extension-italic@3.32.2':
+    resolution: {integrity: sha512-aqk8OK4Xo59qZni7YSy42/ltQFb2IOmli3YERIq1XPQ4vl5sxoYhL+sFoOPmvbjHvaHZpK6n8vPh1SmAnB570A==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-link@3.32.2':
+    resolution: {integrity: sha512-EwQtMXsU1Vc03n+yud7lfaR+RjHTPwFyI/hcEylvJba7iIXDSLA/ey4mnpwt2od8CEx/ZcOutIryORKVR9Py/Q==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
 
   '@tiptap/extension-list@3.10.2':
     resolution: {integrity: sha512-4IGOQRcy/REuaskha5z29Vb5Hn3l5jTgfT7+aUO5cwAGZFOlEzSgOGBCq2sH4gVSfBqzdG5mGSH4+LEdwfpW8g==}
@@ -3865,20 +4040,74 @@ packages:
       '@tiptap/core': ^3.10.2
       '@tiptap/pm': ^3.10.2
 
+  '@tiptap/extension-list@3.32.2':
+    resolution: {integrity: sha512-rLYk3GXSswrCakyZwo8VW0+yjnYhLJSBRvzClneIrlPhqQ2r/oDUjeqkpm8lGvwREw1lDSh7wefGhkhTRcQkAw==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
   '@tiptap/extension-paragraph@3.10.2':
     resolution: {integrity: sha512-k84BMUxpeFTEIoUil4tnXF5viY4oUHXq4wz4JkO/LMEW6lAkO/PhJnJMMrcEJu0sox4aoNppcnS236RNXCiPpg==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
+
+  '@tiptap/extension-paragraph@3.32.2':
+    resolution: {integrity: sha512-3bqC//4GEhUiux3dhW/TJuveBp9ADv4nHlqBdVQa3A+USGbaBvE9YvXxA32wZL0leSRykxEnHbNHZ1J4KjIynQ==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-strike@3.32.2':
+    resolution: {integrity: sha512-i3d4vCrZySS9g5nGa5W0LS6LPMKxcAnJO6uADTnGVlKK0ewklcWWZbZ9GB/Fpx/IjKAvXWeayjfsNpTae/yVZg==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-subscript@3.32.2':
+    resolution: {integrity: sha512-oBShNlo2Xsd11Y9483WrttqQzimNg6f55I4xs0+fSeZoty6wGrJmnZsec4zooR4Smpx3egOruK3ZwAbNVuhL4g==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-superscript@3.32.2':
+    resolution: {integrity: sha512-NcMnoNPb+yJTj/W0BUvo1JUvOtxx4YoPLOi2SDZX2/kUCDbPf+geiaqdAZnZ8CuK1fQkooGXsYWfgRWS7e9SbQ==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-table@3.32.2':
+    resolution: {integrity: sha512-CIFQaKOwdNFPaApymZRNhAnpGpl3Y53V1sqTgQV9FtI4qi6H3mAR032GtasUzo7DpBaOHpNNbMgph0yyVCJF9g==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-text-align@3.32.2':
+    resolution: {integrity: sha512-o1DKPodB0FKqpdYp/OKyM6nYSbZXnPEC9rWx/O/Vccs2OOeF08iOO3cKYs1lS/qNg/xFeR8gKxGMrve7CfCkKA==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
+  '@tiptap/extension-text-style@3.32.2':
+    resolution: {integrity: sha512-7VHyvO8V7xCOj4BY56gqCylZXF972dtk+ngIIXT19nhBXYuQZKXGrN11xPrfMip/1nGsMWov9PZB2HleYJnXGQ==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
 
   '@tiptap/extension-text@3.10.2':
     resolution: {integrity: sha512-5gHtEh7eIjFYtwIYvjJp1Sg7qlS1ObOLIkYGOm763t0JJbePXnkA5EnyfxAq3g+wfPajK7qgs3uqArCjlHA33w==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
 
+  '@tiptap/extension-text@3.32.2':
+    resolution: {integrity: sha512-W6G7UbQ71TyvZvORDdj6u8By8B/Dymy8KoaKGaNHqB82SpM42ZK2TmeFBHI0Lo4wTkZJL3LuI+QthaDvh0USsA==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+
   '@tiptap/extension-underline@3.10.2':
     resolution: {integrity: sha512-/n/+YXYYGmOOQl8zPZiyZFRtOmsnTe1TfEjNcsJcIUGW4X5teddp4lVTcvGO3aaufH48FcYnSVJya7A9dw3ABg==}
     peerDependencies:
       '@tiptap/core': ^3.10.2
+
+  '@tiptap/extension-underline@3.32.2':
+    resolution: {integrity: sha512-kY7B5ocKx3JzqIl2kLXGvnLGZRxuYEFzMkpgJ6Vh6/VTTK+JCeOVItYEQGFrAxrodIMmhIrXpi1jF57s6iZswg==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
 
   '@tiptap/extensions@3.10.2':
     resolution: {integrity: sha512-XyvMn6B6PCPsgV6VMLiS1QXI1OKarBAYwXmqsE+gCzzYyXxYX4sLUlQ8JKysREyIGMHxSg5vgOajsgXgFMrvyA==}
@@ -3886,8 +4115,17 @@ packages:
       '@tiptap/core': ^3.10.2
       '@tiptap/pm': ^3.10.2
 
+  '@tiptap/extensions@3.32.2':
+    resolution: {integrity: sha512-TUE1JedPjYQ/T527f2a4xz+4Xi1a5nIgW8KwC0DjmqbaHirlz0eCNI2nMEN70pu5WPpqgXmki3lCF3LScQxIGw==}
+    peerDependencies:
+      '@tiptap/core': 3.32.2
+      '@tiptap/pm': 3.32.2
+
   '@tiptap/pm@3.10.2':
     resolution: {integrity: sha512-qXsp7guPLoir49Fh6IOzg6IAJA3tYYy/1316vv7DhJwmdF9GebkwgFcei2XGk6vKlwv18jWV+BlqDv9iwQ5Alg==}
+
+  '@tiptap/pm@3.32.2':
+    resolution: {integrity: sha512-4cuUbYf55NnYBIvDBK/K1VFVQ4pocKwAZC5TAy4s9dptvazxVHkQVMbiQsyhwfIbM4rxmHWkM/6omaFfTB++/g==}
 
   '@tootallnate/quickjs-emscripten@0.23.0':
     resolution: {integrity: sha512-C5Mc6rdnsaJDjO3UpGW/CQTHtCKaYlScZTly4JIu97Jxo/odCiH0ITnDXSJPTOrEKk/ycSZ0AOgTmkDtkOsvIA==}
@@ -3992,6 +4230,12 @@ packages:
 
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
+
+  '@types/whatwg-mimetype@3.0.2':
+    resolution: {integrity: sha512-c2AKvDT8ToxLIOUlN51gTiHXflsfIFisS4pO7pDPoKouJCESkhZnEy623gwP9laCy5lnLDAw1vAzu2vM2YLOrA==}
+
+  '@types/ws@8.18.2':
+    resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
   '@types/yauzl@2.10.3':
     resolution: {integrity: sha512-oJoftv0LSuaDZE3Le4DbKX+KS9G36NzOeSap90UIK0yMA/NhKJhqlSGtNDORNRaIbQfzjXDrQa0ytJ6mNRGz/Q==}
@@ -4419,6 +4663,9 @@ packages:
   '@utrecht/drawer-css@3.0.1':
     resolution: {integrity: sha512-u8x/Injky1MYAV/tR8Yc1jHl9saiPG7jm5mgN3L2agKkht+1NUUvi7+CB5O/q7OZOnXltnQySi2NGLzz3B326w==}
 
+  '@utrecht/drawer-css@3.1.0':
+    resolution: {integrity: sha512-hu+no4i2qw/UgWoc9Fp+YKMy3klPi9JFMqf5fulhXeqKbnMdPVSEMnzklz2B1I7tiGJEvOLa8z+VHGrSiqVbJQ==}
+
   '@utrecht/emphasis-css@2.0.1':
     resolution: {integrity: sha512-lnFb2l7puRIMKCy/4w9Zvg1Ipi6rSaJMyxyG7q30EH6kUpY/R4NYZYgLTkB5gzvPGBddfywvl20c590sYd9dHQ==}
 
@@ -4782,6 +5029,9 @@ packages:
   '@utrecht/root-css@2.0.1':
     resolution: {integrity: sha512-mhEyFaHhWHmwxu3HFR1+HpQDdQfGCfETBRKDP9QsGFwxX1t8FDUmL570+0LH3VqBA7db6gz8/krh8MUzCRp8yw==}
 
+  '@utrecht/root-css@4.1.0':
+    resolution: {integrity: sha512-n2W52d/mSBgscTClpytczKSafdW8SBt1FiO7ysQRVXgDWgUFAzSUZ0M4ZGoTxzq/0oDYB0ol7j0pTUqHh6mQYg==}
+
   '@utrecht/root-css@4.1.2':
     resolution: {integrity: sha512-z1JqIjlJGbkZxr25JXSR+p12uMfmLQjRrlGx78454RF3FoRvIOj8jU0UfndWnzHNQyzTpjtCo/ly4dWNYPmLkQ==}
 
@@ -4813,14 +5063,23 @@ packages:
   '@utrecht/spotlight-section-css@2.0.1':
     resolution: {integrity: sha512-BzymCAj6Im0OAzpHs3iSqX+5lNIVD9EbElC9RCeFASTlp5Yc9iO2hj9CCeQD6yPuVuZBD84vND6p4JeMgeLPJg==}
 
+  '@utrecht/spotlight-section-css@3.0.2':
+    resolution: {integrity: sha512-OLMz4DKIUqG0pYoQqqMVfslaFkF2ncTec8IbNB+4Qn0gBYusA6d+Sklg59c1P/4cJmsvrL/izdOAt35ETw4Cxw==}
+
   '@utrecht/status-badge-css@1.0.0':
     resolution: {integrity: sha512-rkbK0l+DdXMApss6WJWKPzRk0/5k3q0Q+UB0Uzc0YdhZJG7iUS/RzmygDDcv346HfI5Ki8nZT3HG7Wjw2rIWMQ==}
 
   '@utrecht/subscript-css@2.0.1':
     resolution: {integrity: sha512-Wg/lQA+vzQXVTEG88nMGzY2wi0WAYv++mBqd2P1mn6O0bgd4L6YxMppuOJs0J+RpMwHj65pUAbn/k6Ykh5i+iw==}
 
+  '@utrecht/subscript-css@3.0.1':
+    resolution: {integrity: sha512-kprg0q1QwZoE8rO/LRllrkGJcaUPK9txMSKNljtnTvcpxylsBJei7ezCf47KT8JaC/o3/Bb53+kk00lVEv2ANA==}
+
   '@utrecht/superscript-css@2.0.1':
     resolution: {integrity: sha512-9drVAc0r2BA+634AT2tsmYAQ415lh5Y0mSEfZVQELQ10PR6acxLQkPwDVpjVUy9LRHPhWHyA+JVesjHPDrv8bQ==}
+
+  '@utrecht/superscript-css@3.0.1':
+    resolution: {integrity: sha512-5Sn5XWMueJIM/as6Sz2iK5rGCu9qitnPzhQPF4wcfjCdZNSmpXIEOn+Yh6stRx9ZrbY9lLUdGAlBdwNHo7jTwQ==}
 
   '@utrecht/surface-css@2.0.1':
     resolution: {integrity: sha512-CVFH5D41ePrS7Lqw7Tlxl4/Wy06yiP7pEjp+ZJkuPuaXLrmHO+S0L78t01xNzoVm8ASUyFjz3VTT3NdvZFDXyw==}
@@ -5027,8 +5286,8 @@ packages:
   '@vscode/l10n@0.0.18':
     resolution: {integrity: sha512-KYSIHVmslkaCDyw013pphY+d7x1qV8IZupYfeIfzNA+nsaWHbn5uPuQRvdRFsa9zFzGeudPuoGoZ1Op4jrJXIQ==}
 
-  '@zip.js/zip.js@2.28.0':
-    resolution: {integrity: sha512-yqKlftN+fOTLFoxJSHQaJ5PuZSq24insaQQOStErUUHvmkeNnCdHQVYWppfch9HHCFIOjmim8E16O6uMuuqKkw==}
+  '@zip.js/zip.js@2.28.1':
+    resolution: {integrity: sha512-jjCZcxr1v5T+JqNSJM+/YigC41JRMQmXra97eAlSC3O1hVL0Om25Fs8/iBaHu96s2xEibBM+QHQWaIfbbF4cRA==}
     engines: {bun: '>=0.7.0', deno: '>=1.0.0', node: '>=18.0.0'}
 
   accepts@1.3.9:
@@ -5363,6 +5622,10 @@ packages:
 
   buffer-crc32@0.2.13:
     resolution: {integrity: sha512-VO9Ht/+p3SN7SKWqcrgEzjGbRSJYTx+Q1pTQC0wrWqHx0vpJraQ6GtHx8tvcg1rlK1byhU5gccxgOgj7B0TDkQ==}
+
+  buffer-image-size@0.6.4:
+    resolution: {integrity: sha512-nEh+kZOPY1w+gcCMobZ6ETUp9WfibndnosbpwB1iJk/8Gt5ZF2bhS6+B6bPYz424KtwsR6Rflc3tCz1/ghX2dQ==}
+    engines: {node: '>=4.0'}
 
   buffer@6.0.3:
     resolution: {integrity: sha512-FTiCpNxtwiZZHEZbcbTIcZjERVICn9yq/pDFkTl95/AxzD1naBctN7YO68riM/gLSDY7sdrMby8hofADYuuqOA==}
@@ -5766,6 +6029,10 @@ packages:
     resolution: {integrity: sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==}
     engines: {node: '>=0.11'}
 
+  debounce@3.0.0:
+    resolution: {integrity: sha512-64byRbF0/AirwbuHqB3/ZpMG9/nckDa6ZA0yd6UnaQNwbbemCOwvz2sL5sjXLHhZHADyiwLm0M5qMhltUUx+TA==}
+    engines: {node: '>=20'}
+
   debounce@4.0.0:
     resolution: {integrity: sha512-o6nMNFRtqLR6mRlyt0b21cgYPSKAEMZFpROIRS9ZRH6hhSJWvGErqeSCJnWyiwVQYMSw7f/DZLilF5YRDwFz7w==}
     engines: {node: '>=22.2'}
@@ -6040,6 +6307,9 @@ packages:
 
   es-toolkit@1.45.1:
     resolution: {integrity: sha512-/jhoOj/Fx+A+IIyDNOvO3TItGmlMKhtX8ISAHKE90c4b/k1tqaqEZ+uUqfpU8DMnW5cgNJv606zS55jGvza0Xw==}
+
+  es-toolkit@1.53.1:
+    resolution: {integrity: sha512-VhMc6IXmexu8iYFfL2aaAww6IvJTdHlqBLruLoEUs33YD4IcP5DdZcLOybMsMmmLsiy1c8PsiLsrM0DdIuuRUA==}
 
   es-toolkit@1.53.2:
     resolution: {integrity: sha512-iUqZ+NlwH4jUgRmXZUxFBsV/9762TQEa1O4IXLFBmDEjVHScBytKuseX23I0+v9ShZ5MYxEx6WKNzm6IPnex8g==}
@@ -6528,6 +6798,10 @@ packages:
   h3@1.15.11:
     resolution: {integrity: sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg==}
 
+  happy-dom@21.0.4:
+    resolution: {integrity: sha512-tFm+GaLBgo6o0awHnvHaNoraVo27qJ+2tZEtZ+cIa08hXbeitrxAJajLI05hsUy/2/YTKcUjQYzHe5mCcraLBw==}
+    engines: {node: '>=20.0.0'}
+
   hard-rejection@2.1.0:
     resolution: {integrity: sha512-VIZB+ibDhx7ObhAe7OVtoEbuP4h/MuOTHJ+J8h/eBXotJYl0fBgR72xDFCKgIh22OJZIOVNxBMWuhAr10r8HdA==}
     engines: {node: '>=6'}
@@ -6756,8 +7030,8 @@ packages:
   ini@1.3.8:
     resolution: {integrity: sha512-JV/yugV2uzW5iMRSiZAyDtQd+nxtUnjeLt0acNdw98kKLrvuRVyB80tsREOE7yvGVgalhZ6RNXCmEHkUKBKxew==}
 
-  inline-style-parser@0.2.9:
-    resolution: {integrity: sha512-IttN8BqKLxzUrnTqHI+/hwAJQItBAUjdoHERCDv+oOuX48VP6bzW8+QjOXSfoevzq3YrYAwX1uLHp8TqO9yIeg==}
+  inline-style-parser@0.2.10:
+    resolution: {integrity: sha512-gotpeNUsfSJRZghUyeKSzzPDb4h4dbJlwyq5Obno2TkojUzJ0V83U8n9XJrApd1EBRmeE/2vVTfeT1sBJvJ2Pg==}
 
   inquirer@6.5.2:
     resolution: {integrity: sha512-cntlB5ghuB0iuO65Ovoi8ogLHiWGs/5yNrtUcKjFhSSiVeAIVpD7koaSU9RM8mpXw5YDi9RdYXGQMaOURB7ycQ==}
@@ -7250,6 +7524,9 @@ packages:
   linkify-it@6.1.2:
     resolution: {integrity: sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==}
 
+  linkifyjs@4.4.0:
+    resolution: {integrity: sha512-InTexvtbai+2c+dEVGcc6O6P2DMVIiwD9a/i4zFroazOIYLOS6FSVmAJ7kFeumnCMx6/gQqNAkbUvgMubV4+MA==}
+
   lint-staged@15.5.2:
     resolution: {integrity: sha512-YUSOLq9VeRNAo/CTaVmhGDKG+LBtA8KF1X4K5+ykMSwWST1vDxJRB2kv2COgLb1fvpCo+A/y9A0G0znNVmdx4w==}
     engines: {node: '>=18.12.0'}
@@ -7371,8 +7648,8 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.5.2:
-    resolution: {integrity: sha512-2qRBu+k3e4ZLm5+37y3SCuyZTKnb0wu+yl31AHzCOS18Ys4KU4KRhcVb07LEGwiU7biGuHR1Bc6bWlovOUByaA==}
+  magic-string@1.5.3:
+    resolution: {integrity: sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==}
 
   magicast@0.3.5:
     resolution: {integrity: sha512-L0WhttDl+2BOsybvEOLK7fW3UA0OQ0IQ2d6Zl2x/a6vVRs3bAY0ECOSHHeL5jD+SbOpOCUEi0y1DgHEn9Qn1AQ==}
@@ -7403,8 +7680,8 @@ packages:
     resolution: {integrity: sha512-o5vL7aDWatOTX8LzaS1WMoaoxIiLRQJuIKKe2wAw6IeULDHaqbiqiggmx+pKvZDb1Sj+pE46Sn1T7lCqfFtg1Q==}
     engines: {node: '>=16'}
 
-  markdown-it@15.2.0:
-    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
+  markdown-it@15.2.1:
+    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -7688,8 +7965,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.21:
-    resolution: {integrity: sha512-MhIDAXkYLC3dd86HJ0tXjjwa1f0KqNG9God8K4clEF1RoSPN2ewMH9qbglXX2r/ik/S1ihBgFUWYVre2jwTpVg==}
+  minimatch@11.0.22:
+    resolution: {integrity: sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -8300,6 +8577,9 @@ packages:
   prosemirror-menu@1.3.2:
     resolution: {integrity: sha512-6VgUJTYod0nMBlCaYJGhXGLu7Gt4AvcwcOq0YfJCY/6Uh+3S7UsWhpy6rJFCBFOmonq1hD8KyWOtZhkppd4YPg==}
 
+  prosemirror-model@1.25.13:
+    resolution: {integrity: sha512-MlDMWGjYXaYOeCiO17jcybntCOzPnN+97U0809ke2QsgPtxW3n5/sD6ZKyJONUgMw1iP93ohZTjeKjnRJ7L6kQ==}
+
   prosemirror-model@1.25.4:
     resolution: {integrity: sha512-PIM7E43PBxKce8OQeezAs9j4TP+5yDpZVbuurd1h5phUxEKIu+G2a+EUZzIC5nS1mJktDJWzbqS23n1tsAf5QA==}
 
@@ -8819,6 +9099,9 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
+  sisteransi@1.0.5:
+    resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
+
   sisteransi@2.0.1:
     resolution: {integrity: sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==}
     engines: {node: '>=20'}
@@ -9025,13 +9308,18 @@ packages:
     engines: {node: '>=12.0.0'}
     hasBin: true
 
+  style-dictionary@5.7.1:
+    resolution: {integrity: sha512-qO9WsyR5jZWz8+5JRtehn7HF8YAvm+Jd8UxiYHtvZhYSNwfMfAVOBK1anjdZwbH+njFb7xuQsjqpD+djPXErcw==}
+    engines: {node: '>=22.0.0'}
+    hasBin: true
+
   style-dictionary@5.8.0:
     resolution: {integrity: sha512-RqOa3FF+9Dol5kP8KKtr5oqVijz1TPbs53+lBj9aMJy/JVPwl1pRj/4IzdnvDWXZaePYaO8Z5zgBTvcjeGh6cA==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  style-to-object@2.0.2:
-    resolution: {integrity: sha512-QmbXPUylqU80HAgTOJeEOdbA40W9KtxmjMhQy+tq+b8F2aoh3aQLuy82hh2jm2qsC9hR9eI0+eQidTMydKcqRA==}
+  style-to-object@2.0.3:
+    resolution: {integrity: sha512-ZxUniUoZw9TC4d2lfubRncFpsKpNptMlXUo/Rn4kfuPUyBcQsEzrMcJ2oryqkZ2OIEo4KgZVcjzytK9s0SKjrA==}
 
   stylelint-config-recommended-scss@14.1.0:
     resolution: {integrity: sha512-bhaMhh1u5dQqSsf6ri2GVWWQW5iUjBYgcHkh7SgDDn92ijoItC/cfO/W+fpXshgTQWhwFkP1rVcewcv4jaftRg==}
@@ -9859,6 +10147,10 @@ packages:
   whatwg-fetch@3.6.20:
     resolution: {integrity: sha512-EqhiFU6daOA8kpjOWTL0olhVOF3i7OrFzSYiGsEMB8GcXS+RrzauAERX65xMeNWVqxA6HXH2m69Z9LaKKdisfg==}
 
+  whatwg-mimetype@3.0.0:
+    resolution: {integrity: sha512-nt+N2dzIutVRxARx1nghPKGv1xHikU7HKdfafKkLNLindmPU/ch3U31NOCGGA/dmPcmb1VlofO0vnKAcsm0o/Q==}
+    engines: {node: '>=12'}
+
   whatwg-mimetype@4.0.0:
     resolution: {integrity: sha512-QaKxh0eNIi2mE9p2vEdzfagOKHCcj1pJ56EEHGQOVxp8r9/iszLUUV7v89x9O1p/T+NlTM5W7jW6+cz4Fq1YVg==}
     engines: {node: '>=18'}
@@ -9979,6 +10271,9 @@ packages:
 
   xmlchars@2.2.0:
     resolution: {integrity: sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==}
+
+  xstate@5.33.3:
+    resolution: {integrity: sha512-AnDRjS/GyKHmbA1PyhVCYBqYsA7EGe3KGgeD0ht3NFsXzoz7leX/HQDFX9QlHFJ/ltLHPsgChJYwPzRvB/0b4g==}
 
   xxhash-wasm@1.1.0:
     resolution: {integrity: sha512-147y/6YNh+tlp6nd/2pWq38i9h6mz/EuQ6njIrmW8D1BS5nCqs0P6DG+m6zTGnNz5I+uhZ0SHxBs9BsPrwcKDA==}
@@ -10510,7 +10805,7 @@ snapshots:
       '@astrojs/runtime': 0.1.5
       common-ancestor-path: 2.0.0
       devalue: 6.0.4
-      magic-string: 1.5.2
+      magic-string: 1.5.3
       rolldown: 1.5.1
       smol-toml: 1.9.1
       vite: 8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
@@ -10864,11 +11159,23 @@ snapshots:
       human-id: 4.2.2
       yaml: 2.9.1
 
+  '@clack/core@1.5.1':
+    dependencies:
+      fast-wrap-ansi: 0.2.4
+      sisteransi: 1.0.5
+
   '@clack/core@1.6.0':
     dependencies:
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.4
       sisteransi: 2.0.1
+
+  '@clack/prompts@1.8.1':
+    dependencies:
+      '@clack/core': 1.5.1
+      fast-string-width: 3.0.2
+      fast-wrap-ansi: 0.2.4
+      sisteransi: 1.0.5
 
   '@clack/prompts@1.9.0':
     dependencies:
@@ -10877,7 +11184,7 @@ snapshots:
       fast-wrap-ansi: 0.2.4
       sisteransi: 2.0.1
 
-  '@colordx/core@7.6.0': {}
+  '@colordx/core@7.6.1': {}
 
   '@csstools/cascade-layer-name-parser@3.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)':
     dependencies:
@@ -11157,6 +11464,17 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
+  '@floating-ui/core@1.8.1':
+    dependencies:
+      '@floating-ui/utils': 0.2.13
+
+  '@floating-ui/dom@1.8.1':
+    dependencies:
+      '@floating-ui/core': 1.8.1
+      '@floating-ui/utils': 0.2.13
+
+  '@floating-ui/utils@0.2.13': {}
+
   '@fontsource/fira-code@5.2.7': {}
 
   '@fontsource/fira-sans@5.2.7': {}
@@ -11188,6 +11506,12 @@ snapshots:
   '@formatjs/intl-localematcher@0.6.2':
     dependencies:
       tslib: 2.9.1
+
+  '@gemeente-denhaag/descriptionlist@4.1.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
 
   '@gemeente-denhaag/iconbutton@3.1.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -11233,6 +11557,11 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
+  '@gemeente-denhaag/number-badge@2.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
   '@gemeente-denhaag/number-badge@2.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
@@ -11246,6 +11575,15 @@ snapshots:
       clsx: 2.1.1
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
+
+  '@gemeente-denhaag/side-navigation@4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@gemeente-denhaag/iconbutton': 3.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gemeente-denhaag/number-badge': 2.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      clsx: 2.1.1
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
 
   '@gemeente-denhaag/side-navigation@4.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
@@ -11504,7 +11842,7 @@ snapshots:
       wrap-ansi: 8.1.0
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
-  '@isaacs/nonrecursive-glob-match@1.1.9': {}
+  '@isaacs/nonrecursive-glob-match@1.1.10': {}
 
   '@istanbuljs/schema@0.1.6': {}
 
@@ -11712,6 +12050,10 @@ snapshots:
   '@lit/context@1.1.6':
     dependencies:
       '@lit/reactive-element': 2.1.2
+
+  '@lit/localize@0.12.2':
+    dependencies:
+      lit: 3.3.3
 
   '@lit/reactive-element@2.1.2':
     dependencies:
@@ -11921,6 +12263,8 @@ snapshots:
 
   '@nl-design-system-candidate/number-badge-css@1.1.3': {}
 
+  '@nl-design-system-candidate/number-badge-css@1.1.6': {}
+
   '@nl-design-system-candidate/number-badge-docs@1.2.1': {}
 
   '@nl-design-system-candidate/number-badge-tokens@2.0.3': {}
@@ -11970,6 +12314,137 @@ snapshots:
   '@nl-design-system-candidate/unordered-list-docs@1.0.1': {}
 
   '@nl-design-system-candidate/unordered-list-tokens@1.0.1': {}
+
+  '@nl-design-system-community/clippy-a11y-validator@1.0.0(@babel/runtime@7.28.6)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+    dependencies:
+      '@clack/prompts': 1.8.1
+      '@nl-design-system-unstable/documentation': 2.2.0(@babel/runtime@7.28.6)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      diff: 9.0.0
+      happy-dom: 21.0.4
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+      - '@babel/runtime'
+      - '@vitest/browser'
+      - bufferutil
+      - date-fns
+      - react-vega
+      - supports-color
+      - utf-8-validate
+      - vega
+      - vite
+      - vitest
+
+  '@nl-design-system-community/clippy-alt-text-wizard@0.2.4':
+    dependencies:
+      '@lit/localize': 0.12.2
+      '@nl-design-system-community/clippy-components': 3.10.1
+      lit: 3.3.3
+      xstate: 5.33.3
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+
+  '@nl-design-system-community/clippy-components@3.10.1':
+    dependencies:
+      '@amsterdam/design-system-css': 4.5.0
+      '@gemeente-denhaag/iconbutton': 3.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gemeente-denhaag/side-navigation': 4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@nl-design-system-candidate/button-css': 2.0.0
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-css': 4.0.0
+      '@nl-design-system-candidate/code-tokens': 3.0.0
+      '@nl-design-system-candidate/color-sample-css': 1.0.6
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-css': 1.0.5
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/heading-css': 2.0.0
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-css': 3.0.0
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-css': 3.0.0
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@nl-design-system-community/design-tokens-schema': 2.8.0
+      '@nl-design-system-community/ma-navigation-bar-css': 0.0.1
+      '@projectwallace/css-parser': 0.19.3
+      '@tabler/icons': 3.50.0
+      '@utrecht/breadcrumb-nav-css': 3.0.1
+      '@utrecht/combobox-css': 3.0.1
+      '@utrecht/customizable-text-input-css': 1.0.1
+      '@utrecht/data-list-css': 3.0.1
+      '@utrecht/form-label-css': 3.0.1
+      '@utrecht/link-css': 3.0.1
+      '@utrecht/listbox-css': 3.0.1
+      '@utrecht/select-css': 3.0.1
+      '@utrecht/table-css': 3.0.1
+      '@utrecht/textbox-css': 4.1.0
+      '@utrecht/unordered-list-css': 3.1.1
+      colorjs.io: 0.7.1
+      debounce: 3.0.0
+      dequal: 2.0.3
+      lit: 3.3.3
+      memoize: 11.0.0
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      style-dictionary: 5.7.1
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+
+  '@nl-design-system-community/clippy-components@3.11.2':
+    dependencies:
+      '@amsterdam/design-system-css': 4.5.0
+      '@gemeente-denhaag/iconbutton': 3.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gemeente-denhaag/side-navigation': 4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@nl-design-system-candidate/button-css': 2.0.0
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-css': 4.0.0
+      '@nl-design-system-candidate/code-tokens': 3.0.0
+      '@nl-design-system-candidate/color-sample-css': 1.0.6
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-css': 1.0.5
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/heading-css': 2.0.0
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-css': 3.0.0
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-css': 3.0.0
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@nl-design-system-community/design-tokens-schema': 2.8.1
+      '@nl-design-system-community/ma-navigation-bar-css': 0.0.1
+      '@projectwallace/css-parser': 0.19.3
+      '@tabler/icons': 3.50.0
+      '@utrecht/breadcrumb-nav-css': 3.0.1
+      '@utrecht/combobox-css': 3.0.1
+      '@utrecht/customizable-text-input-css': 1.0.1
+      '@utrecht/data-list-css': 3.0.1
+      '@utrecht/form-label-css': 3.0.1
+      '@utrecht/link-css': 3.0.1
+      '@utrecht/listbox-css': 3.0.1
+      '@utrecht/select-css': 3.0.1
+      '@utrecht/table-css': 3.0.1
+      '@utrecht/textbox-css': 4.1.0
+      '@utrecht/unordered-list-css': 3.1.1
+      colorjs.io: 0.7.1
+      debounce: 3.0.0
+      dequal: 2.0.3
+      dlv: 1.1.3
+      lit: 3.3.3
+      memoize: 11.0.0
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      style-dictionary: 5.7.1
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
 
   '@nl-design-system-community/clippy-components@3.16.1':
     dependencies:
@@ -12046,6 +12521,50 @@ snapshots:
       es-toolkit: 1.53.2
       zod: 4.6.7
 
+  '@nl-design-system-community/design-tokens-schema@2.8.0':
+    dependencies:
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-tokens': 3.0.0
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@nl-design-system-unstable/basis-design-tokens': 3.1.1
+      '@projectwallace/css-parser': 0.19.3
+      colorjs.io: 0.7.1
+      dequal: 2.0.3
+      dlv: 1.1.3
+      dset: 3.1.4
+      es-toolkit: 1.53.1
+      zod: 4.6.7
+
+  '@nl-design-system-community/design-tokens-schema@2.8.1':
+    dependencies:
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-tokens': 3.0.0
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@nl-design-system-unstable/basis-design-tokens': 3.1.1
+      '@projectwallace/css-parser': 0.19.3
+      colorjs.io: 0.7.1
+      dequal: 2.0.3
+      dlv: 1.1.3
+      dset: 3.1.4
+      es-toolkit: 1.53.1
+      zod: 4.6.7
+
   '@nl-design-system-community/design-tokens-schema@2.9.0':
     dependencies:
       '@nl-design-system-candidate/button-tokens': 1.0.0
@@ -12067,6 +12586,102 @@ snapshots:
       dset: 3.1.4
       es-toolkit: 1.53.2
       zod: 4.6.7
+
+  '@nl-design-system-community/documentation-components@1.0.0(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+    dependencies:
+      '@amsterdam/design-system-css': 4.4.0
+      '@amsterdam/design-system-react': 4.4.0(@amsterdam/design-system-css@4.4.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gemeente-denhaag/iconbutton': 3.1.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gemeente-denhaag/side-navigation': 4.1.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@nl-design-system-candidate/button-css': 1.1.0
+      '@nl-design-system-candidate/button-react': 1.1.0(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/code-block-css': 1.2.0
+      '@nl-design-system-candidate/code-block-react': 1.4.0(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/code-css': 3.0.0
+      '@nl-design-system-candidate/code-react': 1.2.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/data-badge-css': 1.0.5
+      '@nl-design-system-candidate/data-badge-react': 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/heading-css': 1.1.3
+      '@nl-design-system-candidate/heading-react': 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/link-css': 2.0.3
+      '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/mark-css': 1.0.5
+      '@nl-design-system-candidate/paragraph-css': 2.1.3
+      '@nl-design-system-candidate/paragraph-react': 2.2.2(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/skip-link-css': 1.0.5
+      '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-community/documentation-i18n': 0.0.0
+      '@nl-design-system-community/documentation-index': 0.0.0
+      '@prettier/sync': 0.6.1(prettier@3.8.1)
+      '@rijkshuisstijl-community/card-css': 1.0.0
+      '@rijkshuisstijl-community/card-react': 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@utrecht/accordion-css': 4.0.1
+      '@utrecht/action-group-css': 4.0.1
+      '@utrecht/blockquote-css': 3.0.1
+      '@utrecht/body-css': 4.0.0
+      '@utrecht/body-react': 0.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/breadcrumb-nav-css': 3.0.0
+      '@utrecht/button-css': 4.0.1
+      '@utrecht/button-group-css': 3.0.1
+      '@utrecht/button-link-css': 3.0.1
+      '@utrecht/card-css': 2.0.1
+      '@utrecht/checkbox-css': 3.0.1
+      '@utrecht/color-sample-css': 3.0.1
+      '@utrecht/custom-checkbox-css': 3.0.1
+      '@utrecht/drawer-css': 3.0.1
+      '@utrecht/emphasis-css': 3.0.1
+      '@utrecht/figure-css': 3.0.1
+      '@utrecht/form-field-css': 3.0.1
+      '@utrecht/form-field-description-css': 3.0.1
+      '@utrecht/form-fieldset-css': 3.0.1
+      '@utrecht/form-label-css': 3.0.1
+      '@utrecht/icon-css': 4.0.1
+      '@utrecht/img-css': 3.0.1
+      '@utrecht/link-css': 3.0.1
+      '@utrecht/link-list-css': 4.0.0
+      '@utrecht/nav-bar-css': 3.1.0
+      '@utrecht/nav-bar-react': 1.1.0(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/nav-list-css': 2.0.0
+      '@utrecht/note-css': 1.0.0
+      '@utrecht/note-react': 1.0.0(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/ordered-list-css': 4.0.1
+      '@utrecht/page-body-css': 2.0.0
+      '@utrecht/page-body-react': 1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/page-footer-css': 4.0.0
+      '@utrecht/page-footer-react': 1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/page-header-css': 3.0.0
+      '@utrecht/page-header-react': 1.0.10(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/page-layout-css': 4.0.0
+      '@utrecht/page-layout-react': 1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/root-css': 4.1.0
+      '@utrecht/root-react': 1.0.17(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/separator-css': 3.0.1
+      '@utrecht/spotlight-section-css': 3.0.2
+      '@utrecht/table-css': 3.0.1
+      '@utrecht/textarea-css': 4.0.1
+      '@utrecht/textbox-css': 4.0.1
+      '@utrecht/textbox-react': 1.0.16(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/unordered-list-css': 3.1.1
+      dompurify: 3.4.17
+      prettier: 3.8.1
+      prismjs: 1.30.0
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+      - '@babel/runtime'
+      - '@vitest/browser'
+      - date-fns
+      - react
+      - react-dom
+      - react-vega
+      - supports-color
+      - vega
+      - vite
+      - vitest
+
+  '@nl-design-system-community/documentation-i18n@0.0.0': {}
+
+  '@nl-design-system-community/documentation-index@0.0.0': {}
 
   '@nl-design-system-community/editor-react@1.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -12095,6 +12710,77 @@ snapshots:
       lit: 3.3.1
       prosemirror-model: 1.25.4
 
+  '@nl-design-system-community/editor@4.0.4(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+    dependencies:
+      '@amsterdam/design-system-css': 4.5.0
+      '@gemeente-denhaag/descriptionlist': 4.1.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@lit/localize': 0.12.2
+      '@nl-design-system-candidate/button-css': 2.0.0
+      '@nl-design-system-candidate/data-badge-css': 1.0.5
+      '@nl-design-system-candidate/link-css': 3.0.0
+      '@nl-design-system-candidate/number-badge-css': 1.1.6
+      '@nl-design-system-community/clippy-a11y-validator': 1.0.0(@babel/runtime@7.28.6)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@nl-design-system-community/clippy-alt-text-wizard': 0.2.4
+      '@nl-design-system-community/clippy-components': 3.11.2
+      '@tabler/icons': 3.50.0
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/extension-blockquote': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-bold': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-bubble-menu': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-code': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-code-block': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-document': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-dropcursor': 3.32.2(@tiptap/extensions@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2))
+      '@tiptap/extension-file-handler': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/extension-text-style@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2)))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-hard-break': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-heading': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-highlight': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-horizontal-rule': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-image': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-italic': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-link': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-list': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-paragraph': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-strike': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-subscript': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-superscript': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-table': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/extension-text': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-text-align': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-text-style': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extension-underline': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/extensions': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+      '@utrecht/blockquote-css': 3.0.1
+      '@utrecht/drawer-css': 3.1.0
+      '@utrecht/form-field-css': 3.0.1
+      '@utrecht/form-label-css': 3.0.1
+      '@utrecht/img-css': 3.0.1
+      '@utrecht/ordered-list-css': 4.0.1
+      '@utrecht/separator-css': 3.0.1
+      '@utrecht/subscript-css': 3.0.1
+      '@utrecht/superscript-css': 3.0.1
+      '@utrecht/table-css': 3.0.1
+      '@utrecht/textbox-css': 4.1.0
+      '@utrecht/unordered-list-css': 4.0.0
+      lit: 3.3.3
+      prosemirror-model: 1.25.13
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+      - '@babel/runtime'
+      - '@vitest/browser'
+      - bufferutil
+      - date-fns
+      - react
+      - react-dom
+      - react-vega
+      - supports-color
+      - utf-8-validate
+      - vega
+      - vite
+      - vitest
+
   '@nl-design-system-community/ma-design-tokens@9.2.0': {}
 
   '@nl-design-system-community/ma-navigation-bar-css@0.0.1': {}
@@ -12110,9 +12796,56 @@ snapshots:
 
   '@nl-design-system-unstable/basis-design-tokens@3.1.1': {}
 
+  '@nl-design-system-unstable/documentation@2.2.0(@babel/runtime@7.28.6)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+    dependencies:
+      '@nl-design-system-candidate/button-docs': 1.0.2
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-docs': 1.2.1
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-docs': 1.1.2
+      '@nl-design-system-candidate/code-tokens': 2.0.4
+      '@nl-design-system-candidate/color-sample-docs': 1.2.2
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-docs': 1.2.0
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/form-field-description-tokens': 1.0.0
+      '@nl-design-system-candidate/form-field-error-message-tokens': 1.0.0
+      '@nl-design-system-candidate/heading-css': 1.1.3
+      '@nl-design-system-candidate/heading-docs': 1.2.1
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-docs': 1.2.1
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-docs': 1.2.1
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-docs': 1.2.1
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-docs': 1.2.1
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-docs': 1.2.1
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@nl-design-system-community/documentation-components': 1.0.0(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@nl-design-system-unstable/basis-design-tokens': 3.1.1
+      '@nl-design-system/component-progress': 1.1.20
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+      - '@babel/runtime'
+      - '@vitest/browser'
+      - date-fns
+      - react-vega
+      - supports-color
+      - vega
+      - vite
+      - vitest
+
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2': {}
 
   '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0': {}
+
+  '@nl-design-system/component-progress@1.1.20': {}
 
   '@nl-design-system/component-progress@1.1.24': {}
 
@@ -12236,22 +12969,24 @@ snapshots:
 
   '@projectwallace/color-sorter@9.0.0':
     dependencies:
-      '@colordx/core': 7.6.0
+      '@colordx/core': 7.6.1
 
-  '@projectwallace/css-analyzer@10.2.0':
+  '@projectwallace/css-analyzer@10.2.1':
     dependencies:
-      '@projectwallace/css-parser': 0.20.1
+      '@projectwallace/css-parser': 0.21.0
 
   '@projectwallace/css-design-tokens@0.12.3':
     dependencies:
-      '@colordx/core': 7.6.0
+      '@colordx/core': 7.6.1
       '@projectwallace/color-sorter': 9.0.0
-      '@projectwallace/css-analyzer': 10.2.0
+      '@projectwallace/css-analyzer': 10.2.1
       '@projectwallace/css-parser': 0.20.0
+
+  '@projectwallace/css-parser@0.19.3': {}
 
   '@projectwallace/css-parser@0.20.0': {}
 
-  '@projectwallace/css-parser@0.20.1': {}
+  '@projectwallace/css-parser@0.21.0': {}
 
   '@puppeteer/browsers@2.13.2(bare-buffer@3.7.4)(supports-color@7.2.0)':
     dependencies:
@@ -12272,10 +13007,10 @@ snapshots:
 
   '@rijkshuisstijl-community/card-css@1.0.0': {}
 
-  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@rijkshuisstijl-community/card-css': 1.0.0
-      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@utrecht/component-library-react': 13.0.1(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -12289,10 +13024,10 @@ snapshots:
       - vite
       - vitest
 
-  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@rijkshuisstijl-community/card-css': 1.0.0
-      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@utrecht/component-library-react': 13.0.1(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -12308,12 +13043,12 @@ snapshots:
 
   '@rijkshuisstijl-community/link-css@1.0.1': {}
 
-  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.28.6)(react@18.3.1)
       '@rijkshuisstijl-community/link-css': 1.0.1
       '@vitejs/plugin-react': 4.7.0(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
-      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
@@ -12323,12 +13058,12 @@ snapshots:
       - vite
       - vitest
 
-  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.20)(react@18.3.1)
       '@rijkshuisstijl-community/link-css': 1.0.1
       '@vitejs/plugin-react': 4.7.0(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
-      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
@@ -12600,6 +13335,8 @@ snapshots:
 
   '@tabler/icons@3.35.0': {}
 
+  '@tabler/icons@3.50.0': {}
+
   '@tabler/icons@3.55.0': {}
 
   '@tabler/icons@3.61.0': {}
@@ -12615,7 +13352,7 @@ snapshots:
       picocolors: 1.1.1
       pretty-format: 27.5.1
 
-  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@adobe/css-tools': 4.5.0
       '@testing-library/dom': 10.4.2
@@ -12625,7 +13362,7 @@ snapshots:
       picocolors: 1.1.1
       redent: 3.0.0
     optionalDependencies:
-      vitest: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+      vitest: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.27))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -12641,47 +13378,169 @@ snapshots:
     dependencies:
       '@tiptap/pm': 3.10.2
 
+  '@tiptap/core@3.32.2(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-blockquote@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
   '@tiptap/extension-bold@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
+
+  '@tiptap/extension-bold@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-bubble-menu@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@floating-ui/dom': 1.8.1
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-code-block@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-code@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
 
   '@tiptap/extension-document@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
 
+  '@tiptap/extension-document@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-dropcursor@3.32.2(@tiptap/extensions@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/extensions': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-file-handler@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/extension-text-style@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2)))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/extension-text-style': 3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))
+      '@tiptap/pm': 3.32.2
+
   '@tiptap/extension-hard-break@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
+
+  '@tiptap/extension-hard-break@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
 
   '@tiptap/extension-heading@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
 
+  '@tiptap/extension-heading@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-highlight@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-horizontal-rule@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-image@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
   '@tiptap/extension-italic@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
+
+  '@tiptap/extension-italic@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-link@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+      linkifyjs: 4.4.0
 
   '@tiptap/extension-list@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))(@tiptap/pm@3.10.2)':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
       '@tiptap/pm': 3.10.2
 
+  '@tiptap/extension-list@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
   '@tiptap/extension-paragraph@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
+
+  '@tiptap/extension-paragraph@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-strike@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-subscript@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-superscript@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-table@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
+
+  '@tiptap/extension-text-align@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
+  '@tiptap/extension-text-style@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
 
   '@tiptap/extension-text@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
 
+  '@tiptap/extension-text@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+
   '@tiptap/extension-underline@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
+
+  '@tiptap/extension-underline@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
 
   '@tiptap/extensions@3.10.2(@tiptap/core@3.10.2(@tiptap/pm@3.10.2))(@tiptap/pm@3.10.2)':
     dependencies:
       '@tiptap/core': 3.10.2(@tiptap/pm@3.10.2)
       '@tiptap/pm': 3.10.2
+
+  '@tiptap/extensions@3.32.2(@tiptap/core@3.32.2(@tiptap/pm@3.32.2))(@tiptap/pm@3.32.2)':
+    dependencies:
+      '@tiptap/core': 3.32.2(@tiptap/pm@3.32.2)
+      '@tiptap/pm': 3.32.2
 
   '@tiptap/pm@3.10.2':
     dependencies:
@@ -12701,6 +13560,22 @@ snapshots:
       prosemirror-state: 1.4.4
       prosemirror-tables: 1.8.5
       prosemirror-trailing-node: 3.0.0(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.45.0)
+      prosemirror-transform: 1.13.1
+      prosemirror-view: 1.45.0
+
+  '@tiptap/pm@3.32.2':
+    dependencies:
+      prosemirror-changeset: 2.5.0
+      prosemirror-commands: 1.7.3
+      prosemirror-dropcursor: 1.8.4
+      prosemirror-gapcursor: 1.4.1
+      prosemirror-history: 1.5.3
+      prosemirror-inputrules: 1.7.0
+      prosemirror-keymap: 1.2.3
+      prosemirror-model: 1.25.13
+      prosemirror-schema-list: 1.6.1
+      prosemirror-state: 1.4.4
+      prosemirror-tables: 1.8.5
       prosemirror-transform: 1.13.1
       prosemirror-view: 1.45.0
 
@@ -12813,6 +13688,12 @@ snapshots:
   '@types/unist@2.0.11': {}
 
   '@types/unist@3.0.3': {}
+
+  '@types/whatwg-mimetype@3.0.2': {}
+
+  '@types/ws@8.18.2':
+    dependencies:
+      '@types/node': 26.6.12
 
   '@types/yauzl@2.10.3':
     dependencies:
@@ -12982,7 +13863,7 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3(supports-color@7.2.0)
-      minimatch: 11.0.21
+      minimatch: 11.0.22
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -13893,6 +14774,8 @@ snapshots:
 
   '@utrecht/drawer-css@3.0.1': {}
 
+  '@utrecht/drawer-css@3.1.0': {}
+
   '@utrecht/emphasis-css@2.0.1': {}
 
   '@utrecht/emphasis-css@3.0.1': {}
@@ -14305,6 +15188,14 @@ snapshots:
 
   '@utrecht/page-layout-css@4.0.0': {}
 
+  '@utrecht/page-layout-react@1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@utrecht/page-layout-css': 4.0.0
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+
   '@utrecht/page-layout-react@1.0.11(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@babel/runtime': 7.29.20
@@ -14345,7 +15236,17 @@ snapshots:
 
   '@utrecht/root-css@2.0.1': {}
 
+  '@utrecht/root-css@4.1.0': {}
+
   '@utrecht/root-css@4.1.2': {}
+
+  '@utrecht/root-react@1.0.17(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@utrecht/root-css': 4.1.2
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
 
   '@utrecht/root-react@1.0.17(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -14369,11 +15270,17 @@ snapshots:
 
   '@utrecht/spotlight-section-css@2.0.1': {}
 
+  '@utrecht/spotlight-section-css@3.0.2': {}
+
   '@utrecht/status-badge-css@1.0.0': {}
 
   '@utrecht/subscript-css@2.0.1': {}
 
+  '@utrecht/subscript-css@3.0.1': {}
+
   '@utrecht/superscript-css@2.0.1': {}
+
+  '@utrecht/superscript-css@3.0.1': {}
 
   '@utrecht/surface-css@2.0.1': {}
 
@@ -14491,7 +15398,7 @@ snapshots:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
 
-  '@vitest/coverage-v8@3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@vitest/coverage-v8@3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@bcoe/v8-coverage': 1.0.2
@@ -14506,7 +15413,7 @@ snapshots:
       std-env: 3.10.0
       test-exclude: 7.0.2
       tinyrainbow: 2.0.0
-      vitest: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+      vitest: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - supports-color
 
@@ -14616,7 +15523,7 @@ snapshots:
 
   '@vscode/l10n@0.0.18': {}
 
-  '@zip.js/zip.js@2.28.0': {}
+  '@zip.js/zip.js@2.28.1': {}
 
   accepts@1.3.9:
     dependencies:
@@ -14860,7 +15767,7 @@ snapshots:
       html-escaper: 3.0.3
       http-cache-semantics: 4.3.0
       jsonc-parser: 3.3.1
-      magic-string: 1.5.2
+      magic-string: 1.5.3
       magicast: 0.5.5
       mri: 1.2.0
       mrmime: 2.0.1
@@ -15044,6 +15951,10 @@ snapshots:
       update-browserslist-db: 1.4.0(browserslist@4.30.0)
 
   buffer-crc32@0.2.13: {}
+
+  buffer-image-size@0.6.4:
+    dependencies:
+      '@types/node': 26.6.12
 
   buffer@6.0.3:
     dependencies:
@@ -15500,6 +16411,8 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.28.6
 
+  debounce@3.0.0: {}
+
   debounce@4.0.0: {}
 
   debug@2.6.9(supports-color@7.2.0):
@@ -15808,6 +16721,8 @@ snapshots:
       is-symbol: 1.1.1
 
   es-toolkit@1.45.1: {}
+
+  es-toolkit@1.53.1: {}
 
   es-toolkit@1.53.2: {}
 
@@ -16396,7 +17311,7 @@ snapshots:
 
   glob@14.0.6:
     dependencies:
-      minimatch: 11.0.21
+      minimatch: 11.0.22
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -16460,6 +17375,19 @@ snapshots:
       radix3: 1.1.2
       ufo: 1.6.4
       uncrypto: 0.1.3
+
+  happy-dom@21.0.4:
+    dependencies:
+      '@types/node': 26.6.12
+      '@types/whatwg-mimetype': 3.0.2
+      '@types/ws': 8.18.2
+      buffer-image-size: 0.6.4
+      entities: 7.0.1
+      whatwg-mimetype: 3.0.0
+      ws: 8.23.4
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
 
   hard-rejection@2.1.0: {}
 
@@ -16576,7 +17504,7 @@ snapshots:
       mdast-util-mdxjs-esm: 2.0.1(supports-color@7.2.0)
       property-information: 7.2.0
       space-separated-tokens: 2.0.2
-      style-to-object: 2.0.2
+      style-to-object: 2.0.3
       unist-util-position: 5.0.0
       zwitch: 2.0.4
     transitivePeerDependencies:
@@ -16610,7 +17538,7 @@ snapshots:
       mdast-util-mdxjs-esm: 2.0.1(supports-color@7.2.0)
       property-information: 7.2.0
       space-separated-tokens: 2.0.2
-      style-to-object: 2.0.2
+      style-to-object: 2.0.3
       unist-util-position: 5.0.0
       vfile-message: 4.0.4
     transitivePeerDependencies:
@@ -16764,7 +17692,7 @@ snapshots:
 
   ini@1.3.8: {}
 
-  inline-style-parser@0.2.9: {}
+  inline-style-parser@0.2.10: {}
 
   inquirer@6.5.2:
     dependencies:
@@ -17265,6 +18193,8 @@ snapshots:
     dependencies:
       uc.micro: 3.0.0
 
+  linkifyjs@4.4.0: {}
+
   lint-staged@15.5.2(supports-color@7.2.0):
     dependencies:
       chalk: 5.6.2
@@ -17409,7 +18339,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.2:
+  magic-string@1.5.3:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -17441,7 +18371,7 @@ snapshots:
 
   markdown-extensions@2.0.0: {}
 
-  markdown-it@15.2.0:
+  markdown-it@15.2.1:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
@@ -18039,9 +18969,9 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.6
 
-  minimatch@11.0.21:
+  minimatch@11.0.22:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.9
+      '@isaacs/nonrecursive-glob-match': 1.1.10
       brace-expansion: 5.1.6
 
   minimatch@3.1.5:
@@ -18649,7 +19579,7 @@ snapshots:
 
   prosemirror-commands@1.7.3:
     dependencies:
-      prosemirror-model: 1.25.4
+      prosemirror-model: 1.25.13
       prosemirror-state: 1.4.4
       prosemirror-transform: 1.13.1
 
@@ -18662,7 +19592,7 @@ snapshots:
   prosemirror-gapcursor@1.4.1:
     dependencies:
       prosemirror-keymap: 1.2.3
-      prosemirror-model: 1.25.4
+      prosemirror-model: 1.25.13
       prosemirror-state: 1.4.4
       prosemirror-view: 1.45.0
 
@@ -18685,7 +19615,7 @@ snapshots:
 
   prosemirror-markdown@1.14.3:
     dependencies:
-      markdown-it: 15.2.0
+      markdown-it: 15.2.1
       prosemirror-model: 1.25.4
 
   prosemirror-menu@1.3.2:
@@ -18694,6 +19624,10 @@ snapshots:
       prosemirror-commands: 1.7.3
       prosemirror-history: 1.5.3
       prosemirror-state: 1.4.4
+
+  prosemirror-model@1.25.13:
+    dependencies:
+      orderedmap: 2.1.1
 
   prosemirror-model@1.25.4:
     dependencies:
@@ -18709,20 +19643,20 @@ snapshots:
 
   prosemirror-schema-list@1.6.1:
     dependencies:
-      prosemirror-model: 1.25.4
+      prosemirror-model: 1.25.13
       prosemirror-state: 1.4.4
       prosemirror-transform: 1.13.1
 
   prosemirror-state@1.4.4:
     dependencies:
-      prosemirror-model: 1.25.4
+      prosemirror-model: 1.25.13
       prosemirror-transform: 1.13.1
       prosemirror-view: 1.45.0
 
   prosemirror-tables@1.8.5:
     dependencies:
       prosemirror-keymap: 1.2.3
-      prosemirror-model: 1.25.4
+      prosemirror-model: 1.25.13
       prosemirror-state: 1.4.4
       prosemirror-transform: 1.13.1
       prosemirror-view: 1.45.0
@@ -18741,7 +19675,7 @@ snapshots:
 
   prosemirror-view@1.45.0:
     dependencies:
-      prosemirror-model: 1.26.0
+      prosemirror-model: 1.25.13
       prosemirror-state: 1.4.4
       prosemirror-transform: 1.13.1
 
@@ -19512,6 +20446,8 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
+  sisteransi@1.0.5: {}
+
   sisteransi@2.0.1: {}
 
   sitemap@9.0.1:
@@ -19758,12 +20694,12 @@ snapshots:
       lodash: 4.18.1
       tinycolor2: 1.6.0
 
-  style-dictionary@5.8.0:
+  style-dictionary@5.7.1:
     dependencies:
       '@bundled-es-modules/deepmerge': 4.3.2
       '@bundled-es-modules/glob': 13.0.6
       '@bundled-es-modules/memfs': 4.17.0
-      '@zip.js/zip.js': 2.28.0
+      '@zip.js/zip.js': 2.28.1
       chalk: 5.6.2
       change-case: 5.4.4
       colorjs.io: 0.5.2
@@ -19774,9 +20710,25 @@ snapshots:
       prettier: 3.10.3
       tinycolor2: 1.6.0
 
-  style-to-object@2.0.2:
+  style-dictionary@5.8.0:
     dependencies:
-      inline-style-parser: 0.2.9
+      '@bundled-es-modules/deepmerge': 4.3.2
+      '@bundled-es-modules/glob': 13.0.6
+      '@bundled-es-modules/memfs': 4.17.0
+      '@zip.js/zip.js': 2.28.1
+      chalk: 5.6.2
+      change-case: 5.4.4
+      colorjs.io: 0.5.2
+      commander: 12.1.0
+      is-plain-obj: 4.1.0
+      json5: 2.2.3
+      path-unified: 0.2.0
+      prettier: 3.10.3
+      tinycolor2: 1.6.0
+
+  style-to-object@2.0.3:
+    dependencies:
+      inline-style-parser: 0.2.10
 
   stylelint-config-recommended-scss@14.1.0(postcss@8.5.35)(stylelint@16.26.1(supports-color@7.2.0)(typescript@5.9.3)):
     dependencies:
@@ -20383,7 +21335,7 @@ snapshots:
     optionalDependencies:
       vite: 8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
 
-  vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
+  vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.11
       '@vitest/mocker': 4.1.11(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
@@ -20407,11 +21359,12 @@ snapshots:
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.11
+      happy-dom: 21.0.4
       jsdom: 30.1.2
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
+  vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.11
       '@vitest/mocker': 4.1.11(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
@@ -20435,6 +21388,7 @@ snapshots:
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.11
+      happy-dom: 21.0.4
       jsdom: 30.1.2
     transitivePeerDependencies:
       - msw
@@ -20560,6 +21514,8 @@ snapshots:
       iconv-lite: 0.6.3
 
   whatwg-fetch@3.6.20: {}
+
+  whatwg-mimetype@3.0.0: {}
 
   whatwg-mimetype@4.0.0: {}
 
@@ -20694,6 +21650,8 @@ snapshots:
   xml-name-validator@5.0.0: {}
 
   xmlchars@2.2.0: {}
+
+  xstate@5.33.3: {}
 
   xxhash-wasm@1.1.0: {}
 
