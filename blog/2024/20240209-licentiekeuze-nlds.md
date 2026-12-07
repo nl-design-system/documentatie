@@ -4,7 +4,6 @@ slug: licentiekeuze-nl-design-system
 authors: Renate Bruinenberg
 tags: [meta, NL Design System]
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/assets/blogpost-licentiekeuze-nl-design-system.png
-hide_table_of_contents: false
 date: 2024-02-09
 ---
 

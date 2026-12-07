@@ -6,7 +6,6 @@ authors:
   - Hidde de Vries
 tags: [meta, NL Design System]
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/assets/blogpost-nlds-zelfstandig.png
-hide_table_of_contents: false
 date: 2024-01-22
 ---
 

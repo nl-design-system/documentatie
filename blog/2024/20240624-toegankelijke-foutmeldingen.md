@@ -4,7 +4,6 @@ slug: toegankelijke-foutmeldingen-formulieren
 authors: Rian Rietveld
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/assets/blog_toegankelijker-foutmeldingen.png
 tags: [formulieren, toegankelijkheid, richtlijnen, NL Design System]
-hide_table_of_contents: false
 date: 2024-06-24
 ---
 

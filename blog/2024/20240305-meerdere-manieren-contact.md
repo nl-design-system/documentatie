@@ -6,7 +6,6 @@ authors:
     title: Toegankelijkheidsspecialist NL Design System
 tags: [toegankelijkheid, NL Design System]
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/refs/heads/assets/meerdere-manieren.png
-hide_table_of_contents: false
 date: 2024-03-05
 ---
 

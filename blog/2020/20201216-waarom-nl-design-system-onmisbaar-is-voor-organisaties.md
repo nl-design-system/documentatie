@@ -4,7 +4,6 @@ slug: waarom-nl-design-system-onmisbaar-is-voor-organisaties
 authors: Jessica Straetemans
 tags: [contentrichtlijnen, NL Design System]
 image: https://designsystem.gebruikercentraal.nl/wp-content/uploads/sites/26/2020/06/gc-nlds-beeldmerk.png
-hide_table_of_contents: false
 date: 2020-12-16
 ---
 

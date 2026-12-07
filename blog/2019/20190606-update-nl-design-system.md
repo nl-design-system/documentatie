@@ -4,7 +4,6 @@ slug: update-nl-design-system
 authors: Edo Plantinga
 tags: [update, NL Design System]
 image: https://www.gebruikercentraal.nl/wp-content/uploads/sites/4/2019/01/rijkshuisstijl-knoppen-e1548707321947.png
-hide_table_of_contents: false
 date: 2019-06-06
 ---
 

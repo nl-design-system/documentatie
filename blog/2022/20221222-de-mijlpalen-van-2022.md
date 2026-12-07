@@ -4,7 +4,6 @@ slug: de-mijlpalen-van-2022
 authors: Laura van Swigchum
 tags: [mijlpalen, NL Design System]
 image: https://designsystem.gebruikercentraal.nl/wp-content/uploads/sites/26/2022/06/Bryan-de-Jong.jpeg
-hide_table_of_contents: false
 date: 2022-12-22
 ---
 

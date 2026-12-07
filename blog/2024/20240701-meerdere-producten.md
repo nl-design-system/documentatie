@@ -4,7 +4,6 @@ slug: een-design-system-meerdere-producten
 authors: Renate Bruinenberg
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/assets/blog_een-product.png
 tags: [logius, NL Design System, componenten, gebruikersonderzoeken]
-hide_table_of_contents: false
 date: 2024-07-01
 ---
 
