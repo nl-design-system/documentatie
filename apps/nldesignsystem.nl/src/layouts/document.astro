@@ -10,6 +10,7 @@ import {
   siteTitleSeparator,
   siteLang,
   siteDir,
+  siteAuthoringTools,
 } from '../seo.config.ts';
 import { formatTitle } from '@nl-design-system-community/documentation-components/src/page-title/format.js';
 import { PageHeader } from '@nl-design-system-community/documentation-components/src/page-header/page-header.js';
@@ -104,6 +105,7 @@ export interface Props {
   index?: boolean;
   follow?: boolean;
   class?: string;
+  authoringTools: boolean;
 }
 
 const {
@@ -117,6 +119,7 @@ const {
   seoImage,
   seoImageAlt,
   index = true,
+  authoringTools = siteAuthoringTools,
   follow,
   class: className,
 } = Astro.props;
@@ -257,7 +260,12 @@ const footerNavigationItems = [
       />
     </MobileMenu>
 
-    <script src="@nl-design-system-community/documentation-components/src/mobile-menu/mobile-menu.client.ts"></script>
+    {
+      authoringTools && (
+        <script src="@nl-design-system-community/documentation-components/src/mobile-menu/mobile-menu.client.ts" />
+      )
+    }
+    <script src="./editor-preview.client.ts"></script>
     <script>
       import 'invokers-polyfill';
     </script>
