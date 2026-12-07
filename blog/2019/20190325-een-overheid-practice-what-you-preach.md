@@ -4,7 +4,6 @@ slug: van-start-een-gezamelijk-design-system-voor-de-overheid
 authors: Edo Plantinga
 tags: [een overheid, NL Design System]
 image: https://www.gebruikercentraal.nl/wp-content/uploads/sites/4/2019/01/Schermafbeelding-2019-01-25-om-13.28.37-e1548707554969.png
-hide_table_of_contents: false
 date: 2019-03-25
 ---
 

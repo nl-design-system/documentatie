@@ -4,7 +4,6 @@ slug: design-open-dag
 authors: Hidde de Vries
 tags: [meta, estafettemodel, designers, NL Design System]
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/refs/heads/assets/samen-aan-de-slag.png
-hide_table_of_contents: false
 date: 2024-03-22
 ---
 

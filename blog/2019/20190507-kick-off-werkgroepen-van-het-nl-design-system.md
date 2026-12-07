@@ -4,7 +4,6 @@ slug: kick-off-werkgroepen-van-het-nl-design-system
 authors: Edo Plantinga
 tags: [werkgroepen, NL Design System]
 image: https://www.gebruikercentraal.nl/wp-content/uploads/sites/4/2019/05/binary-2450188_1920-1200x675.jpg
-hide_table_of_contents: false
 date: 2019-05-07
 ---
 

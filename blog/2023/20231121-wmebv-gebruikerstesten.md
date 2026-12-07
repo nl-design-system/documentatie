@@ -3,7 +3,6 @@ title: "Testen met Wmebv-formulieren: eerste lessen"
 slug: wmebv-gebruikerstesten
 authors: Hidde de Vries
 tags: [NL Design System, gebruikerstesten, formulieren]
-hide_table_of_contents: false
 date: 2023-11-21
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/assets/postits.png
 ---

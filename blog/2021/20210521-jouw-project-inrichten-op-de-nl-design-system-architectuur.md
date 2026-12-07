@@ -4,7 +4,6 @@ slug: jouw-project-inrichten-op-de-nl-design-system-architectuur
 authors: Robbert Broersma
 tags: [architectuur, NL Design System]
 image: https://designsystem.gebruikercentraal.nl/wp-content/uploads/sites/26/2021/05/MicrosoftTeams-image.png
-hide_table_of_contents: false
 date: 2021-05-21
 ---
 

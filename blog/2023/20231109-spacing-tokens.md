@@ -5,7 +5,6 @@ authors:
   - key: Hidde de Vries
     title: Public relations & Toegankelijkheidsspecialist NL Design System
 tags: [NL Design System, design tokens]
-hide_table_of_contents: false
 date: 2023-11-09
 ---
 
