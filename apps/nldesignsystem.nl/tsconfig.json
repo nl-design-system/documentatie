@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/tsconfig",
   "extends": ["astro/tsconfigs/strict", "../../tsconfig.json"],
   "include": [".astro/types.d.ts", "src/**/*", "scripts/**/*"],
-  "exclude": ["dist", "node_modules"],
+  "exclude": ["dist", "node_modules", "src/**/*.client.ts"],
   "compilerOptions": {
     "paths": {
       "@layouts/*": ["./src/layouts/*"],

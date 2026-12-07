@@ -24,7 +24,7 @@
     "build:component-rules": "tsx scripts/generate-component-rules.ts",
     "build:guideline-pages": "node scripts/generate-guideline-pages.mjs",
     "install-test-browsers": "playwright install",
-    "lint": "tsc --noEmit && tsc --noEmit --project tsconfig.test.json",
+    "lint": "tsc --noEmit && tsc --noEmit --project tsconfig.test.json && tsc --noEmit --project tsconfig.client.json",
     "lint:astro": "astro check",
     "preview": "astro preview",
     "test": "vitest run",
