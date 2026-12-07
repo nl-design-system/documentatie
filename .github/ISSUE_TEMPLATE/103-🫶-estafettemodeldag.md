@@ -113,6 +113,7 @@ Door: Community Relations
 
 - [ ] Noteer in de issue welke deelnemers aanwezig waren bij de dag.
   - **Resultaat**: ...
+- [ ] Opslaan van de gemaakt beeldmateriaal in SharePoint onder "Consistente communicatie > Beeldmateriaal NLDS > Estafettemodeldag foto's > [datum van de Estafettemodeldag]".
 - [ ] Afstemmen hoe we de resultaten van de estafettemodeldag willen delen, ie Heartbeat, La Posta, Slack.
 - [ ] Uitvoeren van afgestemde manier van delen resultaten.
 
@@ -125,5 +126,6 @@ Door: Community Relations
 - [ ] Community leden zijn de dag van te voren aangemeld als bezoeker indien nodig.
 - [ ] Estafettemodeldag is de dag van te voren nogmaals gepromote op Slack.
 - [ ] Estafettemodeldag heeft plaats gevonden.
+- [ ] Gemaakt beeldmateriaal is opgeslagen in SharePoint.
 - [ ] Succes van estafettemodeldag is geevalueerd.
 - [ ] Resultaten van de estafettemodeldag zijn gedeeld (of gepland te delen) met de community.
