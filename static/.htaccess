@@ -1,5 +1,13 @@
 DirectoryIndex index.html
 
+# Declare the charset in the Content-Type header, because the `<meta charset>` ends up after the first 1024 bytes of the HTML
+AddDefaultCharset utf-8
+
+# Files in `/_astro/` have a content hash in their name, so they can be cached forever
+<If "%{REQUEST_URI} =~ m#^/_astro/#">
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</If>
+
 # Permanent redirects because the file moved or the slug changed
 Redirect 301 "/breadcrumb" "/breadcrumb-navigation"
 Redirect 301 "/button-group" "/action-group"

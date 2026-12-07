@@ -29,12 +29,26 @@ declare module 'react' {
 }
 
 export const VideoPlayer = ({ id, lang = 'nl', playlist, thumbnail, title }: VideoPlayerProps) => {
-  const cover = thumbnail || `https://i.ytimg.com/vi_webp/${id}/maxresdefault.webp`;
   const type = playlist ? { playlistid: id } : { videoid: id };
+  const poster = (quality: string) => `https://i.ytimg.com/vi_webp/${id}/${quality}.webp`;
+  const cover = thumbnail || poster('maxresdefault');
+  const srcSet = thumbnail
+    ? undefined
+    : `${poster('mqdefault')} 320w, ${poster('sddefault')} 640w, ${poster('maxresdefault')} 1280w`;
+
   return (
     <div className="ma-video">
       <lite-youtube nocookie {...type} videotitle={title} videoplay={i18n[lang].watch} posterquality="maxresdefault">
-        <Image src={cover} loading="lazy" width="100%" slot="image" alt={`${title} - YouTube Thumbnail`} />
+        <Image
+          src={cover}
+          srcSet={srcSet}
+          sizes={srcSet && 'auto, 100vw'}
+          loading="lazy"
+          width={1280}
+          height={720}
+          slot="image"
+          alt={`${title} - YouTube Thumbnail`}
+        />
       </lite-youtube>
     </div>
   );
