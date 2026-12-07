@@ -1,5 +1,8 @@
 DirectoryIndex index.html
 
+# Declare the charset in the Content-Type header, because the `<meta charset>` ends up after the first 1024 bytes of the HTML
+AddDefaultCharset utf-8
+
 # Permanent redirects because the file moved or the slug changed
 Redirect 301 "/breadcrumb" "/breadcrumb-navigation"
 Redirect 301 "/button-group" "/action-group"
