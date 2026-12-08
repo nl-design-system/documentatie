@@ -1,4 +1,4 @@
-import { useEffect, useState, type ButtonHTMLAttributes } from 'react';
+import { type ButtonHTMLAttributes } from 'react';
 import { Button } from '../button/button.tsx';
 import { IconCopy } from '../functional-icon/index.tsx';
 import { Icon } from '../icon/icon.tsx';
@@ -8,31 +8,20 @@ interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 export function CopyButton({ children, content }: Props) {
-  const [canCopy, setCanCopy] = useState(false);
-
-  async function onClick() {
-    try {
-      await navigator.clipboard.writeText(content);
-    } catch (e) {
-      console.error(e);
-    }
-  }
-
-  useEffect(() => {
-    if (!('clipboard' in navigator)) return;
-    setCanCopy(true);
-  }, []);
-
   return (
-    <>
-      {canCopy && (
-        <Button type="button" purpose="secondary" onClick={onClick}>
-          {children}
+    <ma-copy-button>
+      <template>{content}</template>
+      <Button
+        type="button"
+        purpose="secondary"
+        iconEnd={
           <Icon>
             <IconCopy />
           </Icon>
-        </Button>
-      )}
-    </>
+        }
+      >
+        {children}
+      </Button>
+    </ma-copy-button>
   );
 }
