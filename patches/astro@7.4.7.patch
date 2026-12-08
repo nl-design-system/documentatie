@@ -1,0 +1,19 @@
+diff --git a/dist/core/csp/common.js b/dist/core/csp/common.js
+index 60d28c467e0617738bfb41d91f809549827628e7..e73684def97a4baf33fc677f55b6a51cbaa69b45 100644
+--- a/dist/core/csp/common.js
++++ b/dist/core/csp/common.js
+@@ -77,6 +77,14 @@ export async function trackStyleHashes({ internals, settings, algorithm, clientR
+ 			}
+ 		}
+ 	}
++	// Inlined stylesheets of content collection entries are stored in `propagatedStylesMap`, not in `page.styles`
++	for (const sheets of internals.propagatedStylesMap.values()) {
++		for (const sheet of sheets) {
++			if (sheet.type === "inline") {
++				clientStyleHashes.push(await generateCspDigest(sheet.content, algorithm));
++			}
++		}
++	}
+ 	for (const clientAsset in internals.clientChunksAndAssets) {
+ 		const contents = readFileSync(fileURLToPath(new URL(clientAsset, clientRoot)), "utf-8");
+ 		if (clientAsset.endsWith(".css") || clientAsset.endsWith(".css")) {

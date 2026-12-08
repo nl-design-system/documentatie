@@ -125,6 +125,7 @@ export default defineConfig({
     build: {
       // prevent vite from inlining assets as data:* attributes because it violates csp rules.
       // Small stylesheets (< 4 KiB) are still inlined as <style>; Astro adds their hashes to the CSP
+      // (content-entry styles only with patches/astro@7.4.7.patch, see https://github.com/withastro/astro/issues/18983).
       assetsInlineLimit: (filePath) => (filePath.endsWith('.css') ? undefined : false),
     },
     resolve: {

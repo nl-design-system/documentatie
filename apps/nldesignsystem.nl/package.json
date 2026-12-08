@@ -180,7 +180,7 @@
     "remark": "15.0.1",
     "remark-custom-header-id": "1.0.0",
     "remark-directive": "4.0.0",
-    "tsx": "4.21.0",
+    "tsx": "4.23.0",
     "unified": "11.0.5",
     "unist-util-visit": "5.1.0",
     "vfile": "6.0.3",
