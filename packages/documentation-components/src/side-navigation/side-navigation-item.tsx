@@ -1,6 +1,7 @@
 import {
   SideNavigationItem,
-  SideNavigationLink,
+  // TODO: local copy renders a label instead of an <a> without href
+  // SideNavigationLink,
   SideNavigationLinkLabel,
   SideNavigationList,
   // TODO: changes to the expand button have been made locally
@@ -10,6 +11,7 @@ import { type KeyboardEvent, type ReactNode, useId, useRef, useState, type Ref }
 import SideNavigationExpandButton from './side-navigation-expand-button';
 // TODO: Export is missing from npm package
 import SideNavigationExpandSeparator from './side-navigation-expand-separator';
+import SideNavigationLink from './side-navigation-link';
 // TODO: We don't need number badge as dependency
 // import { NumberBadge } from '@gemeente-denhaag/number-badge';
 
