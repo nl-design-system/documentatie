@@ -262,6 +262,7 @@ const footerNavigationItems = [
     <script src="@nl-design-system-community/documentation-components/src/mobile-menu/mobile-menu.client.ts"></script>
     <script src="@nl-design-system-community/documentation-components/src/side-navigation/side-navigation.client.ts"
     ></script>
+    <script src="@nl-design-system-community/documentation-components/src/copy-button/copy-button.client.ts"></script>
     <script>
       import 'invokers-polyfill';
     </script>
@@ -273,14 +274,6 @@ const footerNavigationItems = [
         if (event instanceof UpdateDocumentTitleEvent) {
           document.title = event.newTitle;
         }
-      });
-    </script>
-
-    <script>
-      document.addEventListener('click', (event) => {
-        const button = (event.target as HTMLElement)?.closest<HTMLElement>('[data-copy-code]');
-        if (!button) return;
-        navigator.clipboard.writeText(button.dataset['copyCode'] ?? '').catch(() => {});
       });
     </script>
   </PageLayout>

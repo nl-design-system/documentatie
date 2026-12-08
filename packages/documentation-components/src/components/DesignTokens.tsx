@@ -13,6 +13,7 @@ import type { TokenNode } from '../utils.ts';
 import type { IconType } from './TokenIcon.tsx';
 import { ActionGroup } from '../action-group/action-group.tsx';
 import { Code } from '../code/code.tsx';
+import { CopyButton } from '../copy-button/copy-button.tsx';
 import { DataBadge } from '../data-badge/data-badge.tsx';
 import {
   getTokenPaths,
@@ -21,7 +22,6 @@ import {
   tokenPathToCSSCustomProperty,
   tokenPathToDottedTokenPath,
 } from '../utils.ts';
-import { CopyButton } from './CopyButton.tsx';
 import { TokenIcon } from './TokenIcon.tsx';
 
 interface Props {
