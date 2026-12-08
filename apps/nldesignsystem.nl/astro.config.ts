@@ -78,7 +78,7 @@ const mdxProcessor = unified({
 // https://astro.build/config
 export default defineConfig({
   build: {
-    inlineStylesheets: 'never',
+    inlineStylesheets: 'auto',
   },
 
   devToolbar: {
@@ -123,8 +123,9 @@ export default defineConfig({
 
   vite: {
     build: {
-      // prevent vite from inlining assets as data:* attributes because it violates csp rules
-      assetsInlineLimit: 0,
+      // prevent vite from inlining assets as data:* attributes because it violates csp rules.
+      // Small stylesheets (< 4 KiB) are still inlined as <style>; Astro adds their hashes to the CSP
+      assetsInlineLimit: (filePath) => (filePath.endsWith('.css') ? undefined : false),
     },
     resolve: {
       alias: [
