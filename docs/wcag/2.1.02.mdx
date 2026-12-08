@@ -42,53 +42,59 @@ import Summary from "./summaries/_2.1.2-summary.md";
 
 <Summary />
 
-Je gaat met de <kbd>Tab</kbd>-toets van het ene interactieve onderdeel naar het volgende, en met <kbd>Shift</kbd>+<kbd>Tab</kbd> weer terug. Dat geldt ook binnen een dialoogvenster, een menu of een kalender: dezelfde twee toetsen brengen je er weer uit.
+Je gaat met de <kbd>Tab</kbd>-toets van het ene interactieve onderdeel naar het volgende, en met <kbd>Shift</kbd>+<kbd>Tab</kbd> weer terug. Kom je in een dialoogvenster, een menu of een kalender, dan moet je er met het toetsenbord ook weer uit kunnen. Meestal lukt dat met dezelfde twee toetsen. Een dialoogvenster mag je ook met <kbd>Escape</kbd> verlaten. Heb je een andere toets nodig, dan staat op de pagina welke toets dat is.
 
-Reageert een onderdeel niet op die twee toetsen, dan is dat voor toetsenbordgebruikers en screenreadergebruikers erger dan een knop die niet werkt: ze kunnen niet alleen dat ene onderdeel niet gebruiken, ze bereiken ook niets meer van wat erna komt. Dan blijft alleen de pagina opnieuw laden of sluiten over.
+Dit gaat over wegkomen uit een onderdeel, niet over de vraag of je dat onderdeel kunt bedienen. Of alle knoppen, links en invoervelden met een toetsenbord werken, beoordeel je bij [2.1.1 Toetsenbord](/wcag/2.1.1/).
 
 ## Veelgemaakte fouten
 
-### Dialoogvenster dat je niet met het toetsenbord kunt sluiten
+### Dialoogvenster kan je wel sluiten met muis, niet met toetsenbord
 
-Een dialoogvenster of popup opent bovenop de pagina, bijvoorbeeld een bevestiging of een detailvenster. Je komt er met <kbd>Tab</kbd> naartoe, maar je verlaat het niet meer: <kbd>Escape</kbd> sluit het venster niet en de sluitknop ontbreekt of kan geen focus krijgen. De focus blijft in het venster en je komt niet terug op de pagina eronder.
+Een dialoogvenster, popup of cookiemelding opent bovenop de pagina, bijvoorbeeld een bevestiging of een keuze voor cookies. Met de muis klik je het venster weg. Met het toetsenbord lukt dat niet: <kbd>Escape</kbd> sluit het venster niet en de knoppen kunnen geen focus krijgen. De focus blijft in het venster en je komt niet terug op de pagina eronder.
 
-**Hoe te testen:** open het venster met het toetsenbord en probeer het te sluiten met <kbd>Escape</kbd>. Lukt dat niet, druk dan door op <kbd>Tab</kbd>. Kom je uit het venster, of blijft de focus erin?
+**Hoe te testen:** open het venster met het toetsenbord, of laad de pagina als het venster vanzelf verschijnt. Probeer het te sluiten met <kbd>Escape</kbd>. Lukt dat niet, ga dan met <kbd>Tab</kbd> naar de knoppen en kies er een. Verdwijnt het venster, en kom je terug op de pagina?
 
-Een `<span>` krijgt zonder extra code geen focus. Wie geen muis gebruikt, bereikt de sluitknop in dit voorbeeld dus niet.
+In het foute voorbeeld zijn de knoppen `<span>`-elementen met een `onclick`. Een `<span>` krijgt zonder extra code geen focus en reageert niet op <kbd>Enter</kbd> of de spatiebalk. Met de muis werken de knoppen wel, met het toetsenbord niet. Daardoor kun je het venster met het toetsenbord niet sluiten.
 
-<Guideline appearance="dont" title="Popup met een sluitknop die geen focus kan krijgen">
+<Guideline appearance="dont" title="Cookiemelding met knoppen die geen focus kunnen krijgen">
   ```html
-  <div class="example-popup">
-    <p>Weet je zeker dat je dit wilt verwijderen?</p>
-    <span class="example-close" onclick="closeDialog()">
-      &times;
-    </span>
+  <div class="example-cookie-overlay">
+    <span onclick="acceptCookies()">Accepteren</span>
+    <span onclick="declineCookies()">Weigeren</span>
   </div>
   ```
 </Guideline>
 
-<Guideline appearance="do" title="Dialoogvenster met een focusbare sluitknop en Escape">
+<Guideline appearance="do" title="Dialoogvenster dat met showModal() is geopend">
   ```html
-  <dialog aria-labelledby="confirm-title">
-    <h2 id="confirm-title">Verwijderen bevestigen</h2>
-    <p>Weet je zeker dat je dit wilt verwijderen?</p>
-    <button type="button">Verwijderen</button>
-    <button type="button">Annuleren</button>
+  <dialog id="example-cookie-dialog" aria-labelledby="cookie-title">
+    <h2 id="cookie-title">Cookievoorkeuren</h2>
+    <button type="button">Accepteren</button>
+    <button type="button">Weigeren</button>
   </dialog>
   ```
+
+  ```js
+  cookieDialog.showModal();
+  ```
+
 </Guideline>
 
-Gebruik het `<dialog>`-element en open het met `showModal()`. De browser plaatst de focus dan in het venster en sluit het venster met <kbd>Escape</kbd>. Die uitweg met <kbd>Escape</kbd> voorkomt de toetsenbordval. Let op wat `showModal()` niet doet: de focus zit niet vast in het venster. Met <kbd>Tab</kbd> ga je ook langs de knoppen en de adresbalk van de browser, en kom je daarna weer in het venster terug. Bouw je het venster zelf, laat <kbd>Escape</kbd> dan sluiten en zet de focus daarna terug op de knop waarmee het venster is geopend.
+In het goede voorbeeld is het `<dialog>`-element geopend met `showModal()`. De browser plaatst de focus dan in het venster en sluit het venster met <kbd>Escape</kbd>. Zo kom je er met het toetsenbord uit, ook als een knop in het venster niet goed werkt. Let op wat `showModal()` niet doet: de focus zit niet vast in het venster. Met <kbd>Tab</kbd> ga je ook langs de knoppen en de adresbalk van de browser, en kom je daarna weer in het venster terug. Bouw je het venster zelf, laat <kbd>Escape</kbd> dan sluiten en zet de focus daarna terug op de knop waarmee het venster is geopend.
 
-**Wie kan dit oplossen:** een developer gebruikt de [Dialog-component](/dialog/) of het `<dialog>`-element in plaats van zelf een venster te bouwen, en maakt van de sluitknop een `<button>` die focus kan krijgen.
+**Wie kan dit oplossen:**
+
+- Een webredacteur controleert in de instellingen van de externe tool of de knoppen met het toetsenbord werken, en meldt het bij de leverancier als dat niet zo is.
+- Een developer controleert of alle knoppen met het toetsenbord te bedienen zijn, bij voorkeur door het `<button>`-element te gebruiken.
+- Een developer gebruikt voor dialoogvensters, popups en meldingen de [Dialog-component](/dialog/) of het `<dialog>`-element van HTML.
 
 ### Menu of werkbalk waar je met de Tab-toets niet uit komt
 
-Een menubalk of werkbalk laat je met de pijltjestoetsen van knop naar knop gaan. Dat is een goed patroon. Het gaat mis als de code ook <kbd>Tab</kbd> onderschept om binnen het menu te springen. De bezoeker verwacht met <kbd>Tab</kbd> het menu te verlaten, maar komt bij het volgende menu-item terecht. Hetzelfde geldt voor een uitklapmenu of een hamburgermenu waarin code de focus na het openen binnen het menu houdt. Een browser doet dat niet uit zichzelf: het is telkens een keuze in de code.
+Een menubalk of werkbalk laat je met de pijltjestoetsen van knop naar knop gaan. Dat is een goed patroon. Het gaat mis als de code <kbd>Tab</kbd> altijd onderschept om binnen het menu te springen, ook bij het laatste item. De bezoeker verwacht met <kbd>Tab</kbd> het menu te verlaten, maar komt weer bij een menu-item terecht. Hetzelfde geldt voor een uitklapmenu of een hamburgermenu waarin code de focus na het openen binnen het menu houdt. Een browser doet dat niet uit zichzelf: het is telkens een keuze in de code.
 
-**Hoe te testen:** ga het menu in en druk op <kbd>Tab</kbd>. Verlaat je het menu, of springt de focus naar het volgende menu-item?
+**Hoe te testen:** ga het menu in en druk een paar keer op <kbd>Tab</kbd>. Verlaat je het menu, of blijft de focus bij de menu-items?
 
-<Guideline appearance="dont" title="Tab wordt onderschept om binnen het menu te bewegen">
+<Guideline appearance="dont" title="Tab wordt altijd onderschept om binnen het menu te bewegen">
     ```js
     menu.addEventListener("keydown", (event) => {
       if (event.key === "Tab") {
@@ -99,47 +105,23 @@ Een menubalk of werkbalk laat je met de pijltjestoetsen van knop naar knop gaan.
     ```
 </Guideline>
 
-<Guideline appearance="do" title="Pijltjestoetsen bewegen binnen het menu, Tab verlaat het">
+<Guideline appearance="do" title="Tab wordt alleen onderschept als er een volgend item is">
     ```js
     menu.addEventListener("keydown", (event) => {
-      if (event.key === "ArrowRight") focusNextItem();
-      if (event.key === "ArrowLeft") focusPreviousItem();
+      if (event.key === "Tab" && focusNextItem()) {
+        event.preventDefault();
+      }
     });
     ```
 </Guideline>
 
-In het goede voorbeeld komt <kbd>Tab</kbd> niet voor. De browser doet daarmee wat de bezoeker verwacht: de focus verlaat het menu.
+In het goede voorbeeld onderschept de code <kbd>Tab</kbd> alleen als de focus naar een volgend item gaat. Bij het laatste item geeft `focusNextItem()` de waarde `false` terug. De code doet dan niets en de browser zet de focus buiten het menu.
 
-**Wie kan dit oplossen:** een developer laat de pijltjestoetsen binnen het menu bewegen en onderschept <kbd>Tab</kbd> niet, zodat de focus het menu kan verlaten. Volg het toetsenbordpatroon voor menu's en werkbalken uit de [<span lang="en">WAI-ARIA Authoring Practices</span>](https://www.w3.org/WAI/ARIA/apg/patterns/menubar/).
+Ga je met de pijltjestoetsen langs de items, geef die items dan `tabindex="-1"`. Ze kunnen dan focus krijgen, maar <kbd>Tab</kbd> slaat ze over. Deze techniek heet [<span lang="en">roving tabindex</span>](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#kbd_roving_tabindex). Gebruik pijltjestoetsen alleen bij een rol waar bezoekers dat verwachten, zoals `menubar`, `toolbar` en `tablist`. Bij andere onderdelen ontdek je niet dat er items zijn die je met <kbd>Tab</kbd> niet bereikt.
 
-### Cookiemelding die je alleen met de muis weg kunt klikken
+Een groep items waar je met de pijltjestoetsen langs gaat, heet ook wel een <span lang="en">focus group</span>. Het attribuut `focusgroup` ondersteunt dit soort navigatie zonder eigen code, maar browsers ondersteunen het nog onvoldoende. Kijk voor de stand op [<span lang="en">Can I use: focusgroup</span>](https://caniuse.com/wf-focusgroup). Tot die tijd heb je JavaScript nodig.
 
-Een cookiemelding, nieuwsbriefvenster of andere overlay verschijnt over de pagina en houdt de focus vast tot je een keuze maakt. Kun je de knoppen niet met <kbd>Tab</kbd> bereiken en werkt <kbd>Escape</kbd> niet, dan blijft de melding staan en is de hele pagina onbruikbaar.
-
-**Hoe te testen:** laad de pagina en gebruik alleen het toetsenbord. Kun je bij de knoppen van de overlay komen en er een kiezen, zodat de melding verdwijnt?
-
-<Guideline appearance="dont" title="Overlay met knoppen die geen focus kunnen krijgen">
-  ```html
-  <div class="example-cookie-overlay">
-    <span onclick="acceptCookies()">Accepteren</span>
-    <span onclick="declineCookies()">Weigeren</span>
-  </div>
-  ```
-</Guideline>
-
-<Guideline appearance="do" title="Overlay met echte knoppen die focus kunnen krijgen">
-  ```html
-  <div class="example-cookie-overlay" role="dialog" aria-label="Cookievoorkeuren">
-    <button type="button">Accepteren</button>
-    <button type="button">Weigeren</button>
-  </div>
-  ```
-</Guideline>
-
-**Wie kan dit oplossen:**
-
-- Een webredacteur controleert in de instellingen van de externe tool of de knoppen met het toetsenbord werken, en meldt het bij de leverancier als dat niet zo is.
-- Een developer vervangt de klikbare `<span>`-elementen door `<button>`-elementen die focus kunnen krijgen.
+**Wie kan dit oplossen:** een developer onderschept <kbd>Tab</kbd> alleen als de focus binnen het menu verder kan, zodat de focus het menu na het laatste item verlaat. Volg het toetsenbordpatroon voor menu's en werkbalken uit de [<span lang="en">WAI-ARIA Authoring Practices</span>](https://www.w3.org/WAI/ARIA/apg/patterns/menubar/).
 
 ### Ingesloten kaart of widget waar je niet voorbij komt
 
@@ -149,7 +131,7 @@ Een interactieve kaart, een dashboard of een chatvenster van een andere partij s
 
 Aan de code op je eigen pagina is niet te zien of de widget de focus teruggeeft. Dat blijkt pas als je hem met het toetsenbord bedient.
 
-Kun je de widget zelf niet aanpassen, zet er dan een link vóór waarmee je naar de inhoud erna springt.
+Kun je de widget zelf niet aanpassen, zet er dan een link vóór waarmee je naar de inhoud erna springt. Zet er ook een link na waarmee je terug springt naar vóór de widget. Zeg in de linktekst waarom de bezoeker de widget overslaat.
 
 <Guideline appearance="dont" title="Ingesloten kaart zonder link om eroverheen te springen">
   ```html
@@ -158,54 +140,27 @@ Kun je de widget zelf niet aanpassen, zet er dan een link vóór waarmee je naar
   ```
 </Guideline>
 
-<Guideline appearance="do" title="Link vóór de kaart waarmee je de kaart overslaat">
+<Guideline appearance="do" title="Links vóór en na de kaart waarmee je de kaart overslaat">
   ```html
-  <a href="#example-locations">Sla de kaart over</a>
+  <a id="example-before-map" href="#example-locations">
+    Let op: de kaart hierna werkt niet met het toetsenbord. Sla de kaart over.
+  </a>
   <iframe src="https://example.com/kaart" title="Kaart met onze locaties"></iframe>
+  <a href="#example-before-map">
+    Let op: de kaart hiervoor werkt niet met het toetsenbord. Ga terug naar vóór de kaart.
+  </a>
   <h2 id="example-locations">Onze locaties</h2>
   ```
 </Guideline>
 
-De link staat vóór de widget, zodat je eroverheen kunt springen voordat de focus erin terechtkomt. Zit de focus er eenmaal in, dan helpt de link niet meer. De toetsenbordval zelf verdwijnt pas als de widget de focus weer loslaat.
+De eerste link staat vóór de widget, zodat je eroverheen springt voordat de focus erin terechtkomt. De tweede link doet hetzelfde voor wie met <kbd>Shift</kbd>+<kbd>Tab</kbd> terug gaat over de pagina. Zit de focus er eenmaal in, dan helpen de links niet meer. De toetsenbordval zelf verdwijnt pas als de widget de focus weer loslaat.
 
 **Wie kan dit oplossen:**
 
-- Een developer zet vóór de widget een link waarmee je naar de inhoud erna springt, op dezelfde manier als de [Skip Link-component](/skip-link/) bovenaan een pagina werkt.
+- Een developer zet vóór en na de widget een link waarmee je eroverheen springt, op dezelfde manier als de [Skip Link-component](/skip-link/) bovenaan een pagina werkt.
 - Een developer test de widget met het toetsenbord voordat die live gaat en kiest een versie waar de focus weer uit komt.
 - Lukt dat allebei niet, meld het probleem dan bij de leverancier van de widget.
 - Een contentmaker biedt dezelfde informatie ook buiten de widget aan, bijvoorbeeld als lijst of tabel. Dat haalt de toetsenbordval niet weg, maar zorgt wel dat niemand de widget nodig heeft.
-
-### Video in een popup die je niet kunt stoppen of sluiten
-
-Je activeert een knop of een afbeelding en er start een video in een popup boven de pagina. De focus komt in de popup terecht, of blijft juist op de pagina eronder staan terwijl de video speelt. Je kunt de video niet stoppen en de popup niet sluiten met het toetsenbord. Dit gebeurt bij video's die automatisch starten en bij een video die opent vanuit een afbeelding of een omslagveld.
-
-**Hoe te testen:** start de video met het toetsenbord. Kun je de video stoppen en de popup sluiten met <kbd>Escape</kbd> of een sluitknop, en kom je daarna terug op de pagina?
-
-Zonder `controls` en zonder sluitknop is er in het foute voorbeeld niets in de popup dat focus kan krijgen.
-
-<Guideline appearance="dont" title="Video die automatisch start in een popup zonder uitgang">
-  ```html
-  <button type="button">Bekijk de video</button>
-  <div class="example-video-popup">
-    <video src="museum-tour.mp4" autoplay></video>
-  </div>
-  ```
-</Guideline>
-
-<Guideline appearance="do" title="Video in een dialoogvenster met bediening en Escape">
-  ```html
-  <dialog aria-labelledby="video-title">
-    <h2 id="video-title">Rondleiding door het museum</h2>
-    <video src="museum-tour.mp4" controls></video>
-    <button type="button">Sluiten</button>
-  </dialog>
-  ```
-</Guideline>
-
-**Wie kan dit oplossen:**
-
-- Een webredacteur zet automatisch afspelen uit in de instellingen van de videospeler of het contentmanagementsysteem, zodat de bezoeker zelf start.
-- Een developer zet de video in een `<dialog>` met bedieningsknoppen die focus kunnen krijgen, laat <kbd>Escape</kbd> de popup sluiten en de video stoppen, en zet de focus daarna terug op de knop waarmee de video is geopend.
 
 ### Tekstverwerker die je niet met de Tab-toets kunt verlaten
 
@@ -314,6 +269,34 @@ Een `readonly`-veld dat alleen op een klik reageert, opent de kalender niet voor
 - Bouwt een developer de kalender toch zelf, dan sluit <kbd>Escape</kbd> het onderdeel en gaat de focus terug naar het invoerveld, en wordt <kbd>Tab</kbd> niet onderschept.
 - Volg voor een keuzelijst het [combobox-patroon uit de <span lang="en">WAI-ARIA Authoring Practices</span>](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/).
 
+### Invoerveld dat de focus terugzet als je het verlaat
+
+Een formulier controleert een veld zodra je het verlaat. Is de invoer fout, dan zet de code de focus terug in het veld. Je komt pas verder als de invoer klopt. Weet je het antwoord niet, of wil je eerst een ander veld invullen, dan kom je niet verder.
+
+**Hoe te testen:** laat een verplicht veld leeg of vul iets fouts in, en druk op <kbd>Tab</kbd>. Gaat de focus naar het volgende onderdeel?
+
+<Guideline appearance="dont" title="Veld dat de focus terugzet bij foute invoer">
+    ```js
+    postcodeField.addEventListener("blur", () => {
+      if (!isValidPostcode(postcodeField.value)) {
+        postcodeField.focus();
+      }
+    });
+    ```
+</Guideline>
+
+<Guideline appearance="do" title="Veld dat een foutmelding toont en de focus laat gaan">
+    ```js
+    postcodeField.addEventListener("blur", () => {
+      if (!isValidPostcode(postcodeField.value)) {
+        showError(postcodeField, "Vul een postcode in, bijvoorbeeld 1234 AB.");
+      }
+    });
+    ```
+</Guideline>
+
+**Wie kan dit oplossen:** een developer roept in een `blur`-handler geen `focus()` aan op hetzelfde veld. De code toont een foutmelding en de bezoeker gaat zelf terug naar het veld.
+
 ## Hoe te testen
 
 ### Voor iedereen
@@ -329,9 +312,10 @@ Een `readonly`-veld dat alleen op een klik reageert, opent de kalender niet voor
 1. Navigeer met het toetsenbord over de pagina en let op plekken waar de focus binnen een onderdeel blijft.
 2. Test elk zelfgemaakt onderdeel apart: dialoogvensters, kalenders, keuzelijsten, menu's, tabbladen, tekstverwerkers en mediaspelers. Ga erin en probeer eruit te komen met <kbd>Tab</kbd> en <kbd>Escape</kbd>.
 3. Zoek in de code naar `preventDefault` in een `keydown`-handler die op <kbd>Tab</kbd> reageert. Zonder een uitweg veroorzaakt dat een toetsenbordval.
-4. Controleer bij dialoogvensters of de code die de focus binnen het venster houdt weer wordt uitgezet zodra het venster sluit, en of de focus teruggaat naar het openende onderdeel.
-5. Test ingesloten content van andere partijen, zoals kaarten, dashboards en chatvensters. Ga er met <kbd>Tab</kbd> in en controleer of de focus terugkeert naar de pagina.
-6. Test dit handmatig met het toetsenbord. Automatische controles herkennen een toetsenbordval niet.
+4. Zoek in de code naar een `blur`- of `focusout`-handler die `focus()` aanroept. Zet die code de focus terug in hetzelfde onderdeel, dan kom je er met <kbd>Tab</kbd> niet uit.
+5. Controleer bij dialoogvensters of de code die de focus binnen het venster houdt weer wordt uitgezet zodra het venster sluit, en of de focus teruggaat naar het openende onderdeel.
+6. Test ingesloten content van andere partijen, zoals kaarten, dashboards en chatvensters. Ga er met <kbd>Tab</kbd> in en controleer of de focus terugkeert naar de pagina.
+7. Vertrouw niet op automatische accessibility-tests, die herkennen een toetsenbordval meestal niet.
 
 ## Gerelateerde succescriteria
 
