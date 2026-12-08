@@ -38,6 +38,10 @@ import { Link } from '@nl-design-system-community/documentation-components/src/l
 
 import '@nl-design-system-community/ma-design-tokens/dist/variables.css';
 
+import firaCodeLatin400 from '@fontsource/fira-code/files/fira-code-latin-400-normal.woff2?url';
+import firaSansLatin700 from '@fontsource/fira-sans/files/fira-sans-latin-700-normal.woff2?url';
+import sourceSansProLatin400 from '@fontsource/source-sans-pro/files/source-sans-pro-latin-400-normal.woff2?url';
+import sourceSansProLatin700 from '@fontsource/source-sans-pro/files/source-sans-pro-latin-700-normal.woff2?url';
 import '@fontsource/fira-code';
 import '@fontsource/fira-sans/700';
 import '@fontsource/source-sans-pro';
@@ -171,6 +175,11 @@ const footerNavigationItems = [
     }
     <link rel="icon" href="/legacy-favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preload" href={sourceSansProLatin400} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={sourceSansProLatin700} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={firaSansLatin700} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={firaCodeLatin400} as="font" type="font/woff2" crossorigin />
 
     <meta name="theme-color" content={siteThemeColor} />
     <meta name="color-scheme" content={siteColorScheme} />
