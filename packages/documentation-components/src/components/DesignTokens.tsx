@@ -57,6 +57,13 @@ export function DesignTokens({ tokens }: Props) {
     .join('\n');
   const jsonString = JSON.stringify(cleanTokens, null, 2);
 
+  const actions = [
+    // eslint-disable-next-line react/jsx-key
+    <CopyButton content={jsonString}>Kopieer als JSON</CopyButton>,
+    // eslint-disable-next-line react/jsx-key
+    <CopyButton content={cssCustomPropertiesString}>Kopieer als CSS</CopyButton>,
+  ].filter(Boolean);
+
   return (
     <div className="ma-flow">
       <Table>
@@ -89,10 +96,7 @@ export function DesignTokens({ tokens }: Props) {
         </TableBody>
       </Table>
 
-      <ActionGroup>
-        <CopyButton content={jsonString}>Kopieer als JSON</CopyButton>
-        <CopyButton content={cssCustomPropertiesString}>Kopieer als CSS</CopyButton>
-      </ActionGroup>
+      {actions.length ? <ActionGroup>{actions}</ActionGroup> : null}
     </div>
   );
 }
