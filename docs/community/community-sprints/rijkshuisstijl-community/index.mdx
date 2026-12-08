@@ -1,9 +1,5 @@
 ---
 title: Rijkshuisstijl Community
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Over Rijkshuisstijl Community
-pagination_label: Over Rijkshuisstijl Community
 description: Lees meer over de NL Design System Rijkshuisstijl Community Sprint.
 slug: /community/community-sprints/rijkshuisstijl-community/
 keywords:
@@ -14,10 +10,11 @@ keywords:
 
 {/* @license CC0-1.0 */}
 
-import { VideoPlayer } from "@site/src/components/VideoPlayer";
-import { ButtonLink } from "@site/src/components/ButtonLink";
-import { IconChevronRight } from "@tabler/icons-react";
-import { ButtonGroup as ActionGroup } from "@utrecht/component-library-react/dist/css-module";
+import { VideoPlayer } from "@nl-design-system-community/documentation-components/src/components/VideoPlayer";
+import { ButtonLink } from "@nl-design-system-community/documentation-components/src/button-link/button-link";
+import { Icon } from "@nl-design-system-community/documentation-components/src/icon/icon";
+import { IconChevronRight } from "@nl-design-system-community/documentation-components/src/functional-icon/index";
+import { ActionGroup } from "@nl-design-system-community/documentation-components/src/action-group/action-group";
 
 # Community Sprint: Rijkshuisstijl Community
 
@@ -140,8 +137,11 @@ We organiseren de volgende vaste momenten om samen te komen:
 - Elke oneven week op dinsdag om 16:00 uur een [Rijkshuisstijl Community Open Hour](/events/rijkshuisstijl-community-open-hour/).
 
 <ActionGroup>
-  <ButtonLink href="/community/community-sprints/rijkshuisstijl-community/aanmelden" appearance="primary-action">
-    {"Meld je aan"} <IconChevronRight />
+  <ButtonLink href="/community/community-sprints/rijkshuisstijl-community/aanmelden" purpose="primary">
+    {"Meld je aan"}{" "}
+    <Icon slot="icon-end">
+      <IconChevronRight />
+    </Icon>
   </ButtonLink>
 </ActionGroup>
 

@@ -1,9 +1,5 @@
 ---
 title: Alert
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Alert
-pagination_label: Alert
 description: Belangrijk bericht dat informeert over de huidige activiteit van de gebruiker.
 issue_number: 9
 slug: /alert
@@ -52,20 +48,18 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
-import { Checklist, ChecklistItem } from "@site/src/components/Checklist";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
+import {
+  Checklist,
+  ChecklistItem,
+} from "@nl-design-system-community/documentation-components/src/components/Checklist";
 import * as Acceptatiecriteria from "./\_acceptatiecriteria.tsx";
 
-{/* Add name and description for the component */}
 export const title = "Alert";
-export const description = "Belangrijk bericht dat informeert over de huidige activiteit van de gebruiker.";
 export const issueNumber = 9;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Checklist voor toegankelijkheid
 

@@ -1,0 +1,35 @@
+---
+title: Description List
+description: Toont een lijst aan termen en hun beschrijving, bijvoorbeeld een woordenlijst.
+issue_number: 92
+slug: /description-list
+---
+
+{/* @license CC0-1.0 */}
+
+import componentProgress from "@nl-design-system/component-progress/dist/index.json";
+import {
+  DefinitionOfDone,
+  HelpImproveComponent,
+  Implementations,
+  Related,
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
+
+export const title = "Description List";
+export const issueNumber = 92;
+export const relayStep = "help wanted";
+export const componentName = "description-list";
+
+export const component = componentProgress.find((item) => item.number === issueNumber);
+
+## Definition of Done
+
+<DefinitionOfDone component={component} headingLevel={3} />
+
+## Community implementaties
+
+<Implementations component={component} headingLevel={3} />
+
+<Related component={component} />
+
+<HelpImproveComponent component={component} headingLevel={2} />

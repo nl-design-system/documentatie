@@ -1,9 +1,7 @@
 ---
 title: Code of Conduct - English
 lang: en
-hide_title: true
-hide_table_of_contents: true
-pagination_label: Code of Conduct
+page_layout: overview
 slug: /coc-en
 translations:
   nl: /coc/
@@ -73,7 +71,7 @@ representative at an online or offline event.
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement via
 [info@nldesignsystem.nl](mailto:info@nldesignsystem.nl)
-or by contacting [the team](https://nldesignsystem.nl/project/kernteam) on Slack.
+or by contacting [the team](/contact/) on Slack.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the

@@ -1,9 +1,6 @@
 ---
 title: Toegankelijkheid
 description: Toegankelijkheidsverklaring van nldesignsystem.nl
-hide_title: true
-hide_table_of_contents: false
-pagination_label: Toegankelijkheid
 slug: /toegankelijkheidsverklaring
 ---
 
@@ -30,23 +27,19 @@ Wanneer tenminste twéé organisaties in de community een component van elkaar h
 We streven ernaar voor de website nldesignsystem.nl te voldoen aan de [WCAG 2.2 AA richtlijnen](https://www.w3.org/TR/WCAG22/), zoals opgesteld door het W3C.
 
 Ondervind je een probleem bij het gebruik van deze website of heb je hier een vraag over?
-Neem dan [contact](https://nldesignsystem.nl/project/kernteam) met ons op.
+Neem dan [contact](/contact/) met ons op.
 
 ### Rapporten
 
-- [Auditrapport v2 (26 november 2024)](/toegankelijkheidsverklaring/rapport-2024).
-- [Auditrapport v1 (20 november 2023)](/toegankelijkheidsverklaring/rapport-2023).
+- [Auditrapport 15 oktober 2026](/toegankelijkheidsverklaring/rapport-2026).
+- [Auditrapport 26 november 2024](/toegankelijkheidsverklaring/rapport-2024).
+- [Auditrapport 20 november 2023](/toegankelijkheidsverklaring/rapport-2023).
 
 ### Huidige status
 
 Bekende issues:
 
-- 1.2.2: video's van vóór 2023 zijn niet ondertiteld. Mocht je een video van voor 2023 willen kijken en ondertiteling willen gebruiken, laat het ons weten.
+- Video's van vóór 2023 zijn niet ondertiteld. Mocht je een video van voor 2023 willen kijken en ondertiteling willen gebruiken, laat het ons weten.
+- De YouTube player is niet volledig toegankelijk. We onderzoeken alternatieven op YouTube.
 
 Een overzicht van alle issues die in onze website zijn geconstateerd, inclusief issues die geen WCAG-overtredingen zijn, is terug te vinden op onze [projectbord voor toegankelijkheidsissues](https://github.com/orgs/nl-design-system/projects/17/views/1).
-
-<p>
-<a href="https://www.toegankelijkheidsverklaring.nl/register/12250">
-  <img src="https://www.toegankelijkheidsverklaring.nl/files/verklaring/label/c35c932f9287cfbe2ced503c9d3fa04d.12250.svg?1700559665" alt="Status toegankelijkheidslabel van NL Design System. Volg de link voor de volledige toegankelijkheidsverklaring." width="692" height="251" />
-</a>
-</p>

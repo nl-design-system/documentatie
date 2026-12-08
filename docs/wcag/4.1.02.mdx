@@ -1,10 +1,6 @@
 ---
 title: WCAG-succescriterium 4.1.2 Naam, rol, waarde
-title_sm: 4.1.2 Naam, rol, waarde
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: 4.1.2 Naam, rol, waarde
-pagination_label: WCAG-succescriterium 4.1.2 Naam, rol, waarde
+title_sm: "WCAG 4.1.2: Naam, rol, waarde"
 description: Geef interactieve elementen een toegankelijke naam en een rol. Geef daarnaast, afhankelijk van de functionaliteit, het element een toestand (state), eigenschappen en een waarde mee.
 slug: 4.1.2
 conformance_level: Niveau A
@@ -20,17 +16,12 @@ keywords:
 
 {/* @license CC0-1.0 */}
 
-import { Markdown } from "@site/src/components/Markdown";
-import { WcagHeadingGroup } from "@site/src/components/WcagHeadingGroup";
-import { SpotlightSection } from "@utrecht/component-library-react/dist/css-module";
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
-import Disclaimer from "./_wcag-disclaimer.md";
-import WCAGFooterInfo from "./_wcag_footer_info.md";
+import disclaimer from "./_wcag-disclaimer.md?raw";
+import wcagFooterInfo from "./_wcag_footer_info.md?raw";
 import Summary from "./summaries/_4.1.2-summary.md";
-
-<WcagHeadingGroup level={1} conformanceLevel="Niveau A">
-  {"WCAG-succescriterium 4.1.2 Naam, rol, waarde"}
-</WcagHeadingGroup>
 
 ## Uitleg
 
@@ -61,7 +52,7 @@ In code:
 <input id="kleur1" type="radio" /> <label for="kleur1">Blauw</label>
 ```
 
-De [screenreader](/woordenlijst/#screenreader) VoiceOver leest dan voor: 'Blauw, geselecteerd, keuzerondje'.
+De screenreader VoiceOver leest dan voor: 'Blauw, geselecteerd, keuzerondje'.
 
 ![Screenshot van de screenreader VoiceOver met de tekst Blauw, geselecteerd, keuzerondje](https://raw.githubusercontent.com/nl-design-system/documentatie/assets/wcag_4_1_2_vo_blauw_geselecteerd_keuzerondje.png)
 
@@ -76,12 +67,12 @@ De accessibility tree van Chrome vermeldt voor het inputveld:
 
 ### Link
 
-Een link naar bijvoorbeeld de contactpagina bevat de volgende informatie: de toegankelijke naam is 'Contact', de rol is 'link' en de waarde is de url, in dit geval https://nldesignsystem.nl/project/kernteam.
+Een link naar bijvoorbeeld de contactpagina bevat de volgende informatie: de toegankelijke naam is 'Contact', de rol is 'link' en de waarde is de url, in dit geval /contact/.
 
 In code:
 
 ```html
-<a href="https://nldesignsystem.nl/project/kernteam">Contact</a>
+<a href="https://nldesignsystem.nl/contact/">Contact</a>
 ```
 
 De screenreader VoiceOver leest voor: 'Link, contact'. En als de link al een keer aangeklikt is: 'Bezocht, Link, contact'
@@ -267,14 +258,10 @@ Oplossing: zet de toggle `aria-expanded="true/false"` op de button, omdat deze s
 - Engelstalige informatie op <span lang="en">How to Meet WCAG</span>: [<span lang="en">Quick Reference 4.1.2 Name, role, value</span>](https://www.w3.org/WAI/WCAG22/quickref/#name-role-value).
 - Engelstalige toelichting: [<span lang="en">Understanding SC 4.1.2 Name, role, value</span>](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html).
 
-<SpotlightSection>
-  <Markdown omitH1 headinglevel={3}>
-    <Disclaimer />
-  </Markdown>
-</SpotlightSection>
+<Note>
+  <Markdown omitH1 headingLevel={3} content={disclaimer} />
+</Note>
 
 ## Help richtlijn verbeteren
 
-<Markdown omitH1 headinglevel={3}>
-  <WCAGFooterInfo />
-</Markdown>
+<Markdown omitH1 headingLevel={3} content={wcagFooterInfo} />

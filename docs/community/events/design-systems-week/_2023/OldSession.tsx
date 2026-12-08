@@ -1,15 +1,16 @@
-import { Heading, Paragraph } from '@utrecht/component-library-react/dist/css-module';
-import clsx from 'clsx';
-import { VideoPlayer } from '@site/src/components/VideoPlayer';
-import '@site/src/components/DSWSession.css';
 import type { PropsWithChildren } from 'react';
+import { VideoPlayer } from '@nl-design-system-community/documentation-components/src/components/VideoPlayer';
+import { Heading, HeadingProps } from '@nl-design-system-community/documentation-components/src/heading/heading.tsx';
+import { Paragraph } from '@nl-design-system-community/documentation-components/src/paragraph/paragraph.tsx';
+import '@nl-design-system-community/documentation-components/src/components/DSWSession.css';
+import clsx from 'clsx';
 
 interface OldSessionProps {
   title: string;
   speakers: DSWSpeaker[];
   organisation: string;
   videoId?: string;
-  headingLevel: number;
+  headingLevel: HeadingProps['level'];
 }
 
 interface DSWSpeaker {
@@ -27,11 +28,11 @@ interface DSWSpeaker {
 }
 
 export const OldSession = ({
-  children,
-  title,
-  headingLevel = 2,
-  speakers,
   videoId,
+  children,
+  headingLevel = 3,
+  speakers,
+  title,
 }: PropsWithChildren<OldSessionProps>) => (
   <article className={clsx('ma-dsw-session')} id={title.toLowerCase().replace(/\s/gi, '-')}>
     <Heading level={headingLevel} className="ma-dsw-session__title">
@@ -42,7 +43,7 @@ export const OldSession = ({
         .map((speaker) => (speaker.organisation ? `${speaker.name} - ${speaker.organisation}` : speaker.name))
         .join(' & ')}
     </Paragraph>
-    {videoId ? <VideoPlayer id={videoId} title={title} style={{ marginBlock: '20px' }} /> : <></>}
+    {videoId ? <VideoPlayer id={videoId} title={title} /> : <></>}
     {children}
     <aside className={clsx('ma-dsw-session__speakers')}>
       {speakers.map((speaker, index) => (

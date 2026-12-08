@@ -1,9 +1,5 @@
 ---
 title: Link List
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Link List
-pagination_label: Link List
 description: Een lijst met gerelateerde links naar andere pagina’s of websites.
 issue_number: 264
 slug: /link-list
@@ -37,18 +33,13 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Link List";
-export const description = "Een lijst met gerelateerde links naar andere pagina’s of websites.";
 export const issueNumber = 264;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

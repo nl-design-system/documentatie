@@ -1,13 +1,8 @@
 ---
 title: Componenten Overzicht
 title_sm: Componenten
-hide_title: true
-hide_table_of_contents: true
-sidebar_label: Overzicht
-sidebar_position: 1
 navigation_order: 1
 page_layout: overview
-pagination_label: Overzicht
 description: Een overzicht van alle gedocumenteerde componenten uit NL Design System
 keywords:
   - componenten
@@ -17,8 +12,10 @@ keywords:
   - den haag
 ---
 
+import componentProgress from "@nl-design-system/component-progress/dist/index.json";
+
 # Componenten
 
-De componenten van NL Design System worden met een [estafette aanpak](/handboek/estafettemodel) gemaakt en kunnen dus verschillende statussen hebben.
+De componenten van NL Design System worden met een [estafette aanpak](/introductie/estafettemodel/) gemaakt en kunnen dus verschillende statussen hebben.
 
-<ComponentOverview headingLevel={2} />
+<ComponentOverview componentProgress={componentProgress} headingLevel={2} />

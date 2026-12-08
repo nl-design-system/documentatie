@@ -1,12 +1,8 @@
 ---
 title: Introductie WCAG pagina's
 title_sm: WCAG
-hide_title: true
-hide_table_of_contents: true
-sidebar_position: 1
+page_layout: overview
 navigation_order: 1
-sidebar_label: Introductie WCAG-pagina's
-pagination_label: Introductie WCAG-pagina's
 description: Introductie van informatie over de WCAG-succescriteria.
 slug: /wcag
 keywords:
@@ -14,14 +10,15 @@ keywords:
   - succescriteria
 ---
 
-import { Markdown } from "@site/src/components/Markdown";
-import { Paragraph, SpotlightSection } from "@utrecht/component-library-react/dist/css-module";
-import WCAGFooterInfo from "./_wcag_footer_info.md";
-import { successCriteria } from "@site/src/components/wcag22";
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
+import { Paragraph } from "@nl-design-system-community/documentation-components/src/paragraph/paragraph";
+import wcagFooterInfo from "./_wcag_footer_info.md?raw";
+import { successCriteria } from "@nl-design-system-community/documentation-components/src/components/wcag22";
 
 # Introductie WCAG-pagina's
 
-<Paragraph appearance="lead">
+<Paragraph purpose="lead">
   De WCAG pagina's op NL Design System geven praktische uitleg en voorbeelden op basis van de nieuwe WCAG 2.2
   specificatie. Het doel is om met deze pagina's te helpen bij het toegankelijk inzetten van de NL Design System
   componenten, patronen en richtlijnen en veelgemaakte fouten te voorkomen.
@@ -43,7 +40,8 @@ Wil je weten waar je volgens de wet aan moet voldoen? Ga dan naar naar de websit
 
 ### Niveau A en Niveau AA
 
-<OverviewPage
+<DocCardList
+  cardHeadingLevel={4}
   excludeDocIDs={[
     "wcag/README",
     ...successCriteria
@@ -56,7 +54,8 @@ Wil je weten waar je volgens de wet aan moet voldoen? Ga dan naar naar de websit
 
 ### Niveau AAA
 
-<OverviewPage
+<DocCardList
+  cardHeadingLevel={4}
   excludeDocIDs={[
     "wcag/README",
     "wcag/4.1.01",
@@ -70,6 +69,4 @@ Wil je weten waar je volgens de wet aan moet voldoen? Ga dan naar naar de websit
 
 ## Help richtlijnen verbeteren
 
-<Markdown omitH1 headinglevel={3}>
-  <WCAGFooterInfo />
-</Markdown>
+<Markdown omitH1 headingLevel={3} content={wcagFooterInfo} />

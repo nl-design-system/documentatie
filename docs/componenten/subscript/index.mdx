@@ -1,9 +1,5 @@
 ---
 title: Subscript
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Subscript
-pagination_label: Subscript
 description: Toont tekst met een kleiner lettertype met een verlaagde letterlijn.
 issue_number: 335
 slug: /subscript
@@ -34,20 +30,15 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Subscript";
-export const description = "Toont tekst met een kleiner lettertype met een verlaagde letterlijn.";
 export const issueNumber = 335;
 export const relayStep = "help wanted";
 export const componentName = "subscript";
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

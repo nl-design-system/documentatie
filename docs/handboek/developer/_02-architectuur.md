@@ -1,9 +1,5 @@
 ---
 title: Architectuur
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Architectuur
-pagination_label: Architectuur
 description: NL Design System architectuur
 slug: /handboek/developer/architectuur/
 ---
@@ -34,7 +30,7 @@ Wij hebben geluisterd naar alle wensen en dit jaar zijn we begonnen met enkele t
 
 Het uiterlijk van websites wordt geprogrammeerd met CSS, een taal waarin kleuren, lettertypes, witruimte en vlakverdeling van websites worden ingesteld. Met de NL Design System architectuur wordt de CSS opgedeeld in verschillende lagen: de onderste laag gaat over componenten en kan hergebruikt worden voor andere huisstijlen en andere teams. De bovenste laag bevat de kenmerken van de huisstijl van een organisatie: deze laag wordt in software vaak een "thema" genoemd. De laag in het midden is de lijm die het mogelijk maakt: de design tokens van NL Design System.
 
-Een design token is een kleine eigenschap van je visueel ontwerp, zoals een kleur of een lettertype. Elke huisstijl bestaat uit kleurenpalet en één of meerdere lettertypes: dit noemen wij _brand identity design tokens_, maar we korten het vaak af als "_brand tokens_". Deze design tokens zijn er om de herkenbaarheid van je websites te waarborgen. Meestal is het de bedoeling dat geen kleuren of lettertypes worden gebruikt die niet een officiële design token zijn.
+Een design token is een kleine eigenschap van je visueel ontwerp, zoals een kleur of een lettertype. Elke huisstijl bestaat uit kleurenpalet en één of meerdere lettertypes: dit noemen wij <i lang="en">brand identity design tokens</i>, maar we korten het vaak af als "<i lang="en">brand tokens</i>". Deze design tokens zijn er om de herkenbaarheid van je websites te waarborgen. Meestal is het de bedoeling dat geen kleuren of lettertypes worden gebruikt die niet een officiële design token zijn.
 
 Meestal wordt CSS geschreven op een manier dat deze kleuren en lettertypes in elke uithoek van de code voorkomen, zodat elke component aan de huisstijl voldoet. Uit onze rondvraag bleek dat al die huisstijl-specifieke code een belangrijke belemmering is om samen te werken aan code van een andere organisatie. Daarom vervangen onze teams al deze kleuren in hun code door CSS variabelen van NL Design System. De naam "variabele" zegt het al: de kleur of lettertype wordt afhankelijk van de website waarin je de component gebruikt.
 
@@ -60,7 +56,7 @@ Om de code van componenten vrij te houden van huisstijl (en zo hergebruik mogeli
 }
 ```
 
-Elke huisstijl kan op deze manier een eigen invulling geven aan de componenten, door de lijm van de middelste laag waarin de _brand identity design token_ worden gekoppeld aan _component design tokens_:
+Elke huisstijl kan op deze manier een eigen invulling geven aan de componenten, door de lijm van de middelste laag waarin de <i lang="en">brand identity design token</i> worden gekoppeld aan <i lang="en">component design tokens</i>:
 
 ```css
 :root {
@@ -128,7 +124,7 @@ Je kunt beginnen met de NL Design System architectuur voor jouw organisatie gebr
 
 Deze eigen omgeving biedt je de mogelijkheid om op eigen tempo een bibliotheek samen te stellen van eigen componenten en geïmporteerde componenten die in de bredere NL Design System community gevonden kunnen worden. Je kunt zelf kiezen welke onderdelen je overneemt van anderen en welke je anders gaat aanpakken. De doorlooptijd van eigen componenten heb je volledig zelf in de hand, terwijl je nog steeds tijd kunt besparen door gedeeltelijke hergebruik. Je kunt bijvoorbeeld de code van een component zelf schrijven, maar de documentatie over toegankelijkheid van zo'n component uit NL Design System overnemen.
 
-De nieuwe [NL Design System werkwijze](/handboek/estafettemodel) betekent dat je geïmporteerde componenten van anderen kunt nomineren voor de centrale NL Design System componentenbibliotheek, wanneer ze in jouw organisatie ook succesvol blijken te werken.
+De nieuwe [NL Design System werkwijze](/introductie/estafettemodel/) betekent dat je geïmporteerde componenten van anderen kunt nomineren voor de centrale NL Design System componentenbibliotheek, wanneer ze in jouw organisatie ook succesvol blijken te werken.
 
 ## Backlog voor coördinatie van eisen
 

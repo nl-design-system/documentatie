@@ -1,9 +1,5 @@
 ---
 title: Data Summary
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Data Summary
-pagination_label: Data Summary
 description: Lijst met eigenschappen en bijbehorende data over een onderwerp.
 issue_number: 357
 slug: /data-summary
@@ -40,20 +36,15 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Data Summary";
-export const description = "Lijst met eigenschappen en bijbehorende data over een onderwerp.";
 export const issueNumber = 357;
 export const relayStep = "help wanted";
 export const componentName = "data-summary";
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

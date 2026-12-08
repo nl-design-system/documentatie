@@ -1,9 +1,5 @@
 ---
 title: Blockquote
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Blockquote
-pagination_label: Blockquote
 description: Toont een citaat dat afwijkt van de hoofdtekst.
 issue_number: 73
 slug: /blockquote
@@ -29,18 +25,13 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Blockquote";
-export const description = "Toont een citaat dat afwijkt van de hoofdtekst.";
 export const issueNumber = 73;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

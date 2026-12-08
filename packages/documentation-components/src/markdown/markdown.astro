@@ -1,0 +1,19 @@
+---
+/**
+ * This component is used to render markdown partials inside another markdown file.
+ * This is done by accepting an raw markdown string as content, applying a
+ * remark / rehype transformation on it and rendering the output.
+ * The remark / rehype plugins added mirror the markdown pipeline from Astro 6.2.2.
+ * The `sharedPlugins` contains all remark/rehype plugins also included in the
+ * Astro config. The `shiftHeadings` plugin is introduced here since it only
+ * makes sense in this context, and not in the general Astro config
+ */
+
+import { formatMarkdown } from './format.js';
+
+const { content, omitH1, headingLevel } = Astro.props;
+
+const parsedContent = await formatMarkdown({ content, omitH1, headingLevel, siteUrl: Astro.site });
+---
+
+<Fragment set:html={parsedContent} />

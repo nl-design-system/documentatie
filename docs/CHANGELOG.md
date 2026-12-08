@@ -1,5 +1,81 @@
 # @nl-design-system-unstable/documentation
 
+## 2.2.1
+
+### Patch Changes
+
+- Updated dependencies [cfa7aca]
+  - @nl-design-system-community/documentation-components@2.0.0
+
+## 2.2.0
+
+### Minor Changes
+
+- e45068a: `dist/component-rules.json`: elke regel heeft nu een `solutions` lijst met per oplossing een `id`, een `$comment` en de naar HTML geconverteerde tekst in `html`. De losse keys `solution` en `<naam>.solution` per regel zijn vervallen.
+- e720888: Knoplabels van de oplossingen bij Table korter gemaakt.
+- e720888: Link naar Vlaanderen Design System geüpdatet.
+- 9c8958b: Toevoeging snippetteksten veelgemaakte fouten Unordered List.
+- 9c7ee31: Verwijzing kleurcontrast verwijst naar richtlijnen rondom kleur in plaats van Paragraph component.
+- e720888: Regels voor de definitielijst
+- e720888: docs(table): regels voor de editor toegevoegd
+- e720888: NL Design System Baseline van november 2026.
+- 37cc214: Paragraph: oplossingen als losse bestanden met JSON voor de editor
+- e720888: Regels voor lege items in opsomming en genummerde lijst
+- e632165: Link: één oplossing per bestand, met een id per oplossing
+- 3d3924c: Heading: oplossingen als losse bestanden met JSON voor de editor
+- 351dade: Toevoeging snippetteksten veelgemaakte fouten Ordered List.
+
+## 2.1.0
+
+### Minor Changes
+
+- e02016c: Baseline oktober 2026.
+
+### Patch Changes
+
+- Updated dependencies [8846343]
+  - @nl-design-system-community/documentation-components@1.0.0
+
+## 2.0.0
+
+### Major Changes
+
+- ac59d82: Naamwijziging map voor snippets veelgemaakte fouten voor Heading, Link en Paragraph.
+- bc48afb: Verwijderen van ongebruikte editor error snippets van Paragraph voor de editor.
+
+### Minor Changes
+
+- a5d0ef4: Toevoeging aan de schrijfwijzer over alinea.
+- f4abfec: Wijziging veelgemaakte fouten Paragraph component snippets.
+- 5f1e57f: Veelgemaakte fouten aan de Link componentpagina toegevoegd.
+- 01d9b2a: H1 specifieke issues verplaats naar Heading 1 map, update van teksten en verwijzingen.
+- a7df4b2: Twee nieuwe bestanden maken de documentatie als data beschikbaar:
+  
+  - `@nl-design-system-unstable/documentation/dist/guideline-pages.json`: de
+    richtlijnenpagina's van nldesignsystem.nl met hun `url` en koppen. De lijst is
+    nog niet compleet, zie het `$comment` in het bestand.
+  - `@nl-design-system-unstable/documentation/dist/component-rules.json`: de
+    veelgemaakte fouten per component, met per regel een `id`, een `title` en de
+    naar HTML geconverteerde markdown-teksten met NL Design system class names.
+- a5d0ef4: Update van de baseline voor september 2026.
+
+### Patch Changes
+
+- f7bbc58: Corrigeren naam op kernteampagina.
+
+## 1.12.0
+
+### Minor Changes
+
+- ae5a617: Acceptatiecriteria voor toegankelijkheid aan Note toegevoegd.
+- 2a73c89: Baseline augustus 2026 update.
+- 2a73c89: Toevoeging informatie forced colors aan stijl-richtlijnen.
+- 614dc40: Toevoegen succescriterium 1.4.1 Gebruik van kleur aan Form Field Description.
+- 8c9f3a0: Veelgemaakte fouten en oplossingen daarvoor voor de Heading 1 component.
+  
+  Oud changeset in verkeerd bestandsformaat verwijderd over wijzigingen aan succescriterium 2.5.2.
+- 7af1437: Toevoeging acceptatiecriteria voor toegankelijkheid voor Alert.
+
 ## 1.11.0
 
 ### Minor Changes

@@ -1,9 +1,5 @@
 ---
 title: Side Navigation
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Side Navigation
-pagination_label: Side Navigation
 description: Verticale navigatie die de mogelijkheid biedt om tussen pagina's te navigeren.
 issue_number: 53
 slug: /side-navigation
@@ -36,18 +32,13 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Side Navigation";
-export const description = "Verticale navigatie die de mogelijkheid biedt om tussen pagina's te navigeren.";
 export const issueNumber = 53;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

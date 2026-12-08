@@ -1,9 +1,5 @@
 ---
 title: GitHub
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: GitHub
-pagination_label: GitHub
 description: Waarom en hoe gebruikt NL Design System de tool Github?
 slug: /github
 keywords:
@@ -30,7 +26,7 @@ De [candidate repository](https://github.com/nl-design-system/candidate) dient v
 
 ### Community repositories
 
-Dit zijn design systems die organisaties uit de community zelf maken en onderhouden. Ze werken hierbij volgens het [estafettemodel](/handboek/estafettemodel). Groeit een component door naar de 'Candidate'- of 'Hall of Fame'-fase? Dan kan de community dit hergebruiken zonder dat er grote aanpassingen nodig zijn.
+Dit zijn design systems die organisaties uit de community zelf maken en onderhouden. Ze werken hierbij volgens het [estafettemodel](/introductie/estafettemodel/). Groeit een component door naar de 'Candidate'- of 'Hall of Fame'-fase? Dan kan de community dit hergebruiken zonder dat er grote aanpassingen nodig zijn.
 
 ### Terraform
 

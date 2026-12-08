@@ -6,7 +6,6 @@ authors:
     title: Specialist webtoegankelijkheid
 tags: [A status, toegankelijkheid, toegankelijkheidsverklaring]
 image: https://raw.githubusercontent.com/nl-design-system/documentatie/refs/heads/assets/blog-9-stappen.png
-hide_table_of_contents: false
 date: 2025-02-10
 ---
 

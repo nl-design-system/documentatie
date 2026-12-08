@@ -1,9 +1,5 @@
 ---
 title: Language Navigation
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Language Navigation
-pagination_label: Language Navigation
 description: Eén of meerdere links om de website te openen in een andere taal.
 issue_number: 243
 slug: /language-navigation
@@ -39,20 +35,15 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Language Navigation";
-export const description = "Eén of meerdere links om de website te openen in een andere taal.";
 export const issueNumber = 243;
 export const relayStep = "help wanted";
 export const componentName = "language-navigation";
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

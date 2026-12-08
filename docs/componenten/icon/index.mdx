@@ -1,9 +1,5 @@
 ---
 title: Icon
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Icon
-pagination_label: Icon
 description: Grafisch symbool dat visueel informatie geeft over een actie, onderwerp of status.
 issue_number: 275
 slug: /icon
@@ -38,22 +34,20 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
-import { Checklist, ChecklistItem } from "@site/src/components/Checklist";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
+import {
+  Checklist,
+  ChecklistItem,
+} from "@nl-design-system-community/documentation-components/src/components/Checklist";
 import * as Acceptatiecriteria from "./_acceptatiecriteria.tsx";
-import { Markdown } from "@site/src/components/Markdown";
-import Guidelines from "./\_guidelines.md";
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import guidelines from "./\_guidelines.md?raw";
 
-{/* Add name and description for the component */}
 export const title = "Icon";
-export const description = "Grafisch symbool dat visueel informatie geeft over een actie, onderwerp of status.";
 export const issueNumber = 275;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Checklist voor toegankelijkheid
 
@@ -92,9 +86,7 @@ Deze icons werken ook als de gebruiker een systeem font gebruikt.
 
 ## Richtlijnen
 
-<Markdown omitH1 headingLevel={3}>
-  <Guidelines />
-</Markdown>
+<Markdown omitH1 headingLevel={3} content={guidelines} />
 
 ## Definition of Done
 

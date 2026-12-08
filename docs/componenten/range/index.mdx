@@ -1,9 +1,5 @@
 ---
 title: Range
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Range
-pagination_label: Range
 description: Invoerveld voor een getal dat je bij benadering kunt kiezen door te schuiven tussen een minimum en maximum.
 issue_number: 36
 slug: /range
@@ -26,20 +22,15 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Range";
-export const description = "Invoerveld voor een getal dat je bij benadering kunt kiezen door te schuiven tussen een minimum en maximum.";
 export const issueNumber = 36;
 export const relayStep = "help wanted";
 export const componentName = "range";
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

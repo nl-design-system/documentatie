@@ -1,9 +1,5 @@
 ---
 title: Progress Bar
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Progress Bar
-pagination_label: Progress Bar
 description: Toont de voortgang van een proces in een balk.
 issue_number: 42
 slug: /progress-bar
@@ -29,20 +25,15 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Progress Bar";
-export const description = "Toont de voortgang van een proces in een balk.";
 export const issueNumber = 42;
 export const relayStep = "help wanted";
 export const componentName = "progress-bar";
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

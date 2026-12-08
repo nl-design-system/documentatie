@@ -1,10 +1,7 @@
 ---
 title: Slack
 slug: /slack/
-hide_title: true
-hide_table_of_contents: true
-sidebar_label: Slack
-pagination_label: Slack
+page_layout: overview
 description: Wij hebben chatkanelen in Slack, lees hier hoe je mee kan doen.
 keywords:
   - chat
@@ -22,25 +19,29 @@ keywords:
   - Slack
 ---
 
-import { ButtonLink } from "@site/src/components/ButtonLink";
-import { IconChevronRight } from "@tabler/icons-react";
-import { ButtonGroup as ActionGroup } from "@utrecht/component-library-react";
+import { ButtonLink } from "@nl-design-system-community/documentation-components/src/button-link/button-link";
+import { Icon } from "@nl-design-system-community/documentation-components/src/icon/icon";
+import { IconChevronRight } from "@nl-design-system-community/documentation-components/src/functional-icon/index";
+import { ActionGroup } from "@nl-design-system-community/documentation-components/src/action-group/action-group";
 
 # Slack voor NL Design System
 
-NL Design System werkt met de [Slack van de Code for NL community](https://codefornl.slack.com/). Je kunt jezelf aanmelden via het formulier op [praatmee.codefor.nl](https://praatmee.codefor.nl), iedereen is welkom!
+NL Design System werkt met de [Slack van de Code for NL community](https://codefornl.slack.com/), iedereen is welkom!.
+
+Meedoen? Mail naar [info@nldesignsystem.nl](mailto:info@nldesignsystem.nl) vanaf het e-mail adres waarmee je op Slack wil meedoen, dan sturen wij je een uitnodiging!
 
 <ActionGroup>
-  <ButtonLink href="https://praatmee.codefor.nl/" appearance="primary-action">
-    {"Doe mee op Slack"}
-    <IconChevronRight />
+  <ButtonLink href="mailto:info@nldesignsystem.nl" purpose="primary">
+    {"Meld je aan voor Slack"}
+    <Icon slot="icon-end">
+      <IconChevronRight />
+    </Icon>
   </ButtonLink>
 </ActionGroup>
 
 ## Chatkanalen
 
-- **[#nl-design-system](https://codefornl.slack.com/archives/C7KDQRXMZ)**: kanaal voor algemene vragen, aankondingen, en voor oproepen aan de community tijdens het [Estafettemodel](/handboek/estafettemodel/).
-- **[#nl-design-system-a11y](https://codefornl.slack.com/archives/C07059B0VK7)**: kanaal voor toegankelijkheidsspecialisten om onderling samen te werken aan [richtlijnen](/richtlijnen/), acceptatiecriteria voor toegankelijkheid en [WCAG pagina's](/wcag/).
+- **[#nl-design-system](https://codefornl.slack.com/archives/C7KDQRXMZ)**: kanaal voor algemene vragen, aankondingen, en voor oproepen aan de community tijdens het [Estafettemodel](/introductie/estafettemodel/).
 - **[#nl-design-system-content](https://codefornl.slack.com/archives/C01E0C94QG4)**: kanaal om contentmakers te bereiken, en voor samenwerken aan de [richtlijnen voor content](/richtlijnen/content/). Het is hier nog wat rustig, maar daar komt binnenkort misschien verandering in!
 - **[#nl-design-system-designers](https://codefornl.slack.com/archives/C01D78C2E4E)**: kanaal om designers te bereiken. Je kunt hier samenwerken, vragen stellen over design, UX, Figma, enzovoorts. Developers zijn ook welkom!
 - **[#nl-design-system-developers](https://codefornl.slack.com/archives/C01DAT4TRPF)**: kanaal om developers te bereiken. Je kunt hier samenwerken, vragen stellen, breaking changes aankondigen, enzovoorts. Designers zijn ook welkom!
@@ -62,6 +63,7 @@ Community Events die in Slack plaats vinden:
 - [Developer Open Hour](/events/developer-open-hour/)
 - [MijnServices Check-in](/events/mijn-services-check-in/)
 - [Rijkshuisstijl Community Open Hour](/events/rijkshuisstijl-community-open-hour/)
+- [Product Owner Open Hour](/events/product-owner-open-hour/)
 
 ## Bedankt, Code for NL!
 

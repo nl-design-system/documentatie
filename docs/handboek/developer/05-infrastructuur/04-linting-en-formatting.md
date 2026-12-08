@@ -1,9 +1,5 @@
 ---
 title: Linting en code formatting
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Linting en code formatting
-pagination_label: Linting en code formatting
 description: Linting en formatting van code
 slug: /linting-en-code-formatting/
 keywords:
@@ -23,7 +19,7 @@ De volgende user stories vormen de richtlijnen waarop deze pagina is gebaseerd:
 
 # Linting en code formatting
 
-In ons design system gebruiken we tools voor _linting_ en _code formatting_ om consistente en leesbare code te garanderen.
+In ons design system gebruiken we tools voor <i lang="en">linting</i> en <i lang="en">code formatting</i> om consistente en leesbare code te garanderen.
 Dit helpt bij samenwerken om:
 
 - kwaliteitsproblemen vroeg te signaleren;
@@ -102,7 +98,7 @@ Als je in jouw situatie veel onnodige foutmeldingen krijgt, dan kun je het volge
 ### npm-package-json-lint
 
 Met [npm-package-json-lint](https://npmpackagejsonlint.org/) wordt de `package.json` gecontroleerd, bijvoorbeeld op het bestaan van een author.
-Voor NL Design System wordt onder andere bijgehouden dat de licentie op [EUPL](https://nldesignsystem.nl/blog/licentiekeuze-nl-design-system/) staat.
+Voor NL Design System wordt onder andere bijgehouden dat de licentie op [EUPL](/open-source/eupl/) staat.
 
 - Geconfigureerd in `npmpackagejsonlint.config.cjs` ([voorbeeld](https://github.com/nl-design-system/example/blob/main/npmpackagejsonlint.config.cjs))
 - Uitvoeren met `pnpm lint:package-json`

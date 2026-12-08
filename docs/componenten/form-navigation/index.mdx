@@ -1,9 +1,5 @@
 ---
 title: Form Navigation
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Form Navigation
-pagination_label: Form Navigation
 description: Overzicht van stappen in een formulier, met de mogelijkheid om direct naar beschikbare stappen te navigeren.
 issue_number: 41
 slug: /form-navigation
@@ -38,20 +34,15 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Form Navigation";
-export const description = "Overzicht van stappen in een formulier, met de mogelijkheid om direct naar beschikbare stappen te navigeren.";
 export const issueNumber = 41;
 export const relayStep = "help wanted";
 export const componentName = "form-navigation";
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 

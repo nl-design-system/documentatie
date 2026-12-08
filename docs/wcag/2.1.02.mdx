@@ -1,10 +1,6 @@
 ---
 title: WCAG-succescriterium 2.1.2 Geen toetsenbordval
-title_sm: 2.1.2 Geen toetsenbordval
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: 2.1.2 Geen toetsenbordval
-pagination_label: WCAG-succescriterium 2.1.2 Geen toetsenbordval
+title_sm: "WCAG 2.1.2: Geen toetsenbordval"
 description: Wie met het toetsenbord op een onderdeel komt, kan daar met het toetsenbord ook weer weg, zodat de rest van de pagina bereikbaar blijft.
 slug: 2.1.2
 conformance_level: Niveau A
@@ -27,16 +23,13 @@ keywords:
 
 {/* @license CC0-1.0 */}
 
-import { Guideline } from "@site/src/components/Guideline";
-import { Markdown } from "@site/src/components/Markdown";
-import { WcagHeadingGroup } from "@site/src/components/WcagHeadingGroup";
+import { Guideline } from "@nl-design-system-community/documentation-components/src/components/Guideline";
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
-import WCAGFooterInfo from "./_wcag_footer_info.md";
+import disclaimer from "./_wcag-disclaimer.md?raw";
+import wcagFooterInfo from "./_wcag_footer_info.md?raw";
 import Summary from "./summaries/_2.1.2-summary.md";
-
-<WcagHeadingGroup level={1} conformanceLevel="Niveau A">
-  {"WCAG-succescriterium 2.1.2 Geen toetsenbordval"}
-</WcagHeadingGroup>
 
 ## Uitleg
 
@@ -74,9 +67,9 @@ In het foute voorbeeld zijn de knoppen `<span>`-elementen met een `onclick`. Een
   </dialog>
   ```
 
-  ```js
-  cookieDialog.showModal();
-  ```
+```js
+cookieDialog.showModal();
+```
 
 </Guideline>
 
@@ -341,8 +334,10 @@ Een formulier controleert een veld zodra je het verlaat. Is de invoer fout, dan 
 - Engelstalige informatie op <span lang="en">How to Meet WCAG</span>: [<span lang="en">Quick Reference 2.1.2 No Keyboard Trap</span>](https://www.w3.org/WAI/WCAG22/quickref/#no-keyboard-trap).
 - Engelstalige toelichting: [<span lang="en">Understanding SC 2.1.2 No Keyboard Trap</span>](https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html).
 
+<Note>
+  <Markdown omitH1 headingLevel={3} content={disclaimer} />
+</Note>
+
 ## Help richtlijn verbeteren
 
-<Markdown omitH1 headinglevel={3}>
-  <WCAGFooterInfo />
-</Markdown>
+<Markdown omitH1 headingLevel={3} content={wcagFooterInfo} />

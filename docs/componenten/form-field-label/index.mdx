@@ -1,10 +1,6 @@
 ---
 title: Form Field Label
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Form Field Label
-pagination_label: Form Field Label
-description: Toont een tekstlabel dat informeert over de in te vullen informatie.
+description: Tekst bij een invoerveld die vraagt om bepaalde informatie, of een korte omschrijving van een optie om te kiezen.
 issue_number: 177
 slug: /form-field-label
 keywords:
@@ -34,19 +30,17 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
-import { Checklist, ChecklistItem } from "@site/src/components/Checklist";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
+import {
+  Checklist,
+  ChecklistItem,
+} from "@nl-design-system-community/documentation-components/src/components/Checklist";
 
-{/* Add name and description for the component */}
 export const title = "Form Field Label";
-export const description = "Toont een tekstlabel dat informeert over de in te vullen informatie.";
 export const issueNumber = 177;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Checklist voor toegankelijkheid
 

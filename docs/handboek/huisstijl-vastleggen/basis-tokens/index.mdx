@@ -1,11 +1,6 @@
 ---
 title: Basis-tokens
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Basis-tokens
-sidebar_position: 2
 navigation_order: 2
-pagination_label: Basis-tokens
 description: Basis-tokens bieden organisaties de mogelijkheid om hun huisstijl-beslissingen op 1 plek voor meerdere componenten vast te leggen.
 slug: /handboek/huisstijl/basis-tokens
 keywords:
@@ -39,11 +34,13 @@ import BasisSpaceColumnIntro from "./_basis-space-column-intro.md";
 import BasisSpaceTextIntro from "./_basis-space-text-intro.md";
 
 import BasisTextFontFamilyIntro from "./_basis-text-font-family-intro.md";
-import BasisTextFontFamilyDefaultIntro from "./_basis-text-font-family-default-intro.md";
+import BasisTextFontFamilyPrimaryIntro from "./_basis-text-font-family-primary-intro.md";
+import BasisTextFontFamilySecondaryIntro from "./_basis-text-font-family-secondary-intro.md";
 import BasisTextFontFamilyMonospaceIntro from "./_basis-text-font-family-monospace-intro.md";
 import BasisTextFontSizeIntro from "./_basis-text-font-size-intro.md";
 import BasisTextFontWeightIntro from "./_basis-text-font-weight-intro.md";
-import BasisTextFontWeightDefaultIntro from "./_basis-text-font-weight-default-intro.md";
+import BasisTextFontWeightNormalIntro from "./_basis-text-font-weight-normal-intro.md";
+import BasisTextFontWeightSemiBoldIntro from "./_basis-text-font-weight-semi-bold-intro.md";
 import BasisTextFontWeightBoldIntro from "./_basis-text-font-weight-bold-intro.md";
 import BasisTextLineHeightIntro from "./_basis-text-line-height-intro.md";
 import BasisHeadingIntro from "./_basis-heading-intro.md";
@@ -72,7 +69,7 @@ import ColorDocumentIntro from "./_color-document-intro.md";
 
 Basis-tokens bieden organisaties een 'basis-set' van ['Common' tokens](/handboek/huisstijl/design-tokens#common-tokens). Door organisatieoverstijgend uit dezelfde bron te werken, worden componenten eenvoudig uitwisselbaar tussen organisaties.
 
-![De afbeelding toont een blauwe en groene primaire knop. Daarboven staan de verwijzingen vanuit de verschillende token niveau's.](https://raw.githubusercontent.com/nl-design-system/documentatie/assets/img_basis-tokens.png)
+![Schema van twee voorbeelden van design tokens. Design tokens opgebouwd uit drie lagen: Brand, Common en Component. In het eerste voorbeeld stroomt de hex kleur #1B59A4 (blauw) direct naar de Common token basis.color.action-1-inverse.bg-default en vervolgens naar Component token nl.button.primary.background-color, wat resulteert in een blauwe primaire knop. In tweede voorbeeld stroomt de hex kleur #157B31 naar de Brand token org.kleur.groen via de Common en Component token (met de zelfde namen als in het blauwe voorbeeld) naar een groene primaire knop.](https://raw.githubusercontent.com/nl-design-system/documentatie/assets/img_basis-tokens.png)
 
 Omdat we verschillende huisstijlen willen ondersteunen, is de set bewust ruim opgezet. Het is makkelijker om ongebruikte tokens later te verwijderen dan telkens nieuwe toe te moeten voegen.
 
@@ -87,13 +84,13 @@ De basis-tokens zijn voorzien van duidelijke, voorspelbare namen. Die naamgeving
 - Prefix (basis)
 - Groep (optioneel, bijvoorbeeld text of space)
 - Eigenschap (bijvoorbeeld font-family, font-size of border-width)
-- Optie (bijvoorbeeld default, bold, sm, md of lg)
+- Optie (bijvoorbeeld primary, bold, sm, md of lg)
 
 Dat resulteert in naamgeving zoals:
 
-- `basis.text.font-family.default`
+- `basis.text.font-family.primary`
 - `basis.text.font-family.monospace`
-- `basis.text.font-weight.default`
+- `basis.text.font-weight.normal`
 - `basis.text.font-weight.bold`
 - `basis.text.font-size.md`
 - `basis.text.font-size.lg`
@@ -118,18 +115,18 @@ Dat resulteert in naamgeving zoals:
 
 Omdat we uiteenlopende huisstijlen willen ondersteunen, is de set basis-tokens ruim opgezet. Maar als je een eenvoudig thema hebt, is het mogelijk om basis-tokens onderling naar elkaar te laten verwijzen. Dit gebeurt bijvoorbeeld ook bij het [Start-thema](/handboek/huisstijl/themas/start-thema).
 
-**Voorbeeld A**
+#### Voorbeeld A
 
-- `basis.text.font-family.default` heeft als waarde `IBM Plex Sans, sans-serif`.
-- `basis.heading.font-family` heeft als waarde `{basis.text.font-family.default}`.
+- `basis.text.font-family.primary` heeft als waarde `IBM Plex Sans, sans-serif`.
+- `basis.heading.font-family` heeft als waarde `{basis.text.font-family.primary}`.
 
-Gebruikt jouw organisatie één lettertype voor zowel tekst als koppen? Dan hoef je enkel de waarde van `basis.text.font-family.default` aan te passen.
+Gebruikt jouw organisatie één lettertype voor zowel tekst als koppen? Dan hoef je enkel de waarde van `basis.text.font-family.primary` aan te passen.
 
 Wil je koppen een ander lettertype geven? Dan pas je `basis.heading.font-family` afzonderlijk aan.
 
 ![De afbeelding toont 2 voorbeelden. Links wordt voor tekst en headings hetzelfde lettertype gebruikt. Rechts wordt voor de headings een ander lettertype gebruikt.](https://raw.githubusercontent.com/nl-design-system/documentatie/assets/img_basis-tokens_voorbeeld-a.png)
 
-**Voorbeeld B**
+#### Voorbeeld B
 
 - `basis.color.accent-1.color-default` heeft als waarde `#1B59A4`.
 - `basis.color.accent-2.color-default` heeft als waarde `{basis.color.accent-1.color-default}`.
@@ -154,12 +151,19 @@ Voor typografie zijn er basis-tokens beschikbaar voor het instellen van:
 
 <BasisTextFontFamilyIntro />
 
-- `basis.text.font-family.default`
+- `basis.text.font-family.primary`
+- `basis.text.font-family.secondary`
 - `basis.text.font-family.monospace`
 
-#### Default
+#### Primary
 
-<BasisTextFontFamilyDefaultIntro />
+<BasisTextFontFamilyPrimaryIntro />
+
+#### Secondary
+
+<BasisTextFontFamilySecondaryIntro />
+
+Gebruikt jouw organisatie één lettertype? Dan kun je secondary naar primary laten verwijzen.
 
 #### Monospace
 
@@ -169,16 +173,27 @@ Voor typografie zijn er basis-tokens beschikbaar voor het instellen van:
 
 <BasisTextFontWeightIntro />
 
-- `basis.text.font-weight.default`
+- `basis.text.font-weight.normal`
+- `basis.text.font-weight.semi-bold`
 - `basis.text.font-weight.bold`
 
-#### Default
+#### Normal
 
-<BasisTextFontWeightDefaultIntro />
+<BasisTextFontWeightNormalIntro />
+
+#### Semi-bold
+
+<BasisTextFontWeightSemiBoldIntro />
 
 #### Bold
 
 <BasisTextFontWeightBoldIntro />
+
+:::tip[Tip]
+
+Kies gewichten die het gebruikte lettertype ondersteunt. Heeft jouw lettertype geen afzonderlijk semi-bold gewicht? Dan kun je semi-bold naar een ander passend gewicht laten verwijzen.
+
+:::
 
 ### Lettergrootte
 
@@ -191,6 +206,18 @@ Voor typografie zijn er basis-tokens beschikbaar voor het instellen van:
 - `basis.text.font-size.2xl`
 - `basis.text.font-size.3xl`
 - `basis.text.font-size.4xl`
+
+### Minimale en maximale lettergrootte
+
+Voor elke maat zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
+
+- `basis.text.font-size.min.sm`
+- `basis.text.font-size.max.sm`
+- `basis.text.font-size.min.md`
+- `basis.text.font-size.max.md`
+- etcetera
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen de lettergrootte vloeiend kan schalen.
 
 :::tip[Tip]
 
@@ -222,7 +249,7 @@ Door gebruik te maken van unitless waarden beweegt de regelhoogte mee met de gek
 
 Voor kleur (`color`) is een uitgebreide set basis-tokens beschikbaar, geïnspireerd op [Radix](https://www.radix-ui.com/colors). De kleuren zijn volledig aanpasbaar naar wens van jouw organisatie.
 
-![De afbeelding toont een grid van verschillende kleuren, onder de kleuren staan de namen van de basis-tokens en hun waarde.](https://raw.githubusercontent.com/nl-design-system/documentatie/assets/img_basis-tokens_colors.png)
+![De afbeelding toont een grid van verschillende kleuren, onder de kleuren staan de namen van de basis-tokens en hun waarde of verwijzing naar een andere basis-token.](https://raw.githubusercontent.com/nl-design-system/documentatie/assets/img_basis-tokens_colors.png)
 
 :::tip[Tip]
 
@@ -377,7 +404,7 @@ Naast het doel gebruik je kleuren ook afhankelijk van de toepassing. Denk aan:
 
 Voor deze toepassingen gebruiken we de volgende termen, waarin ook status en hiërarchie zijn meegenomen:
 
-**Achtergrond:**
+#### Achtergrond
 
 - `bg-document`
 - `bg-subtle`
@@ -385,14 +412,14 @@ Voor deze toepassingen gebruiken we de volgende termen, waarin ook status en hi�
 - `bg-hover`
 - `bg-active`
 
-**Kaders en lijnen:**
+#### Kaders en lijnen
 
 - `border-subtle`
 - `border-default`
 - `border-hover`
 - `border-active`
 
-**Voorgrond:**
+#### Voorgrond
 
 - `color-subtle`
 - `color-default`
@@ -572,11 +599,17 @@ Dit zorgt voor tokens met termen zoals `inline`, `block`, `text`, `column` en `r
 - `basis.space.text.lg`
 - etcetera
 
-:::tip[Tip]
+### Minimale en maximale ruimte
 
-Er zijn ook tokens voor ruimte beschikbaar met de termen `min` en `max`. Hiermee bereiden we ons voor op de mogelijkheid om ruimte vloeiend te laten groeien afhankelijk van de grootte van een scherm.
+Voor Block, Inline, Row en Column zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
 
-:::
+- `basis.size.min.sm`
+- `basis.size.max.sm`
+- `basis.size.min.md`
+- `basis.size.max.md`
+- `etcetera`
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen de ruimte vloeiend kan schalen.
 
 ## Basis-tokens voor afmeting
 
@@ -587,6 +620,18 @@ Wil je componenten een specifieke afmeting (`size`) geven? Ook daar zijn basis-t
 - `basis.size.lg`
 - etcetera
 
+### Minimale en maximale afmeting
+
+Voor elke maat zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
+
+- `basis.size.min.sm`
+- `basis.size.max.sm`
+- `basis.size.min.md`
+- `basis.size.max.md`
+- `etcetera`
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen een afmeting vloeiend kan schalen.
+
 ### Afmeting van iconen
 
 Voor het formaat van iconen is een specifieke set basis-tokens beschikbaar:
@@ -595,6 +640,18 @@ Voor het formaat van iconen is een specifieke set basis-tokens beschikbaar:
 - `basis.size.icon.md`
 - `basis.size.icon.lg`
 - etcetera
+
+### Minimale en maximale afmeting
+
+Voor elke maat zijn ook basis-tokens met 'min' en 'max' beschikbaar. Bijvoorbeeld:
+
+- `basis.size.icon.min.sm`
+- `basis.size.icon.max.sm`
+- `basis.size.icon.min.md`
+- `basis.size.icon.max.md`
+- `etcetera`
+
+Hiermee leg je per maat de onder- en bovengrens vast waartussen het icoonformaat vloeiend kan schalen.
 
 :::tip[Tip]
 
@@ -710,4 +767,4 @@ Om ervoor te zorgen dat deze documentatie nuttig, relevant en up-to-date is, kun
 
 ## Vragen
 
-Heb je een vraag? Twijfel niet en [neem contact op met het kernteam](/project/kernteam).
+Heb je een vraag? Twijfel niet en [neem contact op met het kernteam](/contact/).

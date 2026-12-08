@@ -1,9 +1,5 @@
 ---
 title: Heading 1
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Heading 1
-pagination_label: Heading 1
 description: Hoofdkop van een pagina.
 issue_number: 257
 slug: /heading-1
@@ -25,31 +21,18 @@ keywords:
 {/* @license CC0-1.0 */}
 
 import componentProgress from "@nl-design-system/component-progress/dist/index.json";
-import Heading1Illustration from "@nl-design-system-candidate/heading-1-docs/docs/anatomy/anatomy.svg";
-import { ComponentAliases } from "@site/src/components/ComponentAliases";
 
 import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Heading 1";
-export const description = "Hoofdkop van een pagina.";
 export const issueNumber = 257;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
-
-<ComponentAliases component={component} />
-
-## Anatomie
-
-<ComponentAnatomy component={component} illustration={Heading1Illustration} />
 
 ## Definition of Done
 

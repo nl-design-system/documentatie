@@ -1,10 +1,6 @@
 ---
 title: WCAG-succescriterium 3.3.8 Toegankelijke authenticatie (minimum)
-title_sm: 3.3.8 Toegankelijke authenticatie (minimum)
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: 3.3.8 Toegankelijke authenticatie (minimum)
-pagination_label: WCAG-succescriterium 3.3.8 Toegankelijke authenticatie (minimum)
+title_sm: "WCAG 3.3.8: Toegankelijke authenticatie (minimum)"
 description: Zorg dat inloggen niet afhankelijk is van een cognitieve functietest, zoals het onthouden van een wachtwoord.
 slug: 3.3.8
 conformance_level: Niveau AA
@@ -20,17 +16,12 @@ keywords:
 
 {/* @license CC0-1.0 */}
 
-import { Markdown } from "@site/src/components/Markdown";
-import { WcagHeadingGroup } from "@site/src/components/WcagHeadingGroup";
-import { SpotlightSection } from "@utrecht/component-library-react/dist/css-module";
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
-import Disclaimer from "./_wcag-disclaimer.md";
-import WCAGFooterInfo from "./_wcag_footer_info.md";
+import disclaimer from "./_wcag-disclaimer.md?raw";
+import wcagFooterInfo from "./_wcag_footer_info.md?raw";
 import Summary from "./summaries/_3.3.8-summary.md";
-
-<WcagHeadingGroup level={1} conformanceLevel="Niveau AA">
-  {"WCAG-succescriterium 3.3.8 Toegankelijke authenticatie (minimum)"}
-</WcagHeadingGroup>
 
 ## In het kort
 
@@ -56,7 +47,7 @@ import Summary from "./summaries/_3.3.8-summary.md";
 
 <Summary />
 
-Het onthouden van een wachtwoord of het doen van cognitieve test is bij geen enkele stap van een authenticatie [proces](/woordenlijst/#proces) verplicht, tenzij die stap het volgende biedt:
+Het onthouden van een wachtwoord of het doen van cognitieve test is bij geen enkele stap van een authenticatie proces verplicht, tenzij die stap het volgende biedt:
 
 - Er is een alternatief, zoals de optie om een mail met een login-link te ontvangen.
 - Er is een manier beschikbaar om de bezoeker te helpen, zoals ondersteuning voor een wachtwoordmanager of een wachtwoord kunnen knippen en plakken.
@@ -87,14 +78,10 @@ Bekijk voor elke stap in een authenticatie proces of het voldoet aan een van de 
 - Engelstalige informatie op <span lang="en">How to Meet WCAG</span>: [<span lang="en">Quick Reference 3.3.8 Accessible Authentication (Minimum)</span>](https://www.w3.org/WAI/WCAG22/quickref/#accessible-authentication-minimum).
 - Engelstalige toelichting: [<span lang="en">Understanding SC 3.3.8 Accessible Authentication (Minimum)</span>](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html).
 
-<SpotlightSection>
-  <Markdown omitH1 headinglevel={3}>
-    <Disclaimer />
-  </Markdown>
-</SpotlightSection>
+<Note>
+  <Markdown omitH1 headingLevel={3} content={disclaimer} />
+</Note>
 
 ## Help richtlijn verbeteren
 
-<Markdown omitH1 headinglevel={3}>
-  <WCAGFooterInfo />
-</Markdown>
+<Markdown omitH1 headingLevel={3} content={wcagFooterInfo} />

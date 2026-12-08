@@ -1,11 +1,6 @@
 ---
 title: Baseline
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Baseline
-sidebar_position: -999999
 navigation_order: -999999
-pagination_label: Baseline
 description: In de NL Design System Baseline wordt beschreven welke besturingssystemen, browsers en hulpapparatuur worden ondersteund.
 keywords:
   - Accessibility Support Baseline
@@ -16,13 +11,14 @@ keywords:
   - WCAG
 ---
 
-import { Paragraph, SpotlightSection } from "@utrecht/component-library-react/dist/css-module";
+import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
+import { Paragraph } from "@nl-design-system-community/documentation-components/src/paragraph/paragraph";
 
 {/* @license CC0-1.0 */}
 
 # NL Design System Baseline
 
-<Paragraph lead>
+<Paragraph purpose="lead">
   Wij maken technologie voor gebruikers, daarom bepalen we hier welke browsers en hulpmiddelen zoveel gebruikt worden
   dat je moet zorgen dat het er goed mee werkt.
 </Paragraph>
@@ -45,9 +41,9 @@ Bijvoorbeeld: [CSS Grid Layout](https://caniuse.com/css-grid) wordt goed onderst
 
 ## Software om mee te testen
 
-De volgende combinaties van software moet je mee testen voor functionaliteit en WCAG 2.2 succescriteria. Gebruik de laatste versie van alle software. Niet elke [screenreader](/woordenlijst/#screenreader) werkt optimaal met elke browser. Het gebruik van een combinatie die niet genoemd wordt kan problemen opleveren
+De volgende combinaties van software moet je mee testen voor functionaliteit en WCAG 2.2 succescriteria. Gebruik de laatste versie van alle software. Niet elke screenreader werkt optimaal met elke browser. Het gebruik van een combinatie die niet genoemd wordt kan problemen opleveren
 
-- Chrome met de [screenreader](/woordenlijst/#screenreader) [JAWS](https://www.freedomscientific.com/products/software/jaws/) op Windows
+- Chrome met de screenreader [JAWS](https://www.freedomscientific.com/products/software/jaws/) op Windows
 - Chrome met de screenreader [NVDA](https://www.nvaccess.org) op Windows
 - Chrome op Android
 - Chrome op Android met de screenreader [Talkback](https://support.google.com/accessibility/android/answer/6007100?hl%3Den)
@@ -120,7 +116,7 @@ Maak duidelijke afspraken welke versie van de Baseline je kiest als doel. Er zij
 - Spreek voor een toegankelijkheidsonderzoek af dat de meest recente versies van alle software wordt gebruikt.
 - Spreek bij het aanbesteden van software af dat de meest recente Baseline momentopname geldt die beschikbaar is bij de start van de werkzaamheden.
 
-<SpotlightSection appearance="info">
+<Note purpose="info">
   
 ## Voor wie is de Baseline bedoeld?
 
@@ -142,4 +138,4 @@ De baseline is **niet verplicht** voor Community componenten en als je met NL De
 
 Organisaties kunnen natuurlijk wel vrijwillig de NL Design System Baseline vereisen bij het aanbesteden van nieuwe ontwikkelingen en bij toegankelijkheidsonderzoeken, als ze een op zoek zijn naar een goede Accessibility Support Baseline.
 
-</SpotlightSection>
+</Note>

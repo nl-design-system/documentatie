@@ -1,9 +1,5 @@
 ---
 title: Task List
-hide_title: true
-hide_table_of_contents: false
-sidebar_label: Task List
-pagination_label: Task List
 description: Lijst met taken die zijn gemarkeerd als voltooid of onvoltooid.
 issue_number: 263
 slug: /task-list
@@ -29,20 +25,15 @@ import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
-  Introduction,
   Related,
-} from "@site/src/components/ComponentPage";
+} from "@nl-design-system-community/documentation-components/src/components/ComponentPage";
 
-{/* Add name and description for the component */}
 export const title = "Task List";
-export const description = "Lijst met taken die zijn gemarkeerd als voltooid of onvoltooid.";
 export const issueNumber = 263;
 export const relayStep = "help wanted";
 export const componentName = "task-list";
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
-
-<Introduction component={component} headingLevel={1} description={description} />
 
 ## Definition of Done
 
