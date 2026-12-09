@@ -10,6 +10,8 @@ import { Link } from '../link/link.tsx';
 import { Paragraph } from '../paragraph/paragraph.tsx';
 import { successCriteriaMap } from './wcag22.ts';
 
+const isSuccessCriterium = (str: string) => /^[0-9]+\.[0-9]+\.[0-9]+$/.test(str);
+
 /**
  * ChecklistItemProps defines expected variables for the item to test.
  *
@@ -23,6 +25,7 @@ export interface ChecklistItemProps {
   sc?: string;
   component: string;
   tags: string[];
+  disabled?: boolean;
 }
 
 /**
@@ -33,6 +36,7 @@ export interface ChecklistItemProps {
  */
 export interface ChecklistProps {
   headingLevel: HeadingProps['level'];
+  filtering?: boolean;
   children: React.ReactElement<ChecklistItemProps>[];
 }
 
@@ -42,7 +46,7 @@ export interface ChecklistProps {
  * sc is optional.
  *
  */
-export const ChecklistItem = ({ children, sc, tags, title }: React.PropsWithChildren<ChecklistItemProps>) => {
+export const ChecklistItem = ({ children, disabled, sc, tags, title }: React.PropsWithChildren<ChecklistItemProps>) => {
   const labelId = useId();
 
   const badgeTags = [...tags];
@@ -64,10 +68,14 @@ export const ChecklistItem = ({ children, sc, tags, title }: React.PropsWithChil
         'ma-new-checklist__item',
         tags.map((tag) => `ma-new-checklist__item--${tag}`),
       )}
+      style={disabled ? { opacity: 0.5 } : null}
     >
       <AccordionSection
         label={
           <span className="ma-new-checklist__title" id={labelId}>
+            {badgeTags.filter(isSuccessCriterium).map((tag) => (
+              <DataBadge key={tag}>{tag}</DataBadge>
+            ))}
             {title}
           </span>
         }
@@ -77,8 +85,6 @@ export const ChecklistItem = ({ children, sc, tags, title }: React.PropsWithChil
           <BadgeList className="ma-new-checklist__badge-list">
             {badgeTags.map((tag, index) => {
               let badge = <DataBadge key={index}>{tag}</DataBadge>;
-
-              const isSuccessCriterium = (str: string) => /^[0-9]+\.[0-9]+\.[0-9]+$/.test(str);
 
               const data = isSuccessCriterium(tag) ? successCriteriaMap.get(tag) : undefined;
 
@@ -103,7 +109,7 @@ export const ChecklistItem = ({ children, sc, tags, title }: React.PropsWithChil
   );
 };
 
-export const Checklist = ({ children, headingLevel }: ChecklistProps) => {
+export const Checklist = ({ children, filtering = true, headingLevel }: ChecklistProps) => {
   const checklistId = useId();
   const listRef = React.useRef<HTMLDivElement>(null);
 
@@ -126,6 +132,10 @@ export const Checklist = ({ children, headingLevel }: ChecklistProps) => {
   const fieldsetLabelId = useId();
 
   React.useEffect(() => {
+    if (!filtering) {
+      return;
+    }
+
     const list = listRef.current;
     if (!list) return;
     const tags = new Set<string>();
@@ -140,6 +150,9 @@ export const Checklist = ({ children, headingLevel }: ChecklistProps) => {
   }, []);
 
   React.useEffect(() => {
+    if (!filtering) {
+      return;
+    }
     const tagsToTest = selectedTags;
     const childrenToShow: HTMLLIElement[] = [];
     const childrenToHide: HTMLLIElement[] = [];
@@ -161,41 +174,43 @@ export const Checklist = ({ children, headingLevel }: ChecklistProps) => {
 
   return (
     <div>
-      <div className="ma-filter-block">
-        <Fieldset aria-describedby="filter-results" aria-labelledby={fieldsetLabelId}>
-          <Heading level={headingLevel} id={fieldsetLabelId}>
-            Filter acceptatiecriteria voor:
-          </Heading>
-          {Array.from(allTheTags).map((tag) => {
-            const key = `${checklistId}-${tag}`;
-            return (
-              <FormField key={key} type="checkbox">
-                <Checkbox checked={isSelectedTag(tag)} id={key} onChange={() => toggleTag(tag)} />
-                <FormLabel htmlFor={key}>{tag}</FormLabel>
-              </FormField>
-            );
-          })}
-        </Fieldset>
-        <div>
-          <>
-            <Paragraph role="status">
-              {shownChildren} van de {totalChildren} items zijn nu zichtbaar.
-            </Paragraph>
-            {shownChildren < totalChildren ? (
-              <Button
-                purpose="secondary"
-                onClick={() => {
-                  setSelectedTags(allTheTags);
-                }}
-              >
-                Toon alles
-              </Button>
-            ) : (
-              <></>
-            )}
-          </>
+      {filtering ? (
+        <div className="ma-filter-block">
+          <Fieldset aria-describedby="filter-results" aria-labelledby={fieldsetLabelId}>
+            <Heading level={headingLevel} id={fieldsetLabelId}>
+              Filter acceptatiecriteria voor:
+            </Heading>
+            {Array.from(allTheTags).map((tag) => {
+              const key = `${checklistId}-${tag}`;
+              return (
+                <FormField key={key} type="checkbox">
+                  <Checkbox checked={isSelectedTag(tag)} id={key} onChange={() => toggleTag(tag)} />
+                  <FormLabel htmlFor={key}>{tag}</FormLabel>
+                </FormField>
+              );
+            })}
+          </Fieldset>
+          <div>
+            <>
+              <Paragraph role="status">
+                {shownChildren} van de {totalChildren} items zijn nu zichtbaar.
+              </Paragraph>
+              {shownChildren < totalChildren ? (
+                <Button
+                  purpose="secondary"
+                  onClick={() => {
+                    setSelectedTags(allTheTags);
+                  }}
+                >
+                  Toon alles
+                </Button>
+              ) : (
+                <></>
+              )}
+            </>
+          </div>
         </div>
-      </div>
+      ) : null}
 
       <Accordion className="ma-new-checklist" role="list" ref={listRef}>
         {children}

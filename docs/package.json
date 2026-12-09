@@ -53,6 +53,7 @@
     "@nl-design-system-candidate/skip-link-docs": "1.2.1",
     "@nl-design-system-candidate/skip-link-tokens": "1.0.4",
     "@nl-design-system-community/documentation-components": "workspace:*",
+    "@nl-design-system-community/wcag-data": "workspace:*",
     "@nl-design-system-unstable/basis-design-tokens": "3.1.1",
     "@nl-design-system/component-progress": "1.1.21",
     "clsx": "2.1.1",
