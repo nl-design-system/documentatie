@@ -61,8 +61,6 @@ export const component = componentProgress.find((item) => item.number === issueN
 
 ### WCAG acceptatiecriteria
 
-<AcImplementatie />
-
 <Checklist headingLevel="4" filtering={false}>{successCriteria.map(({ sc, title }) => {
     const relatedAcceptanceCriteria = acceptatiecriteria.filter((ac) => ac.sc === sc);
 console.log(relatedAcceptanceCriteria)

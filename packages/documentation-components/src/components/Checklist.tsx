@@ -68,7 +68,7 @@ export const ChecklistItem = ({ children, disabled, sc, tags, title }: React.Pro
         'ma-new-checklist__item',
         tags.map((tag) => `ma-new-checklist__item--${tag}`),
       )}
-      style={disabled ? { opacity: 0.5 } : null}
+      style={disabled ? { opacity: 0.5 } : undefined}
     >
       <AccordionSection
         label={
