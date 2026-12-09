@@ -746,8 +746,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@types/node':
-        specifier: 24.19.2
-        version: 24.19.2
+        specifier: 26.6.11
+        version: 26.6.11
       tsx:
         specifier: 4.23.0
         version: 4.23.0
