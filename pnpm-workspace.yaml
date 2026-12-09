@@ -41,6 +41,7 @@ overrides:
 patchedDependencies:
   '@justinribeiro/lite-youtube@1.9.0': patches/@justinribeiro__lite-youtube@1.9.0.patch
   '@rijkshuisstijl-community/card-react': patches/@rijkshuisstijl-community__card-react.patch
+  astro@7.4.7: patches/astro@7.4.7.patch
 
 provenance: true
 

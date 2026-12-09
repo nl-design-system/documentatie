@@ -78,7 +78,7 @@ const mdxProcessor = unified({
 // https://astro.build/config
 export default defineConfig({
   build: {
-    inlineStylesheets: 'never',
+    inlineStylesheets: 'auto',
   },
 
   devToolbar: {
@@ -123,8 +123,10 @@ export default defineConfig({
 
   vite: {
     build: {
-      // prevent vite from inlining assets as data:* attributes because it violates csp rules
-      assetsInlineLimit: 0,
+      // prevent vite from inlining assets as data:* attributes because it violates csp rules.
+      // Small stylesheets (< 4 KiB) are still inlined as <style>; Astro adds their hashes to the CSP
+      // (content-entry styles only with patches/astro@7.4.7.patch, see https://github.com/withastro/astro/issues/18983).
+      assetsInlineLimit: (filePath) => (filePath.endsWith('.css') ? undefined : false),
     },
     resolve: {
       alias: [
