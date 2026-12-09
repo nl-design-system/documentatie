@@ -7,11 +7,11 @@
   ],
   "private": true,
   "license": "EUPL-1.2",
-  "packageManager": "pnpm@11.28.2+sha512.755ce2fe3c05bfd7bb412b42aff3c5c55cd38c529c6eca810475497ae36746c571e4b6e1814e6e7e4b97d7ee864b8a0e44673c3b297a50e0ac28771c5ce15d27",
+  "packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369",
   "engines": {
     "//": "Update @types/node to match the highest node version here",
     "node": "^24.24.0 || ^26.15.0",
-    "pnpm": "^11.4.0"
+    "pnpm": "^12"
   },
   "repository": {
     "type": "git+ssh",
