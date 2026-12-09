@@ -26,8 +26,11 @@ Bekijk de documentatie op de website van [pnpm](https://pnpm.io/pnpm-cli) voor u
 
 ## De juiste pnpm-versie installeren en gebruiken
 
-Tegenwoordig hoef je de package manager niet meer los te installeren, maar gebruik je [Corepack](https://github.com/nodejs/corepack).
-Dit is in recente versies van [Node.js](/handboek/developer/node) inbegrepen.
+Je kunt pnpm los installeren, maar we raden aan om dit met [Corepack](https://github.com/nodejs/corepack) te doen.
+Tot en met Node.js 24 activeerde je Corepack met `corepack enable`.
+Vanaf Node.js 26 verandert dat en moet je Corepack handmatig installeren, met `npm install -g corepack`.
+Elke keer dat je Node.js upgradet met `nvm install`, moet je éénmalig ook Corepack installeren.
+Nadat je Corepack hebt geïnstalleerd, kun je `pnpm` uitvoeren.
 Corepack gebruikt automatisch de versie van pnpm die in `package.json` staat, zodat teams en CI dezelfde versie gebruiken.
 
 ```sh
