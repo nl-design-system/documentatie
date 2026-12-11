@@ -60,6 +60,103 @@ export const ChecklistItem = ({ children, disabled, sc, tags, title }: React.Pro
       badgeTags.push(`Niveau ${data.conformance}`);
     }
   }
+  const notApplicable = {
+    '1.1.1':
+      'Dit component element heeft geen onderdelen die informatie geven zonder gebruik te maken van zichtbare tekst.',
+    '1.2.1': 'Dit component bevat geen audio en geen video.',
+    '1.2.2': 'Dit component bevat geen video.',
+    '1.2.3': 'Dit component bevat geen audio en geen video.',
+    '1.2.4': 'Dit component bevat geen audio en geen video.',
+    '1.2.5': 'Dit component bevat geen video.',
+    '1.2.6': 'Dit component bevat geen audio en geen video.',
+    '1.2.7': 'Dit component bevat geen audio en geen video.',
+    '1.2.8': 'Dit component bevat geen audio en geen video.',
+    '1.2.9': 'Dit component bevat geen audio.',
+    '1.3.1': 'TODO',
+    '1.3.2': 'TODO',
+    '1.3.3': 'TODO',
+    '1.3.4': 'TODO',
+    '1.3.5': 'TODO',
+    '1.3.6': 'Dit component is niet een UI-component, icoon of regio op de pagina met een specifiek doel.',
+    '1.4.1': 'TODO',
+    '1.4.11': 'TODO',
+    '1.4.12': 'TODO',
+    '1.4.13': 'TODO',
+    '1.4.2': 'Dit component bevat geen audio.',
+    '1.4.5': 'TODO',
+    '1.4.6': 'TODO',
+    '1.4.7': 'Dit component bevat geen audio.',
+    '1.4.8': 'TODO',
+    '1.4.9': 'TODO',
+    '2.1.1': 'TODO',
+    '2.1.2': 'TODO',
+    '2.1.3': 'TODO',
+    '2.1.4': 'TODO',
+    '2.2.1': 'TODO',
+    '2.2.2': 'TODO',
+
+    '2.2.3': 'TODO',
+    '2.2.4': 'TODO',
+    '2.2.5': 'TODO',
+    '2.2.6': 'TODO',
+    '2.3.1': 'Dit component veroorzaakt geen flitsen.',
+    '2.3.2': 'Dit component veroorzaakt geen flitsen.',
+    '2.3.3': 'Dit component heeft geen animatie.',
+    '2.4.1': "Dit component wordt normaalgesproken niet herhaald op meerdere pagina's.",
+    '2.4.10': 'TODO',
+    '2.4.11': 'Dit component is niet focusbaar.',
+    '2.4.12': 'Dit component is niet focusbaar.',
+    '2.4.13': 'Dit component is niet focusbaar.',
+    '2.4.2': 'TODO',
+    '2.4.3': 'TODO',
+    '2.4.4': 'Dit component is niet een link, en bevat zelf geen onderdelen die een link zijn.',
+    '2.4.5': 'TODO',
+    '2.4.6': 'TODO',
+    '2.4.7': 'Dit component is niet focusbaar.',
+    '2.4.8': 'TODO',
+    '2.4.9': 'TODO',
+    '2.5.1': 'TODO',
+    '2.5.2': 'TODO',
+    '2.5.3': 'Dit component is geen UI-component.',
+    '2.5.4': 'Dit component reageert niet op de bewegingen die het apparaat van de gebruiker maakt.',
+    '2.5.5': 'TODO',
+    '2.5.6': 'Dit component is niet bedoeld om informatie in te voeren.',
+    '2.5.7': 'TODO',
+    '2.5.8': 'Dit component bevat geen aanwijzbare onderdelen.',
+    '3.2.1': 'Dit component is niet focusbaar.',
+    '3.2.2': 'Dit component is niet een interactief UI-component.',
+    '3.2.3': 'Dit component is niet navigatie-component.',
+    '3.2.4': 'TODO',
+    '3.2.5':
+      'Dit component veroorzaakt geen context-veranderingen, zoals verplaatsen van focus of het aanpassen van de inhoud waardoor de betekenis van de pagina verandert.',
+    '3.2.6': 'Consistente hulp aanbieden kan alleen beoordeeld worden op pagina-niveau, niet op component-niveau.',
+    '3.3.1': 'Dit component is niet bedoeld om informatie in te voeren of om acties uit te voeren.',
+    '3.3.2': 'Dit component is niet bedoeld om informatie in te voeren of om acties uit te voeren.',
+    '3.3.3':
+      'Dit component is niet bedoeld om informatie in te voeren of om acties uit te voeren, of er is geen mogelijkheid een fout te veroorzaken.',
+    '3.3.5': 'Dit component is niet bedoeld om informatie in te voeren of om acties uit te voeren.',
+    '3.3.6': 'Dit component is niet bedoeld om informatie in te voeren.',
+    '3.3.7': 'Dit component is niet bedoeld om informatie in te voeren.',
+    '3.3.8': 'Dit component wordt niet gebruikt bij inloggen om informatie in te voeren of acties uit te voeren.',
+    '3.3.9': 'Dit component wordt niet gebruikt bij inloggen om informatie in te voeren of acties uit te voeren.',
+    '4.1.2': 'Het is component is geen UI-component.',
+    '4.1.3':
+      'Dit component bevat normaalgesproken geen informatie die live aangepast wordt, om informatie te geven over de voortang of uitkomst van een actie of proces.',
+  };
+  const notTested = {
+    '3.1.5':
+      'Het is niet standaard een doel om teksten te schrijven die begrijpelijk zijn voor lezers met minder dan de eerste 10 jaar onderwijs hebben gevolgd.',
+    '4.1.1':
+      'Dit component is gemaakt met HTML, en HTML-documenten voldoen altijd aan dit succescriterium. Let op: componenten moeten wel gemaakt zijn dat ze zonder verlies van informatie geserialized kunenn worden naar HTML, en daarna weer geparsed kunnen worden. Bijvoorbeeld: component.parentNode.innerHTML = component.outerHTML;',
+  };
+
+  let disabledDesc = null;
+  if (disabled && notApplicable[sc]) {
+    disabledDesc = <p>{notApplicable[sc]}</p>;
+  }
+  if (disabled && notTested[sc]) {
+    disabledDesc = <p>{notTested[sc]}</p>;
+  }
   return (
     <div
       role="listitem"
@@ -82,6 +179,7 @@ export const ChecklistItem = ({ children, disabled, sc, tags, title }: React.Pro
       >
         <div className="ma-new-checklist__content ma-flow">
           {children && <div className="ma-flow">{children}</div>}
+          {disabledDesc}
           <BadgeList className="ma-new-checklist__badge-list">
             {badgeTags.map((tag, index) => {
               let badge = <DataBadge key={index}>{tag}</DataBadge>;
