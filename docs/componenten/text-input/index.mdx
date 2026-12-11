@@ -35,7 +35,9 @@ import componentProgress from "@nl-design-system/component-progress/dist/index.j
 import AcComponent from "@nl-design-system-unstable/documentation/componenten/ac/\_ac_component.md";
 import AcImplementatie from "@nl-design-system-unstable/documentation/componenten/ac/\_ac_implementatie.md";
 import IntroGebruik from "@nl-design-system-unstable/documentation/componenten/ac/\_component_gebruiken_intro.md";
-import * as Acceptatiecriteria from "./_acceptatiecriteria.tsx";
+import acceptatiecriteria from "./_acceptatiecriteria.tsx";
+import { successCriteria } from "@nl-design-system-community/wcag-data/src/wcag22.ts";
+import { successCriteriumSort } from "@nl-design-system-community/documentation-components/src/wcag-audit-report/wcag-evaluation-types.js";
 
 import {
   DefinitionOfDone,
@@ -57,16 +59,32 @@ export const component = componentProgress.find((item) => item.number === issueN
 
 <IntroGebruik />
 
+### WCAG acceptatiecriteria
+
+<Checklist headingLevel="4" filtering={false}>{successCriteria.map(({ sc, title }) => {
+    const relatedAcceptanceCriteria = acceptatiecriteria.filter((ac) => ac.sc === sc);
+console.log(relatedAcceptanceCriteria)
+if (relatedAcceptanceCriteria.length === 0) {
+return <ChecklistItem headingLevel="4" sc={sc} title={` ${title}: niet van toepassing`} tags={[]} disabled/>
+}
+return relatedAcceptanceCriteria.map(({ component: Wcag, ...item }) => (
+
+<ChecklistItem {...item}>
+<Wcag />
+</ChecklistItem>));})}</Checklist>
+
 ### Acceptatiecriteria bij gebruik
 
 <AcImplementatie />
 
 <Checklist headingLevel="4">
-  {Acceptatiecriteria.usage.map(({ component: Wcag, ...item }) => (
-    <ChecklistItem {...item}>
-      <Wcag />
-    </ChecklistItem>
-  ))}
+  {acceptatiecriteria
+    .filter(({ context }) => context.includes("usage"))
+    .map(({ component: Wcag, ...item }) => (
+      <ChecklistItem {...item}>
+        <Wcag />
+      </ChecklistItem>
+    ))}
 </Checklist>
 
 ### Acceptatiecriteria van de component
@@ -74,11 +92,13 @@ export const component = componentProgress.find((item) => item.number === issueN
 <AcComponent />
 
 <Checklist headingLevel="4">
-  {Acceptatiecriteria.component.map(({ component: Wcag, ...item }) => (
-    <ChecklistItem {...item}>
-      <Wcag />
-    </ChecklistItem>
-  ))}
+  {acceptatiecriteria
+    .filter(({ context }) => context.includes("component"))
+    .map(({ component: Wcag, ...item }) => (
+      <ChecklistItem {...item}>
+        <Wcag />
+      </ChecklistItem>
+    ))}
 </Checklist>
 
 ## Definition of Done
