@@ -1,5 +1,11 @@
 # @nl-design-system-community/documentation-components
 
+## 2.1.0
+
+### Minor Changes
+
+- 97a0207: Nieuw `RelayModel` en `RelaySection` component om het Estafettemodel te tonen, en nieuwe iconen: `AccessibilitySVG`, `PatternSVG`, `ThemesSVG`, `CoreTeamSVG` en `CommunitySVG`. `ExamplesSVG` heet nu `TemplateSVG`.
+
 ## 2.0.0
 
 ### Major Changes
