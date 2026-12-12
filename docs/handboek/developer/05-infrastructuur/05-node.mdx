@@ -36,6 +36,8 @@ In plaats van Node.js rechtstreeks op jouw machine te installeren, raden we aan 
 
 Sla de gewenste versie op in `.nvmrc` en voer `nvm use` uit. Op de [website van nvm](https://nvm.sh/) lees je hoe je dit installeert en gebruikt.
 
+Heb je de benodigde versie van Node.js nog niet geïnstalleerd? Bijvoorbeeld omdat recentelijk Node.js is geüpgradet? Dan geeft `nvm use` dat aan met een foutmelding. Gebruik dan éénmalig `nvm install` om de versie te installeren, en vervolgens éénmalig `npm install -g corepack` om automatisch de juiste versie van pnpm te gebruiken.
+
 De ondersteunde versierange staat in `package.json` onder `engines.node`. Doordat we `engine-strict=true` in `.npmrc` hebben geconfigureerd, krijg je een foutmelding als je een andere versie gebruikt. Dit doen we om te voorkomen dat een oudere Node.js-versie wordt gebruikt waarmee niet wordt getest en mogelijk problemen zijn. De versierange staat meestal één nieuwere versie van Node.js toe, om mogelijk te maken dat developers op eigen risico een recentere versie van Node.js gebruiken.
 
 ## Upgraden naar een nieuwe versie
