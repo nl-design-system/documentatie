@@ -327,3 +327,17 @@ html .utrecht-link--html-a:any-link:active {
 :any-link:hover {
   text-decoration-thickness: var(--nl-link-hover-text-decoration-thickness);
 }
+
+/* Global overrides moved from Checklist.css so that file can stay a bundled component stylesheet. */
+:root {
+  --utrecht-badge-list-item-margin-inline: 0.5em;
+  --utrecht-badge-list-item-margin-block: 0.25em;
+  --nl-data-badge-background-color: white;
+  --nl-data-badge-color: black;
+  --nl-data-badge-border-radius: 0;
+  --nl-data-badge-border-width: 1px;
+  --nl-data-badge-font-weight: bold;
+  --nl-data-badge-line-height: 1.5;
+  --nl-data-badge-padding-block: var(--basis-space-block-sm);
+  --nl-data-badge-padding-inline: var(--basis-space-inline-md);
+}
