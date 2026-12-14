@@ -1,0 +1,1 @@
+var e={CANDIDATE:`Candidate`,COMMUNITY:`Community`,HALL_OF_FAME:`Hall of fame`,HELP_WANTED:`Help Wanted`,UNKNOWN:`Todo`},t=e=>e?.toLowerCase().replace(/\s+/gi,`-`),n=new Set([`ics`,`json`,`pdf`]),r=e=>{let t=(e.split(`/`).pop()??``).split(`.`).pop()?.toLowerCase();return t!==void 0&&n.has(t)};export{r as n,t as r,e as t};
