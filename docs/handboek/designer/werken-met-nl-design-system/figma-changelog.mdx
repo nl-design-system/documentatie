@@ -27,6 +27,83 @@ Wil je meer weten over hoe je deze changelog gebruikt? Bekijk dan de [uitleg ove
 - [Versienummer wijzigen in Figma](https://youtu.be/PPPT6oxIdWo)
 - [Changesets voor designers](https://youtu.be/A68Ntz4qlAE)
 
+## 25.2.0
+
+14 december 2026
+
+### Candidate component 'Ordered List' toegevoegd
+
+Candidate component 'Ordered List' is toegevoegd aan de bibliotheek.
+
+- [Bekijk Ordered List in de NL Design System - Bibliotheek](https://www.figma.com/design/FqAr99wvrlHxTJYAHkFRQN/NL-Design-System---Bibliotheek?node-id=823-571).
+- Open Tokens Studio.
+- Ga naar de tokenset `ordered-list`.
+- Hernoem deze tokenset naar `components/ordered-list/utrecht`
+- Dupliceer de tokenset die nu 'utrecht' als naam heeft en geef deze de naam `components/ordered-list/nl`.
+- Positioneer de 'nl' tokenset boven de 'utrecht' tokenset.
+- Vervang de design tokens in de 'nl' tokenset voor onderstaande design tokens.
+
+```json
+{
+  "nl": {
+    "ordered-list": {
+      "color": {
+        "$type": "color",
+        "$value": "{basis.color.default.color-document}"
+      },
+      "font-family": {
+        "$type": "fontFamilies",
+        "$value": "{basis.text.font-family.default}"
+      },
+      "font-size": {
+        "$type": "fontSizes",
+        "$value": "{basis.text.font-size.md}"
+      },
+      "line-height": {
+        "$type": "lineHeights",
+        "$value": "{basis.text.line-height.md}"
+      },
+      "margin-block-end": {
+        "$type": "dimension",
+        "$value": "{basis.space.none}"
+      },
+      "margin-block-start": {
+        "$type": "dimension",
+        "$value": "{basis.space.none}"
+      },
+      "padding-inline-start": {
+        "$type": "dimension",
+        "$value": "{basis.space.inline.3xl}"
+      },
+      "item": {
+        "margin-block-end": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.sm}"
+        },
+        "margin-block-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.block.sm}"
+        },
+        "padding-inline-start": {
+          "$type": "dimension",
+          "$value": "{basis.space.inline.md}"
+        }
+      },
+      "marker": {
+        "color": {
+          "$type": "color",
+          "$value": "{nl.ordered-list.color}"
+        },
+        "font-weight": {
+          "$type": "fontWeights",
+          "$value": "{basis.text.font-weight.default}"
+        }
+      }
+    }
+  }
+}
+```
+
 ## 25.1.0
 
 14 december 2026
