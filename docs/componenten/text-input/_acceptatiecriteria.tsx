@@ -4,7 +4,7 @@ import Wcag135 from '@nl-design-system-unstable/documentation/componenten/ac/_wc
 import Wcag1410 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.10.md';
 import Wcag1411 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.11-textinput.md';
 import Wcag1412 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.12.md';
-import Wcag143 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.3.md';
+import Wcag143Placeholder from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.3-placeholder.md';
 import Wcag144 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-1.4.4.md';
 import Wcag211 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-2.1.1.md';
 import Wcag243 from '@nl-design-system-unstable/documentation/componenten/ac/_wcag-2.4.3-form.md';
@@ -55,7 +55,9 @@ export const usage = [
     title: 'Kleur is niet de enige manier om informatie over een Text Input weer te geven.',
   },
   {
-    component: Wcag143,
+    id: '23e369bd-7689-497a-956f-2c101bdf6498',
+    component: Wcag143Placeholder,
+    context: ['usage'],
     sc: '1.4.3',
     status: '',
     tags: ['designer'],
