@@ -6,7 +6,7 @@ import './Canvas.css';
 import '@utrecht/component-library-css/dist/html.css';
 import '@utrecht/root-css/dist/index.css';
 import { Accordion, AccordionSection } from '../../accordion/accordion.tsx';
-import { Button } from '../../button/button.tsx';
+import { CopyButton } from '../../copy-button/copy-button.tsx';
 import { HTMLImage } from '../../html-image/html-image.tsx';
 
 /**
@@ -90,12 +90,7 @@ export const Canvas = ({
             <code className="language-html nl-code-block__code" dangerouslySetInnerHTML={{ __html: highlighed }} />
           </pre>
 
-          {/* Because of the arrow function syntax, the <Canvas> element can not be clientside rendered with client:load. therefore, the javascript allowing to copy the code is included in the `document.astro` file as a <script> element */}
-          {copyCode === 'allow' && (
-            <Button data-copy-code={_code} purpose="secondary">
-              Kopieer code
-            </Button>
-          )}
+          {copyCode === 'allow' && <CopyButton content={_code}>Kopieer code</CopyButton>}
         </AccordionSection>
       </Accordion>
     </div>

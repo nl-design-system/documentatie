@@ -138,7 +138,7 @@ export { DefinitionOfDone, HelpImproveComponent, Implementations, Related } from
 export { ComponentProgress } from './components/ComponentProgress.tsx';
 export { ContrastRatio, type ContrastRatioProps } from './components/ContrastRatio.tsx';
 export { ContrastTool, parseColor } from './components/ContrastTool.tsx';
-export { CopyButton } from './components/CopyButton.tsx';
+export { CopyButton } from './copy-button/copy-button.tsx';
 export { CoreTeam } from './components/CoreTeam/index.tsx';
 export { Definition, DefinitionData, DefinitionList, DefinitionTitle } from './components/DefinitionList.tsx';
 export { DesignTokens, isTokenDefinition } from './components/DesignTokens.tsx';
