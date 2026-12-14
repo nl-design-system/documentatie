@@ -9,8 +9,11 @@ Daarnaast biedt pnpm een aantal beveiligingsfeatures waar we gebruik van maken.<
 De meeste commando’s zijn hetzelfde: je gebruikt bijvoorbeeld <code class="nl-code" dir="ltr" translate="no">pnpm install</code> in plaats van <code class="nl-code" dir="ltr" translate="no">npm install</code>.
 Bekijk de documentatie op de website van <a href="https://pnpm.io/pnpm-cli" class="nl-link">pnpm</a> voor uitgebreide informatie.</p>
 <h2 class="nl-heading nl-heading--level-2" id="de-juiste-pnpm-versie-installeren-en-gebruiken">De juiste pnpm-versie installeren en gebruiken</h2>
-<p class="nl-paragraph">Tegenwoordig hoef je de package manager niet meer los te installeren, maar gebruik je <a href="https://github.com/nodejs/corepack" class="nl-link">Corepack</a>.
-Dit is in recente versies van <a href="/handboek/developer/node/" class="nl-link">Node.js</a> inbegrepen.
+<p class="nl-paragraph">Je kunt pnpm los installeren, maar we raden aan om dit met <a href="https://github.com/nodejs/corepack" class="nl-link">Corepack</a> te doen.
+Tot en met Node.js 24 activeerde je Corepack met <code class="nl-code" dir="ltr" translate="no">corepack enable</code>.
+Vanaf Node.js 26 verandert dat en moet je Corepack handmatig installeren, met <code class="nl-code" dir="ltr" translate="no">npm install -g corepack</code>.
+Elke keer dat je Node.js upgradet met <code class="nl-code" dir="ltr" translate="no">nvm install</code>, moet je éénmalig ook Corepack installeren.
+Nadat je Corepack hebt geïnstalleerd, kun je <code class="nl-code" dir="ltr" translate="no">pnpm</code> uitvoeren.
 Corepack gebruikt automatisch de versie van pnpm die in <code class="nl-code" dir="ltr" translate="no">package.json</code> staat, zodat teams en CI dezelfde versie gebruiken.</p>
 <pre class="language-sh nl-code-block" data-language="sh" dir="ltr" translate="no" tabindex="0"><code class="language-sh nl-code-block__code"><span class="token comment"># activeer Corepack</span>
 corepack <span class="token builtin class-name">enable</span>
