@@ -108,6 +108,11 @@ export default defineConfig({
     syntaxHighlight: 'prism',
   },
 
+  prefetch: {
+    defaultStrategy: 'hover',
+    prefetchAll: true,
+  },
+
   publicDir: '../../static',
 
   security: {
