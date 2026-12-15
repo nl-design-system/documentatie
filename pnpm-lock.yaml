@@ -413,9 +413,6 @@ importers:
       '@nl-design-system-community/ma-design-tokens':
         specifier: 9.2.0
         version: 9.2.0
-      '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 14.0.1
-        version: 14.0.1
       '@nl-design-system/component-progress':
         specifier: 1.1.23
         version: 1.1.23
@@ -952,6 +949,9 @@ importers:
       '@nl-design-system-community/wcag-data':
         specifier: workspace:*
         version: link:../wcag-data
+      '@nl-design-system-unstable/voorbeeld-design-tokens':
+        specifier: 14.0.1
+        version: 14.0.1
       '@rijkshuisstijl-community/card-css':
         specifier: 1.0.0
         version: 1.0.0

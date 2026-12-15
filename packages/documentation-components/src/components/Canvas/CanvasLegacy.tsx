@@ -14,6 +14,7 @@ import { Button } from '../../button/button.tsx';
 import { Paragraph } from '../../paragraph/paragraph.tsx';
 import { CodeBlockSyntaxHighlighting } from '../CodeBlockSyntaxHighlighting.tsx';
 import './CanvasLegacy.css';
+import '@nl-design-system-unstable/voorbeeld-design-tokens/dist/theme.css';
 
 export type CanvasContainerType = 'document' | 'paragraph' | 'surface';
 
