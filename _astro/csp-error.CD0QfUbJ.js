@@ -1,0 +1,1 @@
+import{i as e,t}from"./react.BoGrX-go.js";import{t as n}from"./jsx-runtime.BOWu2g-j.js";var r=e(t(),1),i=n(),a=({children:e})=>{let t=(0,r.useRef)(null);return(0,r.useEffect)(()=>{t.current?.setAttribute(`style`,`background-color: red`)},[]),(0,i.jsx)(`div`,{ref:t,children:e})};export{a as DivWithStyle};
