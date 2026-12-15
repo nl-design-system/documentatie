@@ -1,7 +1,7 @@
 ---
 title: Help Wanted stappenplan voor templates
 title_sm: Help Wanted
-navigation_order: 1
+navigation_order: 2
 description: Overzicht van de Help Wanted Definition of Done voor templates
 slug: /handboek/estafettemodel/templates/help-wanted
 keywords:

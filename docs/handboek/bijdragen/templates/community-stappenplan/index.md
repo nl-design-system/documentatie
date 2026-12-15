@@ -1,7 +1,7 @@
 ---
 title: Community stappenplan voor templates
 title_sm: Community
-navigation_order: 1
+navigation_order: 3
 description: Overzicht van de Community Definition of Done voor templates
 slug: /handboek/estafettemodel/templates/community
 keywords:

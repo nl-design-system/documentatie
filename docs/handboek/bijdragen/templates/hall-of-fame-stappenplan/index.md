@@ -1,7 +1,7 @@
 ---
 title: Hall of Fame stappenplan voor templates
 title_sm: Hall of Fame
-navigation_order: 1
+navigation_order: 5
 description: Overzicht van de Hall of Fame Definition of Done voor templates
 slug: /handboek/estafettemodel/templates/hall-of-fame
 keywords:

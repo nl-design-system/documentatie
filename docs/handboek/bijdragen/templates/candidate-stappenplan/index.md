@@ -1,7 +1,7 @@
 ---
 title: Candidate stappenplan voor templates
 title_sm: Candidate
-navigation_order: 1
+navigation_order: 4
 description: Overzicht van de Candidate Definition of Done voor templates
 slug: /handboek/estafettemodel/templates/candidate
 keywords:
