@@ -32,7 +32,6 @@ import { SideNavigation } from '@nl-design-system-community/documentation-compon
 import { getMainNavigation } from '@nl-design-system-community/documentation-index/src/navigation/index.js';
 import { navigation } from '../navigation.config.js';
 import { i18n, type I18nLanguages } from '@nl-design-system-community/documentation-i18n/src/index.js';
-import { Root } from '@nl-design-system-community/documentation-components/src/root/index.js';
 import { NotificationBanner } from '@nl-design-system-community/documentation-components/src/notification-banner/notification-banner.tsx';
 import { Link } from '@nl-design-system-community/documentation-components/src/link/link.tsx';
 
@@ -46,6 +45,7 @@ import '@nl-design-system-community/documentation-components/src/flow/flow.css';
 import '@nl-design-system-community/documentation-components/src/user-input-badge/user-input-badge.css';
 
 // NLDS markdown components
+import '@utrecht/root-css/dist/index.css';
 import '@utrecht/button-css/dist/index.css';
 import '@utrecht/button-group-css/dist/index.css';
 import '@utrecht/button-link-css/dist/index.css';
@@ -158,7 +158,14 @@ const footerNavigationItems = [
 ];
 ---
 
-<Root className="ma-theme ma-theme--fluid" lang={lang} dir={dir}>
+{
+  /*
+Astro needs a `<html>` element to properly format the resulting `<head>` element in the DOM.
+Using `<Root>` here prevents Astro from doing that. If Astro can not format the `<head>`, then (a.o.)
+the `meta[charset]` element is rendered to late, the font preloads will be removed and the variables.css files are bundled
+*/
+}
+<html class="utrecht-root ma-theme ma-theme--fluid" lang={lang} dir={dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -276,4 +283,4 @@ const footerNavigationItems = [
       });
     </script>
   </PageLayout>
-</Root>
+</html>
