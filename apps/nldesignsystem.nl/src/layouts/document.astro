@@ -35,8 +35,6 @@ import { i18n, type I18nLanguages } from '@nl-design-system-community/documentat
 import { NotificationBanner } from '@nl-design-system-community/documentation-components/src/notification-banner/notification-banner.tsx';
 import { Link } from '@nl-design-system-community/documentation-components/src/link/link.tsx';
 
-import '@nl-design-system-community/ma-design-tokens/dist/variables.css';
-
 import firaCodeLatin400 from '@fontsource/fira-code/files/fira-code-latin-400-normal.woff2?url';
 import firaSansLatin700 from '@fontsource/fira-sans/files/fira-sans-latin-700-normal.woff2?url';
 import sourceSansProLatin400 from '@fontsource/source-sans-pro/files/source-sans-pro-latin-400-normal.woff2?url';
@@ -47,6 +45,16 @@ import '@fontsource/source-sans-pro';
 import '@fontsource/source-sans-pro/700.css';
 import '@nl-design-system-community/documentation-components/src/flow/flow.css';
 import '@nl-design-system-community/documentation-components/src/user-input-badge/user-input-badge.css';
+
+// The variables.css file is so large, it should become it's own chunk.
+// It and the css files that need to load after it are imported like this
+// so Astro does not bundle it together with the other imported css.
+// The color-scheme.css, missing-tokens.css and fluid.css files should
+// be loaded in this order, so they also need this treatment
+import variablesCssUrl from '@nl-design-system-community/ma-design-tokens/dist/variables.css?url';
+import colorSchemeCssUrl from '../styles/color-scheme.css?url';
+import missingTokensCssUrl from '../../src/styles/missing-tokens.css?url';
+import fluidCssUrl from '../../src/styles/fluid.css?url';
 
 // NLDS markdown components
 import '@utrecht/root-css/dist/index.css';
@@ -77,11 +85,7 @@ import '@nl-design-system-candidate/code-css/code.css';
 import '@nl-design-system-candidate/code-block-css/code-block.css';
 import '@utrecht/component-library-css/dist/html.css';
 
-import '@nl-design-system-community/ma-design-tokens/dist/variables.css';
-import '../styles/color-scheme.css';
 import '../../src/styles/prism-theme.css';
-import '../../src/styles/missing-tokens.css';
-import '../../src/styles/fluid.css';
 import '../../src/styles/google-translate.css';
 import './document.css';
 import { serialiseNavigationTree } from '@nl-design-system-community/documentation-index/src/navigation/serialise-navigation-tree.ts';
@@ -185,6 +189,15 @@ the `meta[charset]` element is rendered to late, the font preloads will be remov
     <link rel="preload" href={sourceSansProLatin400} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={sourceSansProLatin700} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={firaSansLatin700} as="font" type="font/woff2" crossorigin />
+
+    {
+      /* `media="all"` keeps Vite's build-html from stripping these links and re-bundling the CSS into the page chunk. */
+    }
+    <link rel="stylesheet" href={variablesCssUrl} media="all" />
+    <link rel="stylesheet" href={colorSchemeCssUrl} media="all" />
+    <link rel="stylesheet" href={missingTokensCssUrl} media="all" />
+    <link rel="stylesheet" href={fluidCssUrl} media="all" />
+
     <link rel="preload" href={firaCodeLatin400} as="font" type="font/woff2" crossorigin />
 
     <meta name="theme-color" content={siteThemeColor} />
