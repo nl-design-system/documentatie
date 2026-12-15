@@ -5,6 +5,7 @@ import { useId, type CSSProperties, type ReactNode } from 'react';
 import './Canvas.css';
 import '@utrecht/component-library-css/dist/html.css';
 import '@utrecht/root-css/dist/index.css';
+import '@nl-design-system-unstable/voorbeeld-design-tokens/dist/theme.css';
 import { Accordion, AccordionSection } from '../../accordion/accordion.tsx';
 import { CopyButton } from '../../copy-button/copy-button.tsx';
 import { HTMLImage } from '../../html-image/html-image.tsx';
