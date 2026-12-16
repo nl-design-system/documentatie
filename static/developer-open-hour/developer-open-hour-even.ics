@@ -34,9 +34,9 @@ DESCRIPTION:Wees welkom bij de ‘Developer Open Hour’. Deze meeting vind
  stem.nl/events/developer-open-hour \n\nZit je nog niet op de Code for NL
   Slack? Meld je hier aan: https://nldesignsystem.nl/slack
 X-APPLE-CREATOR-IDENTITY:com.apple.calendar
-SEQUENCE:4
+SEQUENCE:5
 SUMMARY:Developer Open Hour - NL Design System
-DTSTART;TZID=Europe/Amsterdam:20240725T110000
+DTSTART;TZID=Europe/Amsterdam:20240725T130000
 LAST-MODIFIED:20240710T083050Z
 CREATED:20240710T083034Z
 RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=TH
