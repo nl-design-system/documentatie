@@ -1,8 +1,8 @@
 ---
-title: Overzicht van de Candidate Definition of Done voor componenten
+title: Candidate stappenplan voor componenten
 title_sm: Candidate
 navigation_order: 3
-description: Overzicht van de Definition of Done voor componenten
+description: Overzicht van de Candidate Definition of Done voor componenten
 slug: /handboek/estafettemodel/componenten/candidate
 keywords:
   - componenten
@@ -13,7 +13,7 @@ keywords:
 
 <!-- @license CC0-1.0 -->
 
-# Candidate stappenplan
+# Candidate stappenplan voor componenten
 
 Het Candidate stappenplan bestaat uit 5 fases. Elke fase wordt afgerond voordat de volgende fase kan beginnen.
 

@@ -1,8 +1,8 @@
 ---
-title: Overzicht van de Hall of Fame Definition of Done voor componenten
+title: Hall of Fame stappenplan voor componenten
 title_sm: Hall of Fame
 navigation_order: 4
-description: Overzicht van de Definition of Done voor Hall of Fame componenten
+description: Overzicht van de Hall of Fame Definition of Done voor componenten
 slug: /handboek/estafettemodel/componenten/hall-of-fame
 keywords:
   - componenten
@@ -13,7 +13,7 @@ keywords:
 
 <!-- @license CC0-1.0 -->
 
-# Hall of Fame stappenplan
+# Hall of Fame stappenplan voor componenten
 
 Het Hall of Fame stappenplan bestaat uit 6 fases. Elke fase wordt afgerond voordat de volgende fase kan beginnen.
 

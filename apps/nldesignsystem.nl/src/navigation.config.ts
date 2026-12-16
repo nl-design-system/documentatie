@@ -24,7 +24,18 @@ export const navigation = navigationRoot(
         index: navigationItem('docs/handboek/index.mdx'),
         items: [
           navigationItem('docs/handboek/componenten-vinden.mdx'),
-          navigationGroup({ filePath: 'docs/handboek/bijdragen', label: 'Bijdragen' }),
+          navigationGroup({
+            index: navigationItem('docs/handboek/bijdragen/index.mdx'),
+            items: [
+              navigationGroup({
+                filePath: 'docs/handboek/bijdragen/componenten',
+              }),
+              navigationGroup({
+                filePath: 'docs/handboek/bijdragen/templates',
+              }),
+            ],
+            label: 'Bijdragen',
+          }),
           navigationGroup({ filePath: 'docs/handboek/huisstijl-vastleggen' }),
           navigationGroup({ filePath: 'docs/handboek/designer', label: 'Voor designers' }),
           navigationGroup({ filePath: 'docs/handboek/developer', label: 'Voor developers' }),
