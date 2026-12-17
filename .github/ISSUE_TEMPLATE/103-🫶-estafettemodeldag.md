@@ -36,7 +36,7 @@ Door: Coördinator Communicatie & Events, ingeschakeld door Community Relations
 
 **Datum**: ...  
 **Tijdstip**: 10.00 uur  
-**Lokatie**: ICTU  
+**Locatie**: ICTU  
 **Verdieping**: ...  
 **Kamer**: ...
 
@@ -77,7 +77,7 @@ We kijken ernaar uit om samen met jullie aan de slag te gaan! 🚀
 
 Door: Community Relations
 
-Is de lokatie bijvoorbeeld ICTU Den Haag? Dan moet je de community leden vooraf aanmelden als bezoeker, zodat ze een bezoekerpas krijgen en het gebouw verder in mogen. Is de lokatie publiekelijk beschikbaar, zoals vaak in Utrecht zo is? Dan is aanmelden niet nodig.
+Is de locatie bijvoorbeeld ICTU Den Haag? Dan moet je de community leden vooraf aanmelden als bezoeker, zodat ze een bezoekerpas krijgen en het gebouw verder in mogen. Is de locatie publiekelijk beschikbaar, zoals vaak in Utrecht zo is? Dan is aanmelden niet nodig.
 
 - [ ] Dag van te voren community leden aanmelden als bezoeker indien nodig.
 
