@@ -414,8 +414,8 @@ importers:
         specifier: 9.2.0
         version: 9.2.0
       '@nl-design-system/component-progress':
-        specifier: 1.1.23
-        version: 1.1.23
+        specifier: 1.1.24
+        version: 1.1.24
       '@rijkshuisstijl-community/card-css':
         specifier: 1.0.0
         version: 1.0.0
@@ -842,8 +842,8 @@ importers:
         specifier: 3.1.1
         version: 3.1.1
       '@nl-design-system/component-progress':
-        specifier: 1.1.23
-        version: 1.1.23
+        specifier: 1.1.24
+        version: 1.1.24
       clsx:
         specifier: 2.1.1
         version: 2.1.1
@@ -1155,8 +1155,8 @@ importers:
         specifier: 7.1.1
         version: 7.1.1(@types/node@26.6.11)(@types/react-dom@18.3.7(@types/react@18.3.27))(@types/react@18.3.27)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
       '@nl-design-system/component-progress':
-        specifier: 1.1.23
-        version: 1.1.23
+        specifier: 1.1.24
+        version: 1.1.24
       '@testing-library/dom':
         specifier: 10.4.2
         version: 10.4.2
@@ -3097,8 +3097,8 @@ packages:
   '@nl-design-system-unstable/voorbeeld-design-tokens@14.0.1':
     resolution: {integrity: sha512-a5HuEqczeXqfg1nR3sVJe/N71EKa77Zvsm9ov8qwGGeAAgAGeKzQMc867XchZ2lrAMa7lY7QrnjwpjOFUmbaDw==}
 
-  '@nl-design-system/component-progress@1.1.23':
-    resolution: {integrity: sha512-pmEb4ceNUBTb8wuhfmsOJpKrWUZSNMDGBtJTO92PEv1izKlsEy0vJZQDtXhqZKvUVTNgs7aqKXCVM3+NsEnITg==}
+  '@nl-design-system/component-progress@1.1.24':
+    resolution: {integrity: sha512-oHGBraPYqXvR6TLq6U8EBb+VaQNTbtn+zxiHEEihXttkeIHDw4w36uFrFfJ6BsnisHy6zUpZ9RivccrDFV2aVw==}
 
   '@nl-design-system/eslint-config@1.0.0':
     resolution: {integrity: sha512-ypsu7zBN26tVLdnbcK2+He2l+QK33qNtHGlBY0CY5x8wWkCQULSH+10E+rUIAf+kBHKdQkgr5+W60qyj97a66Q==}
@@ -12011,7 +12011,7 @@ snapshots:
 
   '@nl-design-system-unstable/voorbeeld-design-tokens@14.0.1': {}
 
-  '@nl-design-system/component-progress@1.1.23': {}
+  '@nl-design-system/component-progress@1.1.24': {}
 
   '@nl-design-system/eslint-config@1.0.0(eslint@9.39.2(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)':
     dependencies:
