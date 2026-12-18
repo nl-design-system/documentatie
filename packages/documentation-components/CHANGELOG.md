@@ -1,5 +1,15 @@
 # @nl-design-system-community/documentation-components
 
+## 3.0.0
+
+### Major Changes
+
+- 4bb76aa: `StatusVisual` component verwijderd, omdat het niet meer gebruikt wordt.
+
+### Minor Changes
+
+- 97a0207: Nieuw `RelayModel` en `RelaySection` component om het Estafettemodel te tonen, en nieuwe iconen: `AccessibilitySVG`, `PatternSVG`, `ThemesSVG`, `CoreTeamSVG` en `CommunitySVG`. `ExamplesSVG` heet nu `TemplateSVG`.
+
 ## 2.0.0
 
 ### Major Changes
