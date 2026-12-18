@@ -817,6 +817,9 @@ importers:
       '@nl-design-system-candidate/number-badge-tokens':
         specifier: 2.0.3
         version: 2.0.3
+      '@nl-design-system-candidate/ordered-list-docs':
+        specifier: 1.0.0
+        version: 1.0.0
       '@nl-design-system-candidate/ordered-list-tokens':
         specifier: 1.0.0
         version: 1.0.0
@@ -832,9 +835,12 @@ importers:
       '@nl-design-system-candidate/skip-link-tokens':
         specifier: 1.0.4
         version: 1.0.4
+      '@nl-design-system-candidate/unordered-list-docs':
+        specifier: 1.0.1
+        version: 1.0.1
       '@nl-design-system-candidate/unordered-list-tokens':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
       '@nl-design-system-community/documentation-components':
         specifier: workspace:*
         version: link:../packages/documentation-components
@@ -3028,6 +3034,9 @@ packages:
   '@nl-design-system-candidate/number-badge-tokens@2.0.3':
     resolution: {integrity: sha512-LfJVX9ha486SMJ7laHy/yRy31mDdJHS5r8bczsuR4afll5F6xiwvhyxeJlzGv4z/Gsdoub3SWiz3apVObYJErg==}
 
+  '@nl-design-system-candidate/ordered-list-docs@1.0.0':
+    resolution: {integrity: sha512-zo55S5ruCERsd3jtIcCNR+UvvCIQGo7Px1v+E+HcfhK+sN30A7se2DSA+ixJqcDiI3FsUCTu9cWfPdNfmExKjg==}
+
   '@nl-design-system-candidate/ordered-list-tokens@1.0.0':
     resolution: {integrity: sha512-40z5w6pMr16nopDTAbpAuTlk3vFmdkCL0arKqaxFNiFRlAQyAvIzR/rkzPbSM/rDGa/wYTgkwKEmIKjgjRH/nQ==}
 
@@ -3061,8 +3070,11 @@ packages:
   '@nl-design-system-candidate/skip-link-tokens@1.0.4':
     resolution: {integrity: sha512-MD1+m55nRqkj2eATcBNOLE8N5jWfvjJg2ax+POX8zXm49wJcBGTS6B/kK4kzIPbMuivYnxVtNlmA+Cz/upFBZA==}
 
-  '@nl-design-system-candidate/unordered-list-tokens@1.0.0':
-    resolution: {integrity: sha512-JS2vgQgF7WX6SVVebpsHj0LL0iLuq0P+XM6ChD0ly208yjCTyhylwEIK+3Y9irKgoBg3ZuugwrJ/HSu6ljo8EQ==}
+  '@nl-design-system-candidate/unordered-list-docs@1.0.1':
+    resolution: {integrity: sha512-ewDb8zDANFYKnXuR6/4ar6hyn79CZd25ivKi9oegLFYyeFoAjMVsI8DItvsnEmTpkDHCdNKZQ7XTGlxHvIzI7g==}
+
+  '@nl-design-system-candidate/unordered-list-tokens@1.0.1':
+    resolution: {integrity: sha512-tIbUKepABZicv6Y4CgRgJuyiD06DyQIwFMnny88MqKC9ehVV/JsKAeAVTv4xclTtE3R/DTMsCbCX6zuP75ZuGw==}
 
   '@nl-design-system-community/design-tokens-schema@2.1.0':
     resolution: {integrity: sha512-CZDR2CNbLxrt8y5kD3YjopszbZyaEd8fgBUsQMEJmaA+248NL4urcWAXSrNlQkc92mWrdhlWP+U0Nsyjb3NNaQ==}
@@ -11908,6 +11920,8 @@ snapshots:
 
   '@nl-design-system-candidate/number-badge-tokens@2.0.3': {}
 
+  '@nl-design-system-candidate/ordered-list-docs@1.0.0': {}
+
   '@nl-design-system-candidate/ordered-list-tokens@1.0.0': {}
 
   '@nl-design-system-candidate/paragraph-css@2.1.3': {}
@@ -11946,7 +11960,9 @@ snapshots:
 
   '@nl-design-system-candidate/skip-link-tokens@1.0.4': {}
 
-  '@nl-design-system-candidate/unordered-list-tokens@1.0.0': {}
+  '@nl-design-system-candidate/unordered-list-docs@1.0.1': {}
+
+  '@nl-design-system-candidate/unordered-list-tokens@1.0.1': {}
 
   '@nl-design-system-community/design-tokens-schema@2.1.0':
     dependencies:
