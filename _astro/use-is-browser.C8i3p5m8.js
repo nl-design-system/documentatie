@@ -1,1 +1,0 @@
-import{i as e,t}from"./react.BoGrX-go.js";import"./paragraph.CBTPidv0.js";var n=e(t(),1);function r(){let[e,t]=(0,n.useState)();return(0,n.useEffect)(()=>t(!0),[]),e}export{r as t};

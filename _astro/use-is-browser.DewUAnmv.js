@@ -1,0 +1,1 @@
+import{i as e,t}from"./react.vcyKCszy.js";import"./paragraph.BUpxWu4c.js";var n=e(t(),1);function r(){let[e,t]=n.useState();return n.useEffect(()=>t(!0),[]),e}export{r as t};
