@@ -1165,6 +1165,9 @@ importers:
       unist-util-visit:
         specifier: 5.1.0
         version: 5.1.0
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
     devDependencies:
       '@astrojs/markdown-remark':
         specifier: 7.3.4
