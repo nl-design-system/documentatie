@@ -63,7 +63,7 @@
     "@nl-design-system-community/ma-task-list-css": "0.1.0",
     "@nl-design-system-community/ma-task-list-react": "0.1.0",
     "@nl-design-system-community/wcag-data": "workspace:*",
-    "@nl-design-system-unstable/voorbeeld-design-tokens": "14.0.1",
+    "@nl-design-system-unstable/voorbeeld-design-tokens": "17.0.0",
     "@rijkshuisstijl-community/card-css": "1.0.0",
     "@rijkshuisstijl-community/card-react": "1.0.0",
     "@tabler/icons-react": "3.36.1",

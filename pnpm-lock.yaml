@@ -423,8 +423,8 @@ importers:
         specifier: 9.2.0
         version: 9.2.0
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 16.0.0
-        version: 16.0.0
+        specifier: 17.0.0
+        version: 17.0.0
       '@nl-design-system/component-progress':
         specifier: 1.1.24
         version: 1.1.24
@@ -854,8 +854,8 @@ importers:
         specifier: 3.1.1
         version: 3.1.1
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 16.0.0
-        version: 16.0.0
+        specifier: 17.0.0
+        version: 17.0.0
       '@nl-design-system/component-progress':
         specifier: 1.1.24
         version: 1.1.24
@@ -974,8 +974,8 @@ importers:
         specifier: workspace:*
         version: link:../wcag-data
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 14.0.1
-        version: 14.0.1
+        specifier: 17.0.0
+        version: 17.0.0
       '@rijkshuisstijl-community/card-css':
         specifier: 1.0.0
         version: 1.0.0
@@ -3193,11 +3193,8 @@ packages:
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2':
     resolution: {integrity: sha512-nIgtDusYF1UpiefHojQCJ7BhT3dlH5xBDGfB0j4MG9WlJaFK4rXuSpZMWlpmxe6KgRotUXL6k5QLbJ6aGCVZxg==}
 
-  '@nl-design-system-unstable/voorbeeld-design-tokens@14.0.1':
-    resolution: {integrity: sha512-a5HuEqczeXqfg1nR3sVJe/N71EKa77Zvsm9ov8qwGGeAAgAGeKzQMc867XchZ2lrAMa7lY7QrnjwpjOFUmbaDw==}
-
-  '@nl-design-system-unstable/voorbeeld-design-tokens@16.0.0':
-    resolution: {integrity: sha512-FfU9SXab5hf42KZrvwbAIU6kg2Nd9H2ieu+FMWv65J3v9OvAgVx5g4Pv/tGCsyKJ/+ORbwCNHiYzKo4tZcc/XQ==}
+  '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0':
+    resolution: {integrity: sha512-VFHnPZaFQCr5AvabF96DI+Gz3XXWA5wOYI7I1HCCIXt/qek6eFj7v82GpsIzgt4ErWdbrkyXBUGQDjg//F4eJQ==}
 
   '@nl-design-system/component-progress@1.1.24':
     resolution: {integrity: sha512-oHGBraPYqXvR6TLq6U8EBb+VaQNTbtn+zxiHEEihXttkeIHDw4w36uFrFfJ6BsnisHy6zUpZ9RivccrDFV2aVw==}
@@ -12067,9 +12064,7 @@ snapshots:
 
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2': {}
 
-  '@nl-design-system-unstable/voorbeeld-design-tokens@14.0.1': {}
-
-  '@nl-design-system-unstable/voorbeeld-design-tokens@16.0.0': {}
+  '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0': {}
 
   '@nl-design-system/component-progress@1.1.24': {}
 
