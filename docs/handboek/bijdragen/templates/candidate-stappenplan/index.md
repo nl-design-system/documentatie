@@ -26,7 +26,8 @@ Het kernteam verwacht dat de template uiteindelijk een Hall of Fame status krijg
 - Aliassen van alternatieve namen voor de template zijn vastgelegd in documentatie.
 - Paginastructuur en mogelijke componenten en patronen van de template zijn vastgesteld.
 - Benodigde varianten voor verschillende gebruikerssituaties zijn vastgesteld.
-- Acceptatiecriteria voor toegankelijkheid, verwacht gedrag van de template zijn vastgesteld en houden rekening met de ruimte voor organisatiespecifieke keuzes.
+- Acceptatiecriteria voor de toegankelijkheid van de template zijn vastgesteld.
+- Acceptatiecriteria voor het verwachte gedrag van de template zijn vastgesteld en houden rekening met de ruimte voor organisatiespecifieke keuzes.
 - Template maakt alleen gebruik van Candidate en Hall of Fame componenten.
 - Template is beschikbaar in de NL Design System Candidate Storybook.
 - Template is beschikbaar in de NL Design System Figma Templates.
