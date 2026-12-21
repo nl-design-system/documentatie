@@ -232,8 +232,8 @@ importers:
         specifier: 1.1.7
         version: 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
       '@nl-design-system-community/clippy-components':
-        specifier: 3.11.1
-        version: 3.11.1
+        specifier: 3.15.0
+        version: 3.15.0
       '@nl-design-system-community/documentation-components':
         specifier: workspace:*
         version: link:../../packages/documentation-components
@@ -762,11 +762,11 @@ importers:
         specifier: 1.1.7
         version: 1.1.7(@babel/runtime@7.29.7)(react@18.3.1)
       '@nl-design-system-community/clippy-components':
-        specifier: 3.11.1
-        version: 3.11.1
+        specifier: 3.15.0
+        version: 3.15.0
       '@nl-design-system-community/design-tokens-schema':
-        specifier: 2.8.1
-        version: 2.8.1
+        specifier: 2.9.0
+        version: 2.9.0
       '@nl-design-system-community/documentation-i18n':
         specifier: workspace:*
         version: link:../documentation-i18n
@@ -2420,8 +2420,8 @@ packages:
       react: 18 || 19
       react-dom: 18 || 19
 
-  '@gemeente-denhaag/number-badge@2.2.2':
-    resolution: {integrity: sha512-PA1/JNz28SQCXTKFOK3q1NxeXhhhMQLdrbnIIhuFYlz4AvM83BaKrNMEfBjLxm6N0SuNjAy1lZOjgF/DZXryOg==}
+  '@gemeente-denhaag/number-badge@2.2.3':
+    resolution: {integrity: sha512-x8t6/FhHVDC78jwa+aX9Fji2EShwUz4RtuApYixI7mjk7GOAAs7OzR3WYUPwBnGNXo1pUR36xvEfXfJ/NhlaQA==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -2432,8 +2432,8 @@ packages:
       react: 18 || 19
       react-dom: 18 || 19
 
-  '@gemeente-denhaag/side-navigation@4.3.0':
-    resolution: {integrity: sha512-b6n834tKtW4u0lKH9/13JSODYzKBvSH1g3ZC78CJxNQXOEYRg2ITJ6b6fAhy6+60dyIxJBtrXPGdvN5YxcReCg==}
+  '@gemeente-denhaag/side-navigation@4.3.2':
+    resolution: {integrity: sha512-AeuGQLMQBWfQLGiYXg62ii57ZjGhmAaP8NlyuNzif2rKvrxEcwvbyhZDZs4TPq4oBweLTQvaDmRhQ+MTobtzPQ==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -3364,11 +3364,11 @@ packages:
   '@nl-design-system-candidate/skip-link-tokens@1.0.4':
     resolution: {integrity: sha512-MD1+m55nRqkj2eATcBNOLE8N5jWfvjJg2ax+POX8zXm49wJcBGTS6B/kK4kzIPbMuivYnxVtNlmA+Cz/upFBZA==}
 
-  '@nl-design-system-community/clippy-components@3.11.1':
-    resolution: {integrity: sha512-1O2jJK4CwGFfJ9rWi20XCwafa1Fd1iGOKECPro4q8a5g2uJfSwLyBm4VsGYAM3eZaAYFrWBfULjRa9rPuPDjXQ==}
+  '@nl-design-system-community/clippy-components@3.15.0':
+    resolution: {integrity: sha512-gVJ4wAZqbLqj+21khqrXesdmpS88Lu/hzdkA5TEyOnyObmaX0UIVNSFeW1ZjO9sMVzhwB3SPICxRdDj256vyaQ==}
 
-  '@nl-design-system-community/design-tokens-schema@2.8.1':
-    resolution: {integrity: sha512-aw7TrS37NGRITm03kyGSswpQpiboI+GEjkyUt/A8eoQgs6oKSg5n0YNxjGMx6CFfw/UIt66U3B+cVZJJ49CRCg==}
+  '@nl-design-system-community/design-tokens-schema@2.9.0':
+    resolution: {integrity: sha512-F697ai/D5i4991v2F3rfpv5rcNqd/0jHi6+p9XkUs+CjkLnIQUVBjp78QsGzU2srJr/9B1Zvh9iHbXwXAYT8tQ==}
 
   '@nl-design-system-community/editor-react@1.2.0':
     resolution: {integrity: sha512-ilO1nIK1iagNUbtQvkySBk6gmgbEfaRdAqI2POkWI81ZgxAbKnkct5DgL2X9bZdMRjHDgQFsdLqE+T+WBb3ULA==}
@@ -3550,8 +3550,8 @@ packages:
     peerDependencies:
       prettier: '*'
 
-  '@projectwallace/css-parser@0.19.3':
-    resolution: {integrity: sha512-bK6pbuWMXGbrUru4a/nu9h/6SrSPPtUg5VU0bXYqG7hnp4+8d8PeF21T3gU+Lf5I8+jVakDggBoZHxeSRx2HjQ==}
+  '@projectwallace/css-parser@0.20.0':
+    resolution: {integrity: sha512-DACi18aYryfiiEs/orFYB+1aE9uPkq8DmwwOkrKZydbwqPnP0hUl+0xESnIfbld2p2zF23ufJNfBZyV3HQD0/g==}
     engines: {pnpm: '>=11.0.0'}
 
   '@puppeteer/browsers@2.13.2':
@@ -3877,6 +3877,9 @@ packages:
 
   '@tabler/icons@3.50.0':
     resolution: {integrity: sha512-HflLxyrH1cqC7s7jzQGSjpsTAVIoaf7+/yHjbdM59rJQBMjliibp+LYhDPFxOMcwa1M8DNpOk6ENzQiWn9a1Dg==}
+
+  '@tabler/icons@3.55.0':
+    resolution: {integrity: sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg==}
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -4632,6 +4635,9 @@ packages:
   '@utrecht/link-css@3.0.1':
     resolution: {integrity: sha512-Us/X9ziHRiqj2nsWLLedrOVT0K/BMVMV5ASYgg1yqexKqaQlKfizWzq9w1UP6MAqjVKAmX+gKsLLCV+CMllHAg==}
 
+  '@utrecht/link-css@3.1.0':
+    resolution: {integrity: sha512-qHtZfyG3SMON2YOuAOGNClDYGubd/iNSLXBcAZ+YWMWqAM7IgKJx8ZdtpVx4pDjyiKSx1hKb3Q12M+K2MEaAuQ==}
+
   '@utrecht/link-list-css@3.0.1':
     resolution: {integrity: sha512-/+pNmHFGadl/zVy0I3G6TVNWB3EuqRLvjsoBL7ue9+wJeye4LqDcweYgdFKm7wFcN4Tci479j21fZ63IK4KlXA==}
 
@@ -4956,6 +4962,9 @@ packages:
 
   '@utrecht/unordered-list-css@3.1.1':
     resolution: {integrity: sha512-cWhDU02Hg5BnfpRebjYkuj3I18todui/bXk0LfA5OrovfOQRxCdQZK/hmTD/M+uCZRKUrnLO/jDI+VYoXFpdYA==}
+
+  '@utrecht/unordered-list-css@4.0.0':
+    resolution: {integrity: sha512-oYfR0QaE2gsOmELndXDZeeEzcR0QgqYoFHd4h0QC/AIrDta1MLa5AB4MrIG4HjQBBADp47lVHE7f7n+xBwUVdA==}
 
   '@utrecht/url-data-css@2.0.1':
     resolution: {integrity: sha512-ujZgby3gjgaC4qlo20K/4ksEZ31aQWwfb/Uhheza6HBTabfBPatowifFsfp2gxaQ4jvF+bc6uddBAuBaKnOQKQ==}
@@ -5886,9 +5895,9 @@ packages:
     resolution: {integrity: sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==}
     engines: {node: '>=0.11'}
 
-  debounce@3.0.0:
-    resolution: {integrity: sha512-64byRbF0/AirwbuHqB3/ZpMG9/nckDa6ZA0yd6UnaQNwbbemCOwvz2sL5sjXLHhZHADyiwLm0M5qMhltUUx+TA==}
-    engines: {node: '>=20'}
+  debounce@4.0.0:
+    resolution: {integrity: sha512-o6nMNFRtqLR6mRlyt0b21cgYPSKAEMZFpROIRS9ZRH6hhSJWvGErqeSCJnWyiwVQYMSw7f/DZLilF5YRDwFz7w==}
+    engines: {node: '>=22.2'}
 
   debug@2.6.9:
     resolution: {integrity: sha512-bC7ElrdJaJnPbAP+1EotYvqZsb3ecl5wi6Bfi6BJTUcNowp6cvspg0jXznRTKDjm/E7AdgFBVeAPVMNcKGsHMA==}
@@ -6194,8 +6203,8 @@ packages:
   es-toolkit@1.45.1:
     resolution: {integrity: sha512-/jhoOj/Fx+A+IIyDNOvO3TItGmlMKhtX8ISAHKE90c4b/k1tqaqEZ+uUqfpU8DMnW5cgNJv606zS55jGvza0Xw==}
 
-  es-toolkit@1.53.1:
-    resolution: {integrity: sha512-VhMc6IXmexu8iYFfL2aaAww6IvJTdHlqBLruLoEUs33YD4IcP5DdZcLOybMsMmmLsiy1c8PsiLsrM0DdIuuRUA==}
+  es-toolkit@1.53.2:
+    resolution: {integrity: sha512-iUqZ+NlwH4jUgRmXZUxFBsV/9762TQEa1O4IXLFBmDEjVHScBytKuseX23I0+v9ShZ5MYxEx6WKNzm6IPnex8g==}
 
   esast-util-from-estree@2.0.0:
     resolution: {integrity: sha512-4CyanoAudUSBAn5K13H4JhsMH6L9ZP7XbLVe/dKybkxMO7eDyLsT8UHl9TRNrU2Gr9nz+FovfSIjuXWJ81uVwQ==}
@@ -6663,6 +6672,7 @@ packages:
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
@@ -9418,8 +9428,8 @@ packages:
     engines: {node: '>=12.0.0'}
     hasBin: true
 
-  style-dictionary@5.7.1:
-    resolution: {integrity: sha512-qO9WsyR5jZWz8+5JRtehn7HF8YAvm+Jd8UxiYHtvZhYSNwfMfAVOBK1anjdZwbH+njFb7xuQsjqpD+djPXErcw==}
+  style-dictionary@5.8.0:
+    resolution: {integrity: sha512-RqOa3FF+9Dol5kP8KKtr5oqVijz1TPbs53+lBj9aMJy/JVPwl1pRj/4IzdnvDWXZaePYaO8Z5zgBTvcjeGh6cA==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -11844,7 +11854,7 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@gemeente-denhaag/number-badge@2.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@gemeente-denhaag/number-badge@2.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -11858,11 +11868,11 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@gemeente-denhaag/side-navigation@4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@gemeente-denhaag/side-navigation@4.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@gemeente-denhaag/iconbutton': 3.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@gemeente-denhaag/number-badge': 2.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gemeente-denhaag/number-badge': 2.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -12692,11 +12702,11 @@ snapshots:
 
   '@nl-design-system-candidate/skip-link-tokens@1.0.4': {}
 
-  '@nl-design-system-community/clippy-components@3.11.1':
+  '@nl-design-system-community/clippy-components@3.15.0':
     dependencies:
       '@amsterdam/design-system-css': 4.5.0
       '@gemeente-denhaag/iconbutton': 3.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@gemeente-denhaag/side-navigation': 4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@gemeente-denhaag/side-navigation': 4.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@nl-design-system-candidate/button-css': 2.0.0
       '@nl-design-system-candidate/button-tokens': 1.0.0
       '@nl-design-system-candidate/code-block-tokens': 2.0.3
@@ -12714,36 +12724,37 @@ snapshots:
       '@nl-design-system-candidate/number-badge-tokens': 2.0.3
       '@nl-design-system-candidate/paragraph-css': 3.0.0
       '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-css': 1.0.5
       '@nl-design-system-candidate/skip-link-tokens': 1.0.4
-      '@nl-design-system-community/design-tokens-schema': 2.8.1
+      '@nl-design-system-community/design-tokens-schema': 2.9.0
       '@nl-design-system-community/ma-navigation-bar-css': 0.0.1
-      '@projectwallace/css-parser': 0.19.3
-      '@tabler/icons': 3.50.0
+      '@projectwallace/css-parser': 0.20.0
+      '@tabler/icons': 3.55.0
       '@utrecht/breadcrumb-nav-css': 3.0.1
       '@utrecht/combobox-css': 3.0.1
       '@utrecht/customizable-text-input-css': 1.0.1
       '@utrecht/data-list-css': 3.0.1
       '@utrecht/form-label-css': 3.0.1
-      '@utrecht/link-css': 3.0.1
+      '@utrecht/link-css': 3.1.0
       '@utrecht/listbox-css': 3.0.1
       '@utrecht/select-css': 3.0.1
       '@utrecht/table-css': 3.0.1
       '@utrecht/textbox-css': 4.1.0
-      '@utrecht/unordered-list-css': 3.1.1
+      '@utrecht/unordered-list-css': 4.0.0
       colorjs.io: 0.7.1
-      debounce: 3.0.0
+      debounce: 4.0.0
       dequal: 2.0.3
       dlv: 1.1.3
       lit: 3.3.3
       memoize: 11.0.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      style-dictionary: 5.7.1
+      style-dictionary: 5.8.0
     transitivePeerDependencies:
       - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-tokens'
 
-  '@nl-design-system-community/design-tokens-schema@2.8.1':
+  '@nl-design-system-community/design-tokens-schema@2.9.0':
     dependencies:
       '@nl-design-system-candidate/button-tokens': 1.0.0
       '@nl-design-system-candidate/code-block-tokens': 2.0.3
@@ -12757,12 +12768,12 @@ snapshots:
       '@nl-design-system-candidate/paragraph-tokens': 1.1.3
       '@nl-design-system-candidate/skip-link-tokens': 1.0.4
       '@nl-design-system-unstable/basis-design-tokens': 3.1.1
-      '@projectwallace/css-parser': 0.19.3
+      '@projectwallace/css-parser': 0.20.0
       colorjs.io: 0.7.1
       dequal: 2.0.3
       dlv: 1.1.3
       dset: 3.1.4
-      es-toolkit: 1.53.1
+      es-toolkit: 1.53.2
       zod: 4.6.7
 
   '@nl-design-system-community/editor-react@1.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
@@ -12931,7 +12942,7 @@ snapshots:
       make-synchronized: 0.8.0
       prettier: 3.8.1
 
-  '@projectwallace/css-parser@0.19.3': {}
+  '@projectwallace/css-parser@0.20.0': {}
 
   '@puppeteer/browsers@2.13.2(supports-color@7.2.0)':
     dependencies:
@@ -13226,6 +13237,8 @@ snapshots:
   '@tabler/icons@3.35.0': {}
 
   '@tabler/icons@3.50.0': {}
+
+  '@tabler/icons@3.55.0': {}
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -14694,6 +14707,8 @@ snapshots:
 
   '@utrecht/link-css@3.0.1': {}
 
+  '@utrecht/link-css@3.1.0': {}
+
   '@utrecht/link-list-css@3.0.1': {}
 
   '@utrecht/link-list-css@4.0.0': {}
@@ -15081,6 +15096,8 @@ snapshots:
   '@utrecht/unordered-list-css@2.0.1': {}
 
   '@utrecht/unordered-list-css@3.1.1': {}
+
+  '@utrecht/unordered-list-css@4.0.0': {}
 
   '@utrecht/url-data-css@2.0.1': {}
 
@@ -16341,7 +16358,7 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.28.6
 
-  debounce@3.0.0: {}
+  debounce@4.0.0: {}
 
   debug@2.6.9(supports-color@7.2.0):
     dependencies:
@@ -16761,7 +16778,7 @@ snapshots:
 
   es-toolkit@1.45.1: {}
 
-  es-toolkit@1.53.1: {}
+  es-toolkit@1.53.2: {}
 
   esast-util-from-estree@2.0.0:
     dependencies:
@@ -21023,7 +21040,7 @@ snapshots:
       lodash: 4.18.1
       tinycolor2: 1.6.0
 
-  style-dictionary@5.7.1:
+  style-dictionary@5.8.0:
     dependencies:
       '@bundled-es-modules/deepmerge': 4.3.2
       '@bundled-es-modules/glob': 13.0.6
