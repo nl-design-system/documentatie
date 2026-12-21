@@ -16,7 +16,7 @@ keywords:
 
 # Stappenplan: Community voor templates
 
-Als je een template wilt bijdragen aan NL Design System kun je dit stappenplan volgen. Je maakt hierbij gebruik van een eigen Community Templates bord op GitHub.
+Als je een template wilt bijdragen aan NL Design System kun je dit stappenplan volgen. Je maakt hierbij gebruik van een eigen https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates. Deze maak je aan in de eerste stap “Voeg de template toe aan de templates bord”.
 
 ## 1. Selectiefase
 
@@ -32,7 +32,7 @@ Gebruikers kunnen vanuit één plek alle belangrijkste informatie vinden over de
 
 #### Acties
 
-Heb je nog geen eigen Community Templates bord op GitHub? Vraag dan eerst aan het kernteam om er een aan te maken en volg daarna deze stappen.
+Heb je nog geen eigen [Community Templates projectbord op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates)? Vraag dan eerst aan het kernteam om er een aan te maken en volg daarna deze stappen.
 
 1. Open het Community Templates projectbord op GitHub van de organisatie.
 2. Klik op de + icoon links onderaan de pagina om een template toe te voegen.
@@ -40,8 +40,6 @@ Heb je nog geen eigen Community Templates bord op GitHub? Vraag dan eerst aan he
 4. Selecteer `backlog` en zoek op de naam van de template.
 5. Selecteer de template.
 6. Kies rechts onderin `Add selected items`.
-
-TODO: Link naar de Community Templates borden op GitHub toevoegen.
 
 **🚩 Checkpoint**: Title
 
@@ -61,15 +59,7 @@ Vul de naam van het CSS template in, volgens het volgende format: `{prefix-organ
 
 ## 2. Documentatiefase
 
-### Belangrijkste gebruikersdoelen en gebruikerssituaties van de template gedocumenteerd
-
-{/* TODO Doel en acties */}
-
-**🚩 Checkpoint**: Doelen duidelijk
-
 ### Template documentatie beschikbaar voor developers
-
-{/* TODO: Tijdens de dry-run bespreken of kenmerken als '(CSS)' in de stappen ook voor templates relevant zijn. */}
 
 **Door wie**: iedereen
 
@@ -83,13 +73,13 @@ De makers van de template kunnen gemakkelijk en snel controleren of alle codevoo
 
 #### Acties
 
-Vul de storybook URL in van de default story in de CSS Storybook.
+Vul de Storybook URL in van de default story in de CSS Storybook.
 
-Is er alleen een React Storybook? Zorg dan dat een codevoorbeeld van CSS beschikbaar is voor alle stories en vul de URL in waarop deze beschikbaar zijn.
+Is er alleen een React Storybook? Zorg dan dat bij iedere story een HTML-codevoorbeeld beschikbaar is dat developers kunnen bekijken en overnemen zonder React-specifieke code. Vul de URL in waarop deze voorbeelden beschikbaar zijn.
 
 De Storybook omgeving moet te bekijken zijn zonder te hoeven inloggen.
 
-**🚩 Checkpoint**: Storybook URL (CSS)
+**🚩 Checkpoint**: Storybook URL
 
 ### Template documentatie beschikbaar voor designers
 
@@ -105,6 +95,36 @@ Kopieer de URL van de templatepagina door in Figma met de rechtermuisknop op de 
 
 **🚩 Checkpoint**: Figma URL Organisatie
 
+### Belangrijkste gebruikersdoelen en gebruikerssituaties van de template gedocumenteerd
+
+**Door wie**: iedereen
+
+#### Doel
+
+Gebruikers kunnen begrijpen voor wie de template bedoeld is en welke doelen zij ermee kunnen bereiken.
+
+Designers en developers kunnen op basis van de documentatie bepalen of de template geschikt is voor hun situatie en welke varianten zij daarvoor kunnen gebruiken.
+
+De keuzes die in de template zijn gemaakt, zijn navolgbaar doordat duidelijk is op welke gebruikersdoelen en situaties ze zijn gebaseerd.
+
+#### Acties
+
+- Beschrijf welke doelgroep(en) de template gebruiken en in welke context.
+- Beschrijf de belangrijkste doelen die gebruikers met de template willen bereiken.
+- Beschrijf de belangrijkste gebruikssituaties. Maak concreet wat de gebruiker wil bereiken en in welke context. Beschrijf niet vooraf welke route de gebruiker moet volgen.
+- Beschrijf welke functionaliteit en informatie de template biedt om deze doelen te ondersteunen.
+- Beschrijf eventuele varianten en in welke gebruikssituatie je deze toepast.
+- Controleer of er al relevant gebruikersonderzoek beschikbaar is op [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl) en verwijs naar de onderzoeken die de gemaakte keuzes onderbouwen. Bekijk ook de [onderzoeksvoorbeelden van NL Design System](/voorbeelden/onderzoek/).
+- Leg de beschrijving vast in de documentatie van de template of in de GitHub Discussion.
+
+:::tip[Tip]
+
+Bekijk ook de [gebruikersonderzoeken van NL Design System](/voorbeelden/onderzoek/). De community deelt daar onderzoeksresultaten zodat organisaties van elkaar kunnen leren en vergelijkbaar onderzoek naast elkaar kunnen leggen.
+
+:::
+
+**🚩 Checkpoint**: Doelen duidelijk
+
 ## 3. Testfase
 
 ### Implementatie voldoet aan naam en beschrijving uit de GitHub Discussion
@@ -117,19 +137,15 @@ De implementatie van de template voldoet aan de verwachtingen die gebruikers heb
 
 #### Acties
 
-In de GitHub Discussion van de template staan de naam en de beschrijving genoteerd. Check of de implementatie van de gekozen organisatie hieraan voldoet. Dit doe je door de template te bekijken via de 'Storybook URL (CSS)' die in het Communitybord is ingevuld.
-
-{/* TODO: Benaming van het bord consistent doornemen: 'Community Templates projectbord'. */}
+In de GitHub Discussion van de template staan de naam en de beschrijving genoteerd. Check of de implementatie van de gekozen organisatie hieraan voldoet. Dit doe je door de template te bekijken via de 'Storybook URL' die in het [Community Templates projectbord op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates) is ingevuld.
 
 Vervolgens heb je drie opties:
 
 - Voldoet de implementatie aan de beschrijving en komt de naam overeen met de naam uit de GitHub Discussion? Selecteer dan 'Done'.
 - Voldoet de implementatie aan de beschrijving, maar wijkt de naam af? Selecteer dan 'Done met Alias'.
 - Voldoet de implementatie niet aan de beschrijving? Selecteer dan 'Voldoet niet'.
-  - Bekijk het overzicht van templates op GitHub. Mogelijk bestaat er al een GitHub Discussion voor de template die je wilt onderzoeken. Bekijk in dat geval welke informatie al is verzameld en vul deze waar nodig aan.
+  - Bekijk het [overzicht van templates op GitHub](https://github.com/orgs/nl-design-system/discussions/categories/template-suggestions). Mogelijk bestaat er al een GitHub Discussion voor de template die je wilt onderzoeken. Bekijk in dat geval welke informatie al is verzameld en vul deze waar nodig aan.
   - Bestaat deze nog niet, doorloop dan het [Help Wanted stappenplan](/handboek/estafettemodel/templates/help-wanted/) voor de template die je wilt onderzoeken.
-
-{/* TODO: Link naar het overzicht van templates op GitHub toevoegen. */}
 
 :::tip[Tip]
 
@@ -145,50 +161,59 @@ Met implementatie bedoelen we bijvoorbeeld `mijn-omgeving-berichten-overzicht` o
 
 #### Doel
 
-{/* TODO: Doel en acties uitwerken */}
+Er is onderzocht of gebruikers de doelen die de template ondersteunt daadwerkelijk kunnen bereiken.
 
-#### Uitkomst
+De template sluit aan op de verwachtingen en behoeften van de mensen die ermee werken.
 
-Belangrijkste gebruikersdoelen en gebruikssituaties die de template ondersteunt zijn met gebruikers getest en de resultaten van de onderzoeken zijn beschikbaar op [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl).
+Problemen die gebruikers ervaren bij het uitvoeren van hun taken zijn bekend, zodat de template gericht verbeterd kan worden.
+
+#### Acties
+
+1. Bepaal welke belangrijke gebruikssituaties je wilt testen. Gebruik hiervoor de doelen en situaties die in de stap "Belangrijkste gebruikersdoelen en gebruikerssituaties van de template gedocumenteerd" zijn beschreven.
+2. Maak per gebruikssituatie een concrete opdracht voor de deelnemer. Beschrijf wat iemand wil bereiken, zonder voor te schrijven hoe diegene de template moet gebruiken.
+3. Nodig mensen uit die passen bij de doelgroep van de template. Betrek waar mogelijk ook mensen met een beperking.
+4. Laat deelnemers de opdrachten uitvoeren met de template. Observeer of ze hun doel bereiken, waar ze vastlopen en welke onderdelen onduidelijk zijn.
+5. Vraag deelnemers na afloop naar hun ervaring en wat volgens hen beter kan.
+6. Leg de opdrachten, bevindingen en verbeterpunten vast.
+7. Verwerk de belangrijkste bevindingen in de template en herhaal de test waar nodig.
+8. Deel de onderzoeksresultaten op [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/onderzoek-delen/).
+
+:::tip[Tip]
+
+Een opdracht is bijvoorbeeld: "Je wilt een afspraak maken. Zoek een geschikt moment en rond het maken van de afspraak af."
+
+Geef de deelnemer niet vooraf instructies over welke knop of route die moet gebruiken. Juist door te observeren hoe iemand de opdracht uitvoert, ontdek je of de template begrijpelijk is.
+
+:::
 
 **🚩 Checkpoint**: Gebruikerstest
 
 ### Implementatie gebruikt componenten met Community status of hoger
 
-{/* TODO: De tekst is nog niet netjes, maar bevat de inhoud. */}
-
 **Door wie**: iedereen (developers)
 
 #### Doel
 
-Gebruikers kunnen kiezen om gebruikte componenten te vervangen door andere Community, Candidate of Hall of Fame componenten. Dit kan bijvoorbeeld handig zijn wanneer een organisatie zelf een andere implementatie van die component heeft gekozen en in het thema heeft zitten.
+Gebruikers kunnen gebruikte componenten vervangen door andere componenten met minimaal de status Community, zonder dat de template daardoor niet meer werkt. Dit kan bijvoorbeeld handig zijn wanneer een organisatie zelf een andere implementatie van die component heeft gekozen en in het thema heeft zitten.
 
 #### Acties
 
-Controleer voor elk component of deze uitwisselbaar is met een ander Community status component. Bijvoorbeeld een Amsterdam Button uitgewisseld met een Utrecht Button. Een component is niet uitwisselbaar als de template kapot gaat wanneer de component wordt uitgewisseld, bijvoorbeeld door styling of logica specifiek voor de component van deze organisatie.
-
-Hoe kan je dit bijvoorbeeld doen?
+Controleer voor elk component of het uitwisselbaar is met een andere implementatie van hetzelfde component met minimaal de status Community. Bijvoorbeeld door een Amsterdam Button te vervangen door een Utrecht Button. De template moet blijven werken en er mag geen functionaliteit verloren gaan. Een component is niet uitwisselbaar als de template niet meer goed werkt door styling of logica die specifiek is voor de component van deze organisatie. Hoe kun je dit controleren?
 
 - Maak gebruik van de template, bijvoorbeeld in een codepen of lokaal in een eigen repository. Vervang een component met een van een andere organisatie, bijvoorbeeld de Amsterdam Button met de Utrecht Button. Controleer of er iets kapot gaat.
 - Kijk in de code van de template of er ergens rekening wordt gehouden met een specifiek component, bijvoorbeeld specifiek tokens van de Amsterdam Button, waardoor de Utrecht Button zich anders kan gedragen.
 
-Controleer voor elk component of deze Community status is. Zijn er componenten gebruikt die nog niet Community status zijn? Dan is dit een goede aanleiding om deze Community te maken. Gezien je de component al in een template gebruikt dat naar Community status wordt gebracht, kan je verwachten dat dit component ook een goede kandidaat is voor Community.
+Controleer voor elk component of de gebruikte implementatie minimaal de status Community heeft. Hoe kun je dit bijvoorbeeld doen?
 
-Hoe kan je dit bijvoorbeeld doen? Bekijk de component, bijvoorbeeld een Amsterdam Button. Alle Button implementaties vind je op NL Design System in het menu Componenten. Ga daar naar Button. Scroll naar beneden naar 'Community implementaties'. Daar zie je de status van de Amsterdam Button.
+Bekijk de component, bijvoorbeeld een Amsterdam Button. Alle Button-implementaties met minimaal de status Community vind je op NL Design System in het menu Componenten. Ga daar naar Button en scroll naar 'Community implementaties'. Een implementatie met de status Community staat daar tussen de implementaties waarvan alle stappen zijn afgerond.
+
+:::tip[Tip]
+
+Zijn er componenten gebruikt die nog niet Community status zijn? Dan is dit een goede aanleiding om deze Community te maken. Gezien je de component al in een template gebruikt dat naar Community status wordt gebracht, kan je verwachten dat dit component ook een goede kandidaat is voor Community.
+
+:::
 
 **🚩 Checkpoint**: Uitwisselbare componenten
-
-### Nieuwe code die nog niet als NL Design System component bestaat gebruikt alleen de basis-tokens voor design beslissingen.
-
-**Door wie**: iedereen
-
-{/* TODO: Acties */}
-
-#### Doel
-
-Het is makkelijk om een template in te stellen met een eigen huisstijl doordat alle design beslissingen die niet in de gebruikte componenten zitten ingesteld kunnen worden met de standaard set basis-tokens.
-
-**🚩 Checkpoint**: huisstijl onafhankelijk
 
 ### Gebruikte design tokens voldoen aan naamgeving conventie van NL Design System
 
@@ -204,9 +229,16 @@ Gebruikers kunnen white-label templates uit verschillende design systems combine
 
 #### Acties
 
-Voor NL Design System zijn er afspraken gemaakt voor duidelijke en voorspelbare namen. De beschikbare design tokens van een template moeten voldoen aan [de naamgeving conventie van NL Design System](https://www.nldesignsystem.nl/handboek/huisstijl/design-tokens/#naamgeving). Zo is een template herbruikbaar voor alle verschillende thema's.
+Voor NL Design System zijn er afspraken gemaakt voor duidelijke en voorspelbare namen. De beschikbare design tokens van een template moeten voldoen aan [de naamgeving conventie van NL Design System](/handboek/huisstijl/design-tokens/#naamgeving). Zo is een template herbruikbaar voor alle verschillende thema's.
 
 Zorg ervoor dat de design tokens voldoen aan de naamgevingsconventie.
+
+:::tip[Tip]
+
+Voldoen de gebruikte design tokens aan de naamgeving conventie van NL Design System? Selecteer dan 'Done'.
+Zijn er geen design tokens gebruikt en nodig in de template? Selecteer dan 'Not Needed'.
+
+:::
 
 **🚩 Checkpoint**: Naamgeving design tokens
 
@@ -214,7 +246,66 @@ Zorg ervoor dat de design tokens voldoen aan de naamgevingsconventie.
 
 **Door wie**: iedereen
 
-{/* TODO: Doel en acties uitwerken. Input uit de canvas ('Die ene eisen/acceptatiecriteria voor de templates'): de pagina moet vertaald kunnen worden en de niet vertaalbare onderdelen zijn gemarkeerd met no translate. Er is nog een richtlijn nodig over wanneer iets no translate mag zijn, bijvoorbeeld wel voor persoonsinformatie en adresgegevens uit een database, maar niet voor een 'Versturen' tekst op een button. */}
+#### Doel
+
+Gebruikers kunnen de template in hun eigen taal gebruiken, zonder dat zij de code van de template hoeven aan te passen.
+
+Organisaties kunnen de template gebruiken in meertalige websites en applicaties.
+
+Gebruikers die gebruikmaken van screenreaders of vertaalsoftware krijgen de content in de juiste taal aangeboden.
+
+#### Acties
+
+Controleer of alle teksten in de template vertaald kunnen worden.
+
+Denk hierbij ook aan:
+
+- Labels en beschrijvingen.
+- Knopteksten en linkteksten.
+- Foutmeldingen en validatieberichten.
+- Alternatieve teksten voor afbeeldingen.
+- Toegankelijke namen en beschrijvingen (ARIA).
+- Teksten die alleen in specifieke gebruikerssituaties zichtbaar zijn.
+
+Controleer of teksten die vertaald moeten worden niet hardcoded in de code van de template staan. Sla vertaalbare teksten apart op in i18n-bestanden. Zo kunnen organisaties de teksten vertalen en beheren zonder de code van de template aan te passen.
+
+Controleer of de taal van de template en eventuele anderstalige onderdelen correct ingesteld kunnen worden met het `lang`-attribuut.
+
+**Markeer alleen tekst die niet vertaald mag worden.**
+
+Gebruik hiervoor het HTML-attribuut `translate="no"`. Dit attribuut geeft aan vertaalhulpmiddelen aan dat de tekst binnen het element niet vertaald moet worden. Gebruik het zo gericht mogelijk: het attribuut geldt ook voor de inhoud van onderliggende elementen.
+
+Gebruik `translate="no"` bijvoorbeeld voor:
+
+- Namen van personen, organisaties, merken en producten die hun oorspronkelijke schrijfwijze moeten behouden.
+- Adressen, zoals straatnamen en huisnummers.
+- E-mailadressen, URL's en gebruikersnamen.
+- Technische identificaties, zoals een gebruikers-ID of een unieke code.
+- Codevoorbeelden en commando's die letterlijk overgenomen moeten worden.
+
+Gebruik `translate="no"` **niet** voor teksten die onderdeel zijn van de gebruikersinterface en die gebruikers moeten kunnen begrijpen. Denk bijvoorbeeld aan:
+
+- Knopteksten, zoals 'Versturen' of 'Annuleren'.
+- Labels, zoals 'Voornaam' en 'E-mailadres'.
+- Foutmeldingen en instructies.
+- Toegankelijke namen en beschrijvingen.
+- Algemene teksten die uit een database komen en bedoeld zijn om door gebruikers gelezen te worden.
+
+Controleer of het attribuut niet onbedoeld op een groter element staat. Als je bijvoorbeeld `translate="no"` op een formulier zet, kunnen ook de labels, instructies en knopteksten binnen dat formulier buiten vertaling vallen.
+
+Test de template met een andere taal dan het Nederlands. Gebruik hierbij ook langere teksten om te controleren of de vertaling geen problemen veroorzaakt met de vormgeving of functionaliteit.
+
+Controleer of de template geschikt is voor talen die van rechts naar links worden geschreven, zoals Arabisch en Farsi, en voor talen met andere tekensets, zoals Chinees, Japans en Koreaans.
+
+Controleer waar van toepassing of aantallen, bedragen, datums en tijden volgens de ingestelde taal en regio worden weergegeven.
+
+:::tip[Tip]
+
+Bekijk de richtlijnen voor [internationalisatie en localisatie](/handboek/kernteam/kwaliteitsaanpak/i18n/) en [het instellen van de juiste taal](/richtlijnen/content/tekstopmaak/taal/).
+
+Lees ook de documentatie over het HTML-attribuut [`translate`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/translate) en [het gebruik ervan volgens W3C](https://www.w3.org/International/questions/qa-translate-flag.en).
+
+:::
 
 **🚩 Checkpoint**: Vertaalbaar
 
@@ -222,7 +313,47 @@ Zorg ervoor dat de design tokens voldoen aan de naamgevingsconventie.
 
 **Door wie**: iedereen
 
-{/* TODO: Doel en acties uitwerken. */}
+#### Doel
+
+Gebruikers kunnen de template gebruiken op verschillende schermgroottes en apparaten, zonder dat zij functionaliteit of informatie missen.
+
+Gebruikers die inzoomen op een pagina kunnen de template blijven gebruiken.
+
+Organisaties kunnen de template toepassen in hun eigen website of applicatie, ongeacht de beschikbare ruimte.
+
+#### Acties
+
+Controleer of de template zich aanpast aan de beschikbare ruimte.
+
+Test de template op verschillende schermbreedtes, waaronder die van een mobiel apparaat, tablet en desktop.
+
+Controleer of:
+
+- Alle content leesbaar en bereikbaar blijft.
+- Alle functionaliteit beschikbaar en bruikbaar blijft.
+- Onderdelen elkaar niet overlappen.
+- Teksten niet worden afgekapt.
+- Lange woorden en teksten kunnen afbreken.
+- Afbeeldingen en andere onderdelen zich aanpassen aan de beschikbare ruimte.
+
+Test de template op 200% en 400% browserzoom.
+
+Controleer bij 400% zoom of de template voldoet aan [WCAG-succescriterium 1.4.10: Reflow](/wcag/1.4.10/).
+
+Er mag geen horizontale scrollbar nodig zijn om de content te lezen of de template te bedienen. Een uitzondering geldt voor onderdelen die voor hun betekenis of gebruik een tweedimensionale weergave nodig hebben.
+
+Test ook met de verschillende varianten van de template.
+
+:::tip[Tip]
+
+Je kunt reflow op twee manieren testen:
+
+- Stel de browser in op een breedte van 1280 pixels en zoom in tot 400%.
+- Stel de browser in op een breedte van 320 pixels.
+
+Controleer in beide gevallen of alle content en functionaliteit bereikbaar en bruikbaar blijven.
+
+:::
 
 **🚩 Checkpoint**: Responsive
 
@@ -250,9 +381,30 @@ Controleer dan dat "Storybook Publish" en "UI Tests" bij de Pull Request checks 
 
 ### Implementatie heeft automatische toegankelijkheidstests
 
-**Door wie**: iedereen
+**Door wie**: iedereen (developers)
 
-{/* TODO: Doel en acties uitwerken. Denk hierbij aan AXE tests zoals deze nu ook voor de nldesignsystem.nl website gebruikt worden en andere testautomatisering die hiervoor ingezet kan worden */}
+#### Doel
+
+Veelvoorkomende toegankelijkheidsproblemen worden automatisch gevonden tijdens het ontwikkelen van de template.
+
+Developers krijgen vroeg feedback op toegankelijkheidsproblemen, zodat deze opgelost kunnen worden voordat wijzigingen worden samengevoegd.
+
+Voorkomen dat bekende toegankelijkheidsproblemen opnieuw in de template terechtkomen.
+
+#### Acties
+
+- Voeg een automatische toegankelijkheidstest toe aan de ontwikkelomgeving van de template.
+- Controleer of de automatische tests worden uitgevoerd op de verschillende varianten van de template.
+- Laat de tests uitvoeren als onderdeel van de Pull Request-controles, zodat nieuwe toegankelijkheidsproblemen zichtbaar worden voordat een wijziging wordt gemerged. Zie ook de uitleg over [Continuous Integration](/handboek/kernteam/kwaliteitsaanpak/continuous-integration/).
+- Gebruik eventueel [axe DevTools](https://www.deque.com/axe/devtools/) om tijdens het ontwikkelen handmatig toegankelijkheidsproblemen in de browser op te sporen.
+- Zorg ervoor dat gevonden fouten worden opgelost. Als een fout bewust niet wordt opgelost, leg dan vast waarom en waar de beperking bekend is.
+- Controleer of de automatische tests daadwerkelijk worden uitgevoerd en of de resultaten zichtbaar zijn bij een Pull Request.
+
+:::tip[Tip]
+
+Automatische tests kunnen niet alle toegankelijkheidsproblemen vinden. Ze controleren bijvoorbeeld niet of een taak voor een gebruiker begrijpelijk is of dat de volgorde van informatie logisch is. Combineer automatische tests daarom altijd met handmatige tests en gebruikersonderzoeken.
+
+:::
 
 **🚩 Checkpoint**: Tests voor toegankelijkheid
 
@@ -260,32 +412,46 @@ Controleer dan dat "Storybook Publish" en "UI Tests" bij de Pull Request checks 
 
 **Door wie**: iedereen
 
-{/* TODO: Doel en acties beter uitwerken */}
-
 #### Doel
 
-De component voldoet aan de [richtlijnen voor toegankelijkheid](/richtlijnen) van NL Design System.
+De template is handmatig gecontroleerd op toegankelijkheidsproblemen die niet of niet betrouwbaar automatisch gevonden kunnen worden.
 
-{/* prettier-ignore */}
-{/*
+Gebruikers kunnen de template bedienen en begrijpen met verschillende hulpmiddelen, zoals een toetsenbord en screenreader.
+
+De template voldoet aan de richtlijnen voor toegankelijkheid van NL Design System.
 
 #### Acties
 
-Geef een lijstje van dingen die vaak mis gaan
+Test de template handmatig in de browser. Doorloop daarbij alle belangrijke gebruikssituaties en varianten.
 
-Denk hierbij aan richtlijnen die niet automatisch te testen zijn zoals:
+Controleer in ieder geval de volgende onderdelen:
 
-- De HTML landmarks zijn goed ingezet.
-- Dubbele landmarks hebben een vertaalbare title die deze van elkaar onderscheid.
-- Gebruik van Skip Links.
+- **Toetsenbordbediening**: bedien alle interactieve onderdelen met `Tab`, `Shift + Tab`, `Enter`, `Spatie` en de pijltjestoetsen waar van toepassing. Controleer of de focusvolgorde logisch is en of je nergens vast komt te zitten. Volg de [testinstructies voor toetsenbordbediening](/wcag/2.1.1/).
+- **Zichtbaarheid van focus**: controleer of je altijd duidelijk kunt zien welk onderdeel de focus heeft en of de focus niet wordt bedekt door andere onderdelen. Zie de richtlijn [Maak toetsenbordfocus goed zichtbaar](/richtlijnen/formulieren/visueel-ontwerp/focus-goed-zichtbaar/).
+- **Screenreader**: doorloop de belangrijkste gebruikssituaties met een screenreader. Controleer of koppen, links, knoppen, formuliervelden, foutmeldingen en statuswijzigingen begrijpelijk worden aangekondigd. Controleer bij interactieve onderdelen ook de toegankelijke naam, rol en waarde met de [WCAG-testinstructies](/wcag/4.1.2/).
+- **Semantiek en structuur**: controleer of de HTML-elementen passend zijn gebruikt, de koppenstructuur logisch is en landmarks goed zijn ingezet.
+- **Formulieren**: controleer of invoervelden duidelijke labels en instructies hebben en of foutmeldingen begrijpelijk worden voorgelezen. Test formulieren ook daadwerkelijk met een [toetsenbord, screenreader of stembesturing](/richtlijnen/formulieren/wanneer-welk-form-element/iedereen-kan-invullen/).
+- **Kleur en contrast**: controleer of tekst, iconen en interactieve onderdelen voldoende contrast hebben. Gebruik de [contrastchecker van NL Design System](/contrast/).
+- **Interacties**: controleer of onderdelen voorspelbaar reageren op invoer en focus en of er geen onverwachte contextwijzigingen plaatsvinden.
 
-\*/}
+Test met de hulpmiddelen en browsers uit de [Accessibility Support Baseline](/baseline/).
+
+Leg gevonden problemen vast in de documentatie van de template of de GitHub Discussion en los deze op. Test daarna opnieuw de situaties waarin problemen zijn gevonden.
+
+:::tip[Tip]
+
+De WCAG-pagina's van NL Design System bevatten per succescriterium uitleg en aanwijzingen om handmatig te testen. Bijvoorbeeld:
+
+- [WCAG 2.1.1: Toetsenbord](/wcag/2.1.1/)
+- [WCAG 4.1.2: Naam, rol, waarde](/wcag/4.1.2/)
+- [WCAG 2.4.10: Paragraafkoppen](/wcag/2.4.10/)
+- [Maak toetsenbordfocus goed zichtbaar](/richtlijnen/formulieren/visueel-ontwerp/focus-goed-zichtbaar/)
+
+:::
+
+**🚩 Checkpoint**: Handmatig getest op toegankelijkheid
 
 ### Implementatie werkt met het Start-thema en Voorbeeld-thema
-
-{/* TODO: Tijdens de dry-run vinden we uit of 'forken' hier de juiste verwoording is. We hebben wel import en export, maar dat is voor intern gebruik (bijvoorbeeld naar themes). Inhoudelijk kan de tekst nog veel veranderen. */}
-
-{/* TODO: Technisch duidelijk maken hoe je de template overneemt als designer of developer. Deze stap komt na de canvas-stap 'Template te gebruiken door designers vanuit organisatie' (Figma), want dan kunnen designers dit ook testen. */}
 
 **Door wie**: iedereen
 
@@ -297,22 +463,20 @@ De template kan gebruikt worden met andere huisstijlen, zonder dat het visueel o
 
 #### Acties
 
-Door gebruik te maken van Community componenten in de template, voldoet de template hier grotendeels al aan, omdat dit ook een stap is binnen Community voor componenten. Verder moet je controleren of er aanvullende beslissingen zijn gemaakt buiten de componenten om, en of deze aan deze stap voldoen.
+Door gebruik te maken van Community componenten in de template, voldoet de implementatie hier grotendeels al aan. Controleer daarnaast of er buiten de componenten om aanvullende designbeslissingen zijn gemaakt en of deze ook met andere thema's werken.
 
-- Pas het Start-thema toe op de template. Deze maakt gebruik van de basis-tokens. Controleer of er iets kapot gaat, of geen styling lijkt te ontvangen.
-- Als je bepaalde variabelen, zoals spacings, hebt die nog geen Community component zijn, dan moet er een mapping zijn naar basis-tokens.
-
-{/* TODO: Deze zin is in de canvas nog niet af: 'Als er naast Community componenten nog speciale variabelen zijn gebruikt voor ...' */}
-
-{/* TODO: Voorbeeld uitwerken. Gebruikt een organisatie, zoals Amsterdam, geen basis-tokens? Dan moeten die tokens ergens naar basis-tokens gemapt worden, bijvoorbeeld van ams.space.medium naar een basis.space.block token. Er moet een preset zijn waarin die basis-tokens worden uitgelezen. */}
+- Pas het [Start-thema](/handboek/huisstijl/themas/start-thema/) toe op de template. Controleer of alle onderdelen nog werken en of er geen onderdelen zijn die hun styling verliezen. Lees meer over de beschikbare [thema's](/handboek/huisstijl/themas/).
+- Controleer of nieuwe code die nog geen NL Design System-component gebruikt, voor designbeslissingen alleen [basis-tokens](/handboek/huisstijl/basis-tokens/) gebruikt. Zo kunnen deze beslissingen met een ander thema worden aangepast.
+- Controleer of aanvullende design tokens, bijvoorbeeld voor spacing, een mapping hebben naar basis-tokens. Zie de afspraken voor [design tokens](/handboek/huisstijl/design-tokens/).
+- Controleer of er geen huisstijl-specifieke waarden of hardcoded waarden zijn gebruikt die ervoor zorgen dat de template niet goed werkt met een ander thema.
 
 :::tip[Tip]
 
-Om te controleren of er design tokens zijn toegepast, kun je de 'Inspect' functie in je browser gebruiken. Wanneer je in de CSS verwijzingen ziet naar CSS-variabelen zoals bijvoorbeeld `--{prefix-organisatie}-{naam-template}-background-color` of `--{prefix-organisatie}-{naam-template}-font-family` kun je ervan uitgaan dat er design tokens zijn gebruikt.
+Om te controleren of er design tokens zijn toegepast, kun je de 'Inspect' functie in je browser gebruiken. Wanneer je in de CSS verwijzingen ziet naar CSS-variabelen zoals `--{prefix-organisatie}-{naam-template}-background-color` of `--{prefix-organisatie}-{naam-template}-font-family`, kun je ervan uitgaan dat er design tokens zijn gebruikt.
 
 :::
 
-{/* TODO: Geef een duidelijk voorbeeld aan de hand van de dry-run. Dit is bijvoorbeeld niet hetzelfde als de PageComponent. */}
+{/* TODO: (dry-run) Geef een duidelijk voorbeeld aan de hand van de dry-run. Dit is bijvoorbeeld niet hetzelfde als de PageComponent. */}
 
 :::tip[Tip]
 
@@ -320,13 +484,9 @@ Soms heeft een template geen specifieke design tokens nodig. Gebruik in dit soor
 
 :::
 
-{/* TODO: Voorbeeld voor templates toevoegen aan de tip hierboven. In de canvas staat nog het voorbeeld van componenten: design tokens voor font-family bij componenten zoals Mark of Icon. */}
-
 **🚩 Checkpoint**: Huisstijl onafhankelijk
 
 ### EUPL-1.2 licentie toegepast
-
-{/* Gebaseerd op de componentstap met dezelfde naam (organisaties en kernteam). */}
 
 **Door wie**: iedereen
 
@@ -342,7 +502,7 @@ Producten die met de template gemaakt worden hoeven niet per se open source te z
 
 #### Acties
 
-Binnen het NL Design System werken we voor templates met de [Openbare Licentie van de Europese Unie (EUPL-1.2)](https://nldesignsystem.nl/open-source/eupl/).
+Binnen het NL Design System werken we voor templates met de [Openbare Licentie van de Europese Unie (EUPL-1.2)](/open-source/eupl/). Lees ook de uitleg over [open source en licenties](/handboek/kernteam/kwaliteitsaanpak/open-source/).
 
 Check of de gekozen organisatie naar de EUPL-1.2 licentie verwijst op de onderstaande posities:
 
@@ -354,8 +514,6 @@ Check of de gekozen organisatie naar de EUPL-1.2 licentie verwijst op de onderst
 **🚩 Checkpoint**: Licentie template
 
 ### Documentatie heeft de Creative Commons 0 licentie (CC0)
-
-{/* Gebaseerd op de componentstap met dezelfde naam (organisaties en kernteam). */}
 
 **Door wie**: iedereen
 
@@ -371,7 +529,7 @@ Het is duidelijk dat de documentatie auteursrechtenvrij is, en niet dezelfde lic
 
 #### Acties
 
-Binnen het NL Design System werken we voor de documentatie met de [Creative Commons 0 licentie (CC0)](https://nldesignsystem.nl/open-source/cc0).
+Binnen het NL Design System werken we voor de documentatie met de [Creative Commons 0 licentie (CC0)](/open-source/cc0). Lees ook de uitleg over [open source en licenties](/handboek/kernteam/kwaliteitsaanpak/open-source/).
 
 Check of de gekozen organisatie de CC0 licentie benoemt in het README.md bestand van de template in GitHub.
 
@@ -383,31 +541,85 @@ Door de 'Code' of 'Raw' weergave van het README.md bestand te bekijken zou je bo
 
 **🚩 Checkpoint**: Licentie documentatie
 
-{/* TODO: Nog geen stap voor de Definition of Done-regel 'Codebase gebruikt linting en automatische code-formatting met Prettier volgens NL Design System configuraties.' */}
-
-### Codebase gebruikt linting en automatische code-formatting NL Design System conventies
-
-### Template maakt gebruik van semantic versioning, in code en Figma
+### Codebase gebruikt linting en automatische code formatting NL Design System conventies
 
 **Door wie**: iedereen
 
-{/* TODO: Doel en acties uitwerken. */}
+#### Doel
 
-**🚩 Checkpoint**: semantic versioning
+Developers kunnen de code van de template makkelijk lezen en begrijpen doordat de code consistent is opgemaakt.
+
+Developers krijgen zo vroeg mogelijk feedback op fouten en ongewenste patronen in de code.
+
+Developers die bijdragen aan de template hoeven niet zelf rekening te houden met de opmaak van de code, doordat deze automatisch wordt toegepast.
+
+Het reviewen van Pull Requests kost minder tijd, doordat discussies over de opmaak van de code worden voorkomen.
+
+#### Acties
+
+Als de template wordt ontwikkeld met de NL Design System infrastructuur op [github.com/nl-design-system](https://github.com/nl-design-system), dan wordt al automatisch rekening gehouden met [linting en code formatting volgens de NL Design System conventies](/linting-en-code-formatting/).
+
+Als de template in een eigen infrastructuur wordt ontwikkeld, gebruik dan de configuraties uit de [NL Design System example repository](https://github.com/nl-design-system/example) als uitgangspunt voor de linting en code formatting van de template.
+
+Configureer de lintingtools zo dat ze fouten melden in plaats van waarschuwingen. Zorg ervoor dat een Pull Request niet gemerged kan worden zolang de lintingcontroles fouten melden.
+
+:::tip[Tip]
+
+Bekijk de [NL Design System example repository](https://github.com/nl-design-system/example) voor de beschikbare configuraties en voorbeelden. Gebruik alleen de configuraties die relevant zijn voor de gebruikte bestandsformaten in de template.
+
+:::
+
+**🚩 Checkpoint**: Linting en formatting
+
+### Template maakt gebruik van semantic versioning
+
+**Door wie**: iedereen
+
+#### Doel
+
+Gebruikers kunnen aan de hand van het versienummer van de template inschatten welke impact een nieuwe versie heeft op hun eigen implementatie.
+
+Gebruikers kunnen erop vertrouwen dat wijzigingen die aanpassingen in hun implementatie vereisen, herkenbaar zijn aan een verhoging van het major versienummer.
+
+#### Acties
+
+Controleer of de organisatie voor de code en optioneel voor de Figma template gebruikmaakt van [semantic versioning](/handboek/developer/semver-conventie/).
+
+Controleer voor beide implementaties of het juiste type versieverhoging wordt toegepast:
+
+- **Major**: bij wijzigingen die niet achterwaarts compatibel zijn (breaking changes).
+- **Minor**: bij het toevoegen van functionaliteit die achterwaarts compatibel is.
+- **Patch**: bij het oplossen van bugs die achterwaarts compatibel zijn.
+
+Controleer of de gepubliceerde npm package een versienummer heeft volgens het format `major.minor.patch`.
+
+Controleer of de Figma template een versienummer heeft volgens het format `major.minor.patch`.
+
+**🚩 Checkpoint**: Semantic versioning
 
 ### Changelog wordt gepubliceerd bij nieuwe versies
 
 **Door wie**: iedereen
 
-{/* TODO: Doel en acties uitwerken. */}
+#### Doel
 
-**🚩 Checkpoint**: changelog
+Gebruikers kunnen achterhalen wat er veranderd is tussen twee versies van de template.
 
-**Door wie**: iedereen
+Gebruikers kunnen bepalen of ze een nieuwe versie van de template willen gebruiken en welke aanpassingen daarvoor nodig zijn in hun eigen code of ontwerpen.
 
-{/* TODO: Doel en acties uitwerken.  Denk hierbij aan het hergebruiken van de linting regels uit de basis repository */}
+Gebruikers kunnen bij het overslaan van versies achterhalen welke wijzigingen zij gemist hebben.
 
-**🚩 Checkpoint**: Linting en formatting
+#### Acties
+
+Controleer of de organisatie voor de template een changelog bijhoudt en publiceert. Bijvoorbeeld door te zoeken naar een `CHANGELOG.md`. Lees ook de uitleg over [Continuous Integration](/handboek/kernteam/kwaliteitsaanpak/continuous-integration/) voor informatie over het automatisch genereren van changelogs.
+
+Controleer of de changelog voor iedere versie minimaal de volgende informatie bevat:
+
+- Het versienummer.
+- Een beschrijving van de wijzigingen.
+- Eventuele breaking changes en welke aanpassingen gebruikers moeten doen om de nieuwe versie te kunnen gebruiken.
+
+**🚩 Checkpoint**: Changelog
 
 ### Externe developers kunnen bijdragen
 
@@ -440,9 +652,7 @@ Gebruikers kunnen vertrouwen dat de templates die ze gebruiken langdurig beschik
 
 Als de template wordt ontwikkeld met de NL Design System infrastructuur op [github.com/nl-design-system](https://github.com/nl-design-system), dan wordt al automatisch een backup gemaakt van de code met Rewind.
 
-Als de template in een eigen infrastructuur wordt ontwikkeld, dan moet handmatig een automatische backup ingesteld worden.
-
-{/* TODO: In deze drie stappen (Git repository, Externe developers, Backup) kunnen we linkjes plaatsen naar de kwaliteitsaanpak pagina's. Kijk welke pagina's relevant zijn. Bekijk meteen of andere dingen daarnaar kunnen linken, zoals CC0 licenties. */}
+Als de template in een eigen infrastructuur wordt ontwikkeld, stel dan zelf automatische backups in. Lees meer over [versiebeheer en backups](/handboek/kernteam/kwaliteitsaanpak/versiebeheer/#backups).
 
 **🚩 Checkpoint**: Backup code
 
@@ -450,33 +660,31 @@ Als de template in een eigen infrastructuur wordt ontwikkeld, dan moet handmatig
 
 ### Beschikbaar in de Storybook met alle NL Design System thema's
 
-{/* TODO: Mogelijk is het stuk over de npm package niet relevant, omdat dat vooral voor intern gebruik is. */}
-
 **Door wie**: iedereen, met een review van kernteam
 
 #### Doel
 
 Met het Voorbeeld-thema kan getest worden of de essentiële design tokens in code en design werken.
 
+{/* TODO: (dry-run) Mogelijk is het stuk over de npm package niet relevant, omdat dat vooral voor intern gebruik is. */}
+
 Er wordt aangetoond dat de npm package van de template ook werkt als dependency in andere projecten.
 
 Organisaties die wel een eigen huisstijl hebben, maar geen eigen Storybook, kunnen met visuele regressietests controleren dat nieuwe versies van templates goed blijven werken in combinatie met hun huisstijl. Wanneer een wijziging zichtbaar de bestaande werking van de template verstoort, dan wordt dit automatisch herkend door een visuele regressietest, en de wijziging wordt op die grond afgewezen.
 
-- Voorkomen dat externe bijdragen veel tijd kosten om te reviewen.
-- Voorkomen dat pas in productie wordt opgemerkt dat de bestaande werking van een template is verstoord, door een bijdrage die alleen voordeel had voor externe gebruikers van de white-label template.
-- Voorkomen dat de makers van de template geen externe bijdragen meer willen accepteren, omdat die meer problemen opleveren dan voordeel bieden.
+Voorkomen dat externe bijdragen veel tijd kosten om te reviewen.
+Voorkomen dat pas in productie wordt opgemerkt dat de bestaande werking van een template is verstoord, door een bijdrage die alleen voordeel had voor externe gebruikers van de white-label template.
+Voorkomen dat de makers van de template geen externe bijdragen meer willen accepteren, omdat die meer problemen opleveren dan voordeel bieden.
 
 #### Acties
 
 Maak de template beschikbaar in de ['Themes' repository](https://github.com/nl-design-system/themes), zodat deze terug te vinden is in de [Storybook met alle NL Design System thema's](https://nl-design-system.github.io/themes/). Andere organisaties kunnen de templates vervolgens gebruiken.
 
-{/* TODO: Uitschrijven tijdens de dry-run, op basis van de stap 'Component beschikbaar voor visuele regressietests' in het Community stappenplan voor organisaties (componenten). */}
+{/* TODO: (dry-run) Uitschrijven tijdens de dry-run, op basis van de stap 'Component beschikbaar voor visuele regressietests' in het Community stappenplan voor organisaties (componenten). */}
 
 **🚩 Checkpoint**: Theme Storybook URL
 
 ### Beschikbaar in de NL Design System Figma bibliotheek
-
-{/* Gebaseerd op de componentstap met dezelfde naam (kernteam). */}
 
 **Door wie**: kernteam
 
@@ -503,7 +711,7 @@ De template kan met het Voorbeeld-thema gebruikt worden.
 Organisaties die de NL Design System Figma bibliotheek vanaf dat moment dupliceren, krijgen de template direct meegeleverd. Organisaties die de NL Design System Figma bibliotheek al hadden gedupliceerd, worden op basis van de [Figma changelog](/handboek/designer/figma-changelog) geïnformeerd over hoe ze deze template ook kunnen overnemen.
 
 - Kopieer de URL van de templatepagina door in Figma met de rechtermuisknop op de template in de sidebar te klikken en 'Copy link to page' te selecteren.
-- Plak de URL in de kolom 'Figma URL' van het projectbord van de organisatie van de template.
+- Plak de URL in de kolom 'Figma URL' van het [Community Templates projectbord op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates) van de template.
 - Had de gekozen organisatie zelf geen Figma template? Plak de URL dan ook in 'Figma URL organisatie'.
 
 **🚩 Checkpoint**: Figma URL NL Design System
@@ -518,7 +726,7 @@ Gebruikers kunnen herkennen dat de template klaar is om te gebruiken in eigen pr
 
 #### Acties
 
-- Verander de Status van het backlog issue in het organisatie projectenbord naar 'Community'.
+- Verander de Status van het backlog issue in het [Community Templates projectbord op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates) naar 'Community'.
 - Verander het label 'Help Wanted' van het backlog issue naar 'Community'.
 - Verander het label 'Help Wanted' van de GitHub Discussion naar 'Community'.
 - Voeg onderstaande tekst toe als comment aan de GitHub Discussion.
@@ -531,9 +739,7 @@ Help je mee hem te gebruiken, testen en input te verzamelen in deze discussion?
 
 **🚩 Checkpoint**: Status
 
-### Informatie van de template bijgewerkt op nldesignsystem.nl
-
-{/* TODO: Stappen uitschrijven aan de hand van de dry-run. Templates gebruiken geen component progress, zoals componenten in de stap 'Informatie van de component bijgewerkt op nldesignsystem.nl' in het Community stappenplan voor het kernteam. */}
+### (dry-run) Informatie van de template bijgewerkt op nldesignsystem.nl
 
 **Door wie**: kernteam
 
@@ -545,7 +751,7 @@ Op nldesignsystem.nl is de meest recente informatie van de template beschikbaar,
 
 :::tip[Tip]
 
-Voordat je de informatie van de template gaat bijwerken is het handig om te controleren of alle checkpoints op het Community bord op groen staan. Checkpoints 'nldesignsystem.nl' en 'promotie' mag je nu ook alvast op 'Done' zetten.
+Voordat je de informatie van de template gaat bijwerken is het handig om te controleren of alle checkpoints op het [Community Templates projectbord op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates) op groen staan. Zo weet je dat alle stappen tot deze stap aan toe doorlopen zijn.
 
 :::
 
@@ -565,6 +771,8 @@ build/update-template-{naam-template}-to-community-status
 ```
 build: update template {naam-template} to community status
 ```
+
+{/* TODO: (dry-run) Stappen uitschrijven aan de hand van de dry-run. Templates gebruiken geen component progress, zoals componenten in de stap 'Informatie van de component bijgewerkt op nldesignsystem.nl' in het Community stappenplan voor het kernteam. */}
 
 - Publiceer je branch naar GitHub om een pull request (PR) aan te maken.
 - Ga naar GitHub en gebruik de volgende opzet voor je PR:
@@ -604,11 +812,11 @@ Gebruikers aanmoedigen een nieuwe template toe te passen in hun eigen huisstijl,
 
 - Voeg het label '📣 Promotion' toe aan het backlog issue.
 
-#### Communityleden selecteren voor credits
+##### Communityleden selecteren voor credits
 
 Het kernteam selecteert communityleden om credits toe te kennen. Dit kan bijvoorbeeld de maintainer van Storybook zijn of de betrokken designer. Activiteit in de Discussion of commits in de code van de community template kunnen hierbij als basis dienen. Ook kan je kijken wie hier actief mee bezig is geweest in Slack. Vraag in het kernteam zo nodig wie bewust is van communityleden die aan de template hebben gewerkt.
 
-#### Slack
+##### Slack
 
 Plaats dit bericht in #nl-design-system en vul het aan waar nodig.
 
@@ -621,7 +829,7 @@ Met dank aan {persoon/personen} van {organisatie} is de template {naam-template}
 Help je mee {naam-template} naar Candidate te brengen? Dat doe je bijvoorbeeld door ons in de [GitHub Discussion voor de {naam-template} template]({url-github-discussion}) te laten weten waar je de {naam-template} template gebruikt.
 ```
 
-#### Heartbeat, Nieuwsbrief en LinkedIn
+##### Heartbeat, Nieuwsbrief en LinkedIn
 
 Vanuit het kernteam benaderen we de organisatie die de template heeft ontwikkeld. We vragen of zij de template tijdens een Heartbeat willen presenteren. Als dit niet mogelijk is, nemen wij als kernteam deze taak op ons.
 

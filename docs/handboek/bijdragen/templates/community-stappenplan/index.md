@@ -18,7 +18,7 @@ keywords:
 
 Deze template bestaat in de community. Om bij NL Design System als 'Community template' genoemd te worden, moet de template naast alle 'Help Wanted' criteria aan de volgende voorwaarden voldoen.
 
-<!-- Er kunnen meerdere community implementaties zijn die volledig voldoen, deze staan allemaal op de Community Templates borden op GitHub. -->
+Er kunnen meerdere community implementaties zijn die volledig voldoen, deze staan allemaal op de [Community Templates borden op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates).
 
 ## Definition of Done
 
@@ -38,7 +38,7 @@ Deze template bestaat in de community. Om bij NL Design System als 'Community te
 - Template documentatie beschikbaar voor developers
 - EUPL-1.2 licentie toegepast.
 - Documentatie heeft de Creative Commons 0 licentie (CC0).
-- Codebase gebruikt linting en automatische code-formatting NL Design System conventies.
+- Codebase gebruikt linting en automatische code formatting NL Design System conventies.
 
 ### 2. Template is beschikbaar voor hergebruik
 
