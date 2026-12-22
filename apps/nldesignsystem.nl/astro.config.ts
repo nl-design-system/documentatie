@@ -98,6 +98,9 @@ export default defineConfig({
     }),
     deadLinkChecker({
       assets: globSync('**/*', { cwd: '../../static' }),
+      // Audit reports list the sampled pages as they were on audit day; some no longer exist
+      ignoreSource: [/^\/toegankelijkheidsverklaring\/rapport-/],
+      // Miro is a redirect, so there is no actual route
       ignoreTarget: [/^\/miro$/],
     }),
     appendCSPToHTAccess(),

@@ -20,4 +20,4 @@ NL Design System richtlijnen:
 - [Toegankelijke instructies en beschrijvingen](/richtlijnen/formulieren/descriptions/)
 - [Toegankelijke formulieren](/richtlijnen/formulieren/)
 - [Toegankelijke foutmeldingen](/richtlijnen/formulieren/foutmeldingen/)
-- [Logische volgorde van informatie in een formulier](richtlijnen/formulieren/visueel-ontwerp/logische-volgorde/)
+- [Logische volgorde van informatie in een formulier](/richtlijnen/formulieren/visueel-ontwerp/logische-volgorde/)
