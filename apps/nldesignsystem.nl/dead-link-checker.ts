@@ -9,7 +9,7 @@ import { visit } from 'unist-util-visit';
  * Rehype plugin to find all links in the document and verify if they are dead
  * When they are, report them
  */
-function reportDeadLinks(
+export function reportDeadLinks(
   filepath: string,
   availablePaths: string[],
   ignore: RegExp[],
@@ -18,15 +18,19 @@ function reportDeadLinks(
 ) {
   return function plugin() {
     const normaliseTrailingSlash = (string: string) => `/${string}/`.replaceAll('//', '/');
-    const allPaths = availablePaths.map(normaliseTrailingSlash);
+    const allPaths = new Set(availablePaths.map(normaliseTrailingSlash));
 
     return function execute(tree: Root) {
       const deadLinks: string[] = [];
 
       visit(tree, 'element', function (node) {
         if (node.tagName !== 'a' || !node.properties['href']) return;
+        if (String(node.properties['href']).startsWith('#')) return;
 
-        const url = new URL(node.properties['href'], 'https://nldesignsystem.nl');
+        // Resolve against the page URL (without index.html, as the browser sees it), so relative and #hash links resolve like in a browser
+        const pageUrl = `https://nldesignsystem.nl/${filepath.replace(/index\.html$/, '')}`;
+        const url = new URL(node.properties['href'], pageUrl);
+
         if (url.origin !== 'https://nldesignsystem.nl') return;
 
         let isIgnored = false;
@@ -43,7 +47,7 @@ function reportDeadLinks(
         if (isIgnored) return;
 
         const pathname = normaliseTrailingSlash(url.pathname);
-        if (allPaths.includes(pathname) === false) {
+        if (!allPaths.has(pathname)) {
           deadLinks.push(url.pathname);
         }
       });
@@ -122,7 +126,7 @@ export const deadLinkChecker = (options: DeadLinkCheckerOptions) => {
         for await (const entry of glob('**/*.html', { cwd: dir })) {
           const isIgnoredFile = options?.ignoreSource?.some((regex) => Boolean(`/${entry}`.match(regex)));
 
-          if (isIgnoredFile === false) {
+          if (!isIgnoredFile) {
             const filepath = `${dir.pathname}${entry}`;
             const contents = await readFile(filepath, { encoding: 'utf-8' });
 
