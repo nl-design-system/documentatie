@@ -155,7 +155,7 @@ Vervolgens heb je drie opties:
 
 :::tip[Tip]
 
-Met implementatie bedoelen we bijvoorbeeld `mijn-omgeving-berichten-overzicht` of `utrecht-form-multistep`. Een specifiek type van een implementatie, bijvoorbeeld `utrecht-form-multistep--compact`, noemen we een variant.
+Met implementatie bedoelen we bijvoorbeeld `rhc-search` of `utrecht-homepage`. Specifieke types van een implementatie, bijvoorbeeld `rhc-search--filter` en `rhc-search--compact`, noemen we varianten.
 
 :::
 
@@ -206,14 +206,7 @@ De template kan gebruikt worden in een eigen huisstijl zonder extra code te schr
 
 #### Acties
 
-Controleer voor elk component of het uitwisselbaar is met een andere implementatie van hetzelfde component met minimaal de status Community. Bijvoorbeeld door een Amsterdam Button te vervangen door een Utrecht Button. De template moet blijven werken en er mag geen functionaliteit verloren gaan. Een component is niet uitwisselbaar als de template niet meer goed werkt door styling of logica die specifiek is voor de component van deze organisatie. Hoe kun je dit controleren?
-
-- Maak gebruik van de template, bijvoorbeeld in een codepen of lokaal in een eigen repository. Vervang een component met een van een andere organisatie, bijvoorbeeld de Amsterdam Button met de Utrecht Button. Controleer of er iets kapot gaat.
-- Kijk in de code van de template of er ergens rekening wordt gehouden met een specifiek component, bijvoorbeeld specifiek tokens van de Amsterdam Button, waardoor de Utrecht Button zich anders kan gedragen.
-
-Controleer voor elk component of de gebruikte implementatie minimaal de status Community heeft. Hoe kun je dit bijvoorbeeld doen?
-
-Bekijk de component, bijvoorbeeld een Amsterdam Button. Alle Button-implementaties met minimaal de status Community vind je op NL Design System in het menu Componenten. Ga daar naar Button en scroll naar 'Community implementaties'. Een implementatie met de status Community staat daar tussen de implementaties waarvan alle stappen zijn afgerond.
+Controleer dat er geen extra CSS gebruikt is in de template pagina, of laat in Storybook zien dat de pagina ook helemaal werkt zonder deze extra CSS.
 
 :::tip[Tip]
 
@@ -706,11 +699,11 @@ De template kan met het Voorbeeld-thema gebruikt worden.
 
 #### Acties
 
+- Maak de template in Figma beschikbaar, met NL Design System componenten en design tokens. Werkt jouw organisatie niet met Figma? Dan kan het kernteam helpen om de de template in Figma te maken.
 - Als kernteam nemen we de template over uit de Figma omgeving van de gekozen organisatie, inclusief de bijbehorende design tokens.
 - Plaats de template in de NL Design System Figma bibliotheek.
 - Voeg de template toe aan het Start-thema.
 - Voeg de template toe aan het Voorbeeld-thema.
-- Heeft de gekozen organisatie geen Figma template? Dan ontwikkelen we deze als kernteam zelf.
 
 Organisaties die de NL Design System Figma bibliotheek vanaf dat moment dupliceren, krijgen de template direct meegeleverd. Organisaties die de NL Design System Figma bibliotheek al hadden gedupliceerd, worden op basis van de [Figma changelog](/handboek/designer/figma-changelog) geïnformeerd over hoe ze deze template ook kunnen overnemen.
 
