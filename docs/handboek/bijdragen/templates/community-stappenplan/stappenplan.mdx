@@ -34,7 +34,9 @@ Gebruikers kunnen vanuit één plek alle belangrijkste informatie vinden over de
 
 #### Acties
 
-Heb je nog geen eigen [Community Templates projectbord op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates)? Vraag dan eerst aan het kernteam om er een aan te maken en volg daarna deze stappen.
+Gebruik de volgende stappen om deze template op jouw GitHub-projectboard te zetten, zodat je daarin de voortgang van je templates kunt bijhouden.
+
+Is dit je eerste Community-template? Dan heb je waarschijnlijk nog geen eigen [Community Templates projectbord op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates)? Vraag dan eerst aan [het kernteam](/contact/) om er een aan te maken en volg daarna deze stappen.
 
 1. Open het Community Templates projectbord op GitHub van de organisatie.
 2. Klik op de + icoon links onderaan de pagina om een template toe te voegen.
@@ -51,7 +53,9 @@ Heb je nog geen eigen [Community Templates projectbord op GitHub](https://github
 
 #### Doel
 
-Binnen de organisatie is de naam van de template consistent of herkenbaar. Een organisatie kan voor haar implementatie dezelfde of een andere naam gebruiken dan de naam van de template op de publieke backlog.
+Organisaties kunnen zelf een naam voor de template kiezen, die consistent met hun design system.
+
+Alle implementaties van een template zijn vindbaar via de standaard naam, zelfs als organisaties een andere naam gebruiken voor de template.
 
 #### Acties
 
@@ -75,9 +79,9 @@ De makers van de template kunnen gemakkelijk en snel controleren of alle codevoo
 
 #### Acties
 
-Vul de Storybook URL in van de default story in de CSS Storybook.
+Vul de Storybook URL in van de default story in de Storybook.
 
-Is er alleen een React Storybook? Zorg dan dat bij iedere story een HTML-codevoorbeeld beschikbaar is dat developers kunnen bekijken en overnemen zonder React-specifieke code. Vul de URL in waarop deze voorbeelden beschikbaar zijn.
+Zorg dan dat bij elke story een HTML-codevoorbeeld beschikbaar is dat developers kunnen bekijken en overnemen, onafhankelijk van het framework dat jij gebruikt. Vul de URL in waarop deze platform-onafhankelijke voorbeelden beschikbaar zijn.
 
 De Storybook omgeving moet te bekijken zijn zonder te hoeven inloggen.
 
@@ -93,7 +97,7 @@ Designers kunnen vanaf de NL Design System website met één klik de Figma templ
 
 #### Acties
 
-Kopieer de URL van de templatepagina door in Figma met de rechtermuisknop op de template in de sidebar te klikken en 'Copy link to page' te selecteren.
+Kopieer de URL van de templatepagina door in Figma met de rechtermuisknop op de template in de sidebar te klikken en 'Copy link to page' te selecteren. Plak de URL in het GitHub-projectbord.
 
 **🚩 Checkpoint**: Figma URL Organisatie
 
@@ -111,7 +115,7 @@ De keuzes die in de template zijn gemaakt, zijn navolgbaar doordat duidelijk is 
 
 #### Acties
 
-- Beschrijf welke doelgroep(en) de template gebruiken en in welke context.
+- Beschrijf welke doelgroep de template zouden gebruiken en in welke context.
 - Beschrijf de belangrijkste doelen die gebruikers met de template willen bereiken.
 - Beschrijf de belangrijkste gebruikssituaties. Maak concreet wat de gebruiker wil bereiken en in welke context. Beschrijf niet vooraf welke route de gebruiker moet volgen.
 - Beschrijf welke functionaliteit en informatie de template biedt om deze doelen te ondersteunen.
@@ -256,6 +260,8 @@ Organisaties kunnen de template gebruiken in meertalige websites en applicaties.
 
 Gebruikers die gebruikmaken van screenreaders of vertaalsoftware krijgen de content in de juiste taal aangeboden.
 
+Door hergebruik van microcopy zijn teksten in de user interface consistent, zodat de website beter te begrijpen is.
+
 #### Acties
 
 Controleer of alle teksten in de template vertaald kunnen worden.
@@ -317,7 +323,7 @@ Lees ook de documentatie over het HTML-attribuut [`translate`](https://developer
 
 #### Doel
 
-Gebruikers kunnen de template gebruiken op verschillende schermgroottes en apparaten, zonder dat zij functionaliteit of informatie missen.
+Gebruikers kunnen de template gebruiken op verschillende schermgroottes en apparaten, zonder dat ze functionaliteit of informatie missen.
 
 Gebruikers die inzoomen op een pagina kunnen de template blijven gebruiken.
 
@@ -472,12 +478,6 @@ Door gebruik te maken van Community componenten in de template, voldoet de imple
 - Controleer of aanvullende design tokens, bijvoorbeeld voor spacing, een mapping hebben naar basis-tokens. Zie de afspraken voor [design tokens](/handboek/huisstijl/design-tokens/).
 - Controleer of er geen huisstijl-specifieke waarden of hardcoded waarden zijn gebruikt die ervoor zorgen dat de template niet goed werkt met een ander thema.
 
-:::tip[Tip]
-
-Om te controleren of er design tokens zijn toegepast, kun je de 'Inspect' functie in je browser gebruiken. Wanneer je in de CSS verwijzingen ziet naar CSS-variabelen zoals `--{prefix-organisatie}-{naam-template}-background-color` of `--{prefix-organisatie}-{naam-template}-font-family`, kun je ervan uitgaan dat er design tokens zijn gebruikt.
-
-:::
-
 {/* TODO: (dry-run) Geef een duidelijk voorbeeld aan de hand van de dry-run. Dit is bijvoorbeeld niet hetzelfde als de PageComponent. */}
 
 :::tip[Tip]
@@ -531,7 +531,7 @@ Het is duidelijk dat de documentatie auteursrechtenvrij is, en niet dezelfde lic
 
 #### Acties
 
-Binnen het NL Design System werken we voor de documentatie met de [Creative Commons 0 licentie (CC0)](/open-source/cc0). Lees ook de uitleg over [open source en licenties](/handboek/kernteam/kwaliteitsaanpak/open-source/).
+Binnen NL Design System werken we voor de documentatie met de [Creative Commons 0 licentie (CC0)](/open-source/cc0). Lees ook de uitleg over [open source en licenties](/handboek/kernteam/kwaliteitsaanpak/open-source/).
 
 Check of de gekozen organisatie de CC0 licentie benoemt in het README.md bestand van de template in GitHub.
 

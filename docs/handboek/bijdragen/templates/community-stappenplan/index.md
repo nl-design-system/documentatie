@@ -16,9 +16,11 @@ keywords:
 
 # Community stappenplan voor templates
 
-Deze template bestaat in de community. Om bij NL Design System als 'Community template' genoemd te worden, moet de template naast alle 'Help Wanted' criteria aan de volgende voorwaarden voldoen.
+Met dit stappenplan werken we samen aan templates voor volledige webpagina's die gebouwd zijn met NL Design System, waar organisaties gelijk mee aan de slag kunnen. Het resultaat is een nieuwe template die gemakkelijk vindbaar is op de NL Design System website, die wordt gebouwd en onderhouden door de NL Design System Community.
 
-Er kunnen meerdere community implementaties zijn die volledig voldoen, deze staan allemaal op de [Community Templates borden op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates).
+De stappen helpen om templates te maken op een manier dat anderen kunnen vertrouwen op de kwaliteit, het mogelijk is samen te werken aan doorontwikkeling, en dat de template goed te gebruiken is in nieuwe situaties.
+
+Er kunnen meerdere implementaties zijn per template, deze staan allemaal op de [Community Templates borden op GitHub](https://github.com/orgs/nl-design-system/projects?query=is%3Aopen+Community+Templates).
 
 ## Definition of Done
 
