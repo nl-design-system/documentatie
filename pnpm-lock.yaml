@@ -411,8 +411,8 @@ importers:
         specifier: 1.0.1
         version: 1.0.1
       '@nl-design-system-community/clippy-components':
-        specifier: 3.15.0
-        version: 3.15.0
+        specifier: 3.16.1
+        version: 3.16.1
       '@nl-design-system-community/documentation-components':
         specifier: workspace:*
         version: link:../../packages/documentation-components
@@ -947,8 +947,8 @@ importers:
         specifier: 1.1.7
         version: 1.1.7(@babel/runtime@7.29.20)(react@18.3.1)
       '@nl-design-system-community/clippy-components':
-        specifier: 3.15.0
-        version: 3.15.0
+        specifier: 3.16.1
+        version: 3.16.1
       '@nl-design-system-community/design-tokens-schema':
         specifier: 2.9.0
         version: 2.9.0
@@ -1965,6 +1965,10 @@ packages:
   '@clack/prompts@1.9.0':
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
+
+  '@colordx/core@7.6.0':
+    resolution: {integrity: sha512-I0GzHX+4cH2kbCBk/qwbghnlKnmURE8X3TcSPPHpuwHnmIRQkusoll//W6gnXA19xcSe0uxxgm7t4MtU3KY71g==}
+    engines: {node: '>=18'}
 
   '@csstools/cascade-layer-name-parser@3.0.3':
     resolution: {integrity: sha512-9HiTRVY6yOywrAlBBlQ8KToKfwBlDmLNqTvh52BIe323BepJtFyWc+WQ4NnKWlTrvf3doP+EBOyAbnmFH/ay9Q==}
@@ -3157,8 +3161,11 @@ packages:
   '@nl-design-system-candidate/unordered-list-tokens@1.0.1':
     resolution: {integrity: sha512-tIbUKepABZicv6Y4CgRgJuyiD06DyQIwFMnny88MqKC9ehVV/JsKAeAVTv4xclTtE3R/DTMsCbCX6zuP75ZuGw==}
 
-  '@nl-design-system-community/clippy-components@3.15.0':
-    resolution: {integrity: sha512-gVJ4wAZqbLqj+21khqrXesdmpS88Lu/hzdkA5TEyOnyObmaX0UIVNSFeW1ZjO9sMVzhwB3SPICxRdDj256vyaQ==}
+  '@nl-design-system-community/clippy-components@3.16.1':
+    resolution: {integrity: sha512-vG74h0pzfxRfCM7j7XjeJbuWbt1Japft5eFO/ZsBHclYQFvzCJ073pYxcZB1AGdku1WmBZe9mVJiEzPehkIivQ==}
+
+  '@nl-design-system-community/design-tokens-schema@2.10.0':
+    resolution: {integrity: sha512-5dD7qTSfFR/tHjIL+IoL8FM+OOjSaHijTH/x4zVZh/+nRoOvCtL80zOe/60NJSoxZnCfAtBSvKpRH32yfaEnOQ==}
 
   '@nl-design-system-community/design-tokens-schema@2.9.0':
     resolution: {integrity: sha512-F697ai/D5i4991v2F3rfpv5rcNqd/0jHi6+p9XkUs+CjkLnIQUVBjp78QsGzU2srJr/9B1Zvh9iHbXwXAYT8tQ==}
@@ -3340,8 +3347,24 @@ packages:
     peerDependencies:
       prettier: '*'
 
+  '@projectwallace/color-sorter@9.0.0':
+    resolution: {integrity: sha512-yBHv8jSNWUG4KF/G+3AgA4dCR3M/KPSQ4xCTQTZMo2Gq3p0+9mCwavHVp3nJfUGpCFCgojcF3BbS+v8erYAYwg==}
+    engines: {node: '>=18.0.0'}
+
+  '@projectwallace/css-analyzer@10.2.0':
+    resolution: {integrity: sha512-GvDVzJ+4duVnq9bmrKqfrqOWlX5hd8tMt7xK9drtD9MtJ6DHPib3ryu57jPPs+BDcfdvf3jgkg3pbHcn/MrXEQ==}
+    engines: {node: '>=22.18.0', pnpm: '>=11.0.0'}
+
+  '@projectwallace/css-design-tokens@0.12.3':
+    resolution: {integrity: sha512-4LqdPJ2K4IsmxALNR1TPBkNryC/Zl8xKhXeFqSBtkSnFocs9yr57YX53b2wS4hGCVhJ+cpakEcLKu8db5a0r4g==}
+    engines: {node: '>=22', pnpm: '>=11.1.0'}
+
   '@projectwallace/css-parser@0.20.0':
     resolution: {integrity: sha512-DACi18aYryfiiEs/orFYB+1aE9uPkq8DmwwOkrKZydbwqPnP0hUl+0xESnIfbld2p2zF23ufJNfBZyV3HQD0/g==}
+    engines: {pnpm: '>=11.0.0'}
+
+  '@projectwallace/css-parser@0.20.1':
+    resolution: {integrity: sha512-l4xpTYqRpn1rnzAbTwIT2bqgvlYWyrWYox217MFXoV8Fv+UcRDuX9ewQywKfCaZZ60E5xpJ49PO3stoD5hzOOw==}
     engines: {pnpm: '>=11.0.0'}
 
   '@puppeteer/browsers@2.13.2':
@@ -10854,6 +10877,8 @@ snapshots:
       fast-wrap-ansi: 0.2.4
       sisteransi: 2.0.1
 
+  '@colordx/core@7.6.0': {}
+
   '@csstools/cascade-layer-name-parser@3.0.3(@csstools/css-parser-algorithms@4.0.3(@csstools/css-tokenizer@4.0.3))(@csstools/css-tokenizer@4.0.3)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
@@ -11946,7 +11971,7 @@ snapshots:
 
   '@nl-design-system-candidate/unordered-list-tokens@1.0.1': {}
 
-  '@nl-design-system-community/clippy-components@3.15.0':
+  '@nl-design-system-community/clippy-components@3.16.1':
     dependencies:
       '@amsterdam/design-system-css': 4.5.0
       '@gemeente-denhaag/iconbutton': 3.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -11970,7 +11995,7 @@ snapshots:
       '@nl-design-system-candidate/paragraph-tokens': 1.1.3
       '@nl-design-system-candidate/skip-link-css': 1.0.5
       '@nl-design-system-candidate/skip-link-tokens': 1.0.4
-      '@nl-design-system-community/design-tokens-schema': 2.9.0
+      '@nl-design-system-community/design-tokens-schema': 2.10.0
       '@nl-design-system-community/ma-navigation-bar-css': 0.0.1
       '@projectwallace/css-parser': 0.20.0
       '@tabler/icons': 3.55.0
@@ -11997,6 +12022,29 @@ snapshots:
     transitivePeerDependencies:
       - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-tokens'
+
+  '@nl-design-system-community/design-tokens-schema@2.10.0':
+    dependencies:
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-tokens': 3.0.0
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@nl-design-system-unstable/basis-design-tokens': 3.1.1
+      '@projectwallace/css-design-tokens': 0.12.3
+      '@projectwallace/css-parser': 0.20.0
+      colorjs.io: 0.7.1
+      dequal: 2.0.3
+      dlv: 1.1.3
+      dset: 3.1.4
+      es-toolkit: 1.53.2
+      zod: 4.6.7
 
   '@nl-design-system-community/design-tokens-schema@2.9.0':
     dependencies:
@@ -12186,7 +12234,24 @@ snapshots:
       make-synchronized: 0.8.0
       prettier: 3.8.1
 
+  '@projectwallace/color-sorter@9.0.0':
+    dependencies:
+      '@colordx/core': 7.6.0
+
+  '@projectwallace/css-analyzer@10.2.0':
+    dependencies:
+      '@projectwallace/css-parser': 0.20.1
+
+  '@projectwallace/css-design-tokens@0.12.3':
+    dependencies:
+      '@colordx/core': 7.6.0
+      '@projectwallace/color-sorter': 9.0.0
+      '@projectwallace/css-analyzer': 10.2.0
+      '@projectwallace/css-parser': 0.20.0
+
   '@projectwallace/css-parser@0.20.0': {}
+
+  '@projectwallace/css-parser@0.20.1': {}
 
   '@puppeteer/browsers@2.13.2(bare-buffer@3.7.4)(supports-color@7.2.0)':
     dependencies:
