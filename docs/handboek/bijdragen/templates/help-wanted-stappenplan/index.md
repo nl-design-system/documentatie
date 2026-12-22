@@ -23,12 +23,13 @@ Het Help Wanted stappenplan bestaat uit 2 fases. Elke fase wordt afgerond voorda
 <!-- ### TODO: verwijder en schrijf doel en uitkomst -->
 
 - Naam bepaald op basis van NL Design System naamgeving.
-- Template beschreven, inclusief het gebruikersdoel, en afbeelding beschikbaar gemaakt om de template duidelijk te maken.
+- Template kort beschreven, inclusief het gebruikersdoel.
+- Afbeelding beschikbaar als voorbeeld die de template visueel verduidelijkt.
 - Aangemaakt als een [GitHub Discussion](https://github.com/orgs/nl-design-system/discussions) om input uit de community te verzamelen.
 - In de [publieke backlog van NL Design System](https://github.com/nl-design-system/backlog/issues) opgenomen om voortgang op projectborden bij te houden.
 - Nut van de template is onderbouwd door voorbeelden uit de praktijk waaruit blijkt dat de template voor meerdere organisaties bruikbaar is.
 - Nut van de template is waar mogelijk onderbouwd met beschikbare inzichten, zoals gebruikersonderzoek en praktijkervaringen.
-- Nut van de template is door het kernteam bevestigd.
+- Template is door het kernteam geaccepteerd.
 
 <!-- ### Doel -->
 
