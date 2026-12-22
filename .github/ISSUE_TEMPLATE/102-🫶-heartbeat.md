@@ -1,12 +1,11 @@
 ---
 name: Community - 🫶 Heartbeat
 about: Omschrijving van een Heartbeart op een specifieke dag
-title: Heartbeat [datum]
+title: Heartbeat [datum] om [tijd]
 labels:
-  - designer relations
-  - developer relations
+  - Story
   - event
-type: Task
+type: Story
 ---
 
 Volg de [Draft Documentatie Heartbeat](https://codefornl.slack.com/docs/T68FXPFQV/F08FL9TCTT9) met uitgebreide informatie.
