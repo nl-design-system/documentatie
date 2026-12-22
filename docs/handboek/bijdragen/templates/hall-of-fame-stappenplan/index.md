@@ -20,8 +20,8 @@ Feedback van eindgebruikers, designers, developers, toegankelijkheiddspecialiste
 
 ## Definition of Done
 
-- Template is door 2 of meer organisaties getest op toegankelijkheid.
-- Template is door 2 of meer organisaties gebruikt in productie.
+- Websites die gemaakt zijn met de Candadate-template zijn door 2 of meer organisaties gebruikt in productie.
+- De websites zijn getest op toegankelijkheid, en alle gevonden problemen zijn gedeeld met het kernteam.
 - Template maakt alleen gebruik van Candidate en Hall of Fame componenten.
 - Happy en non-happy flows zijn gedocumenteerd, ontwikkeld in Storybook en getest in end-to-end tests.
 - Do's en dont's voor het gebruik van de template zijn gedocumenteerd.
