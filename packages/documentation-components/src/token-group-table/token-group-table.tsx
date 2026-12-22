@@ -33,7 +33,7 @@ export const TokenGroupTable = ({ children, path, tokens }: PropsWithChildren<To
   return (
     <clippy-token-group-table
       actions-label="Acties"
-      copy-label="Kopieër"
+      copy-label="Kopieer"
       example-label="Voorbeeld"
       name-label="Naam"
       path={path}
