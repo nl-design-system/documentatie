@@ -54,7 +54,8 @@
     "@nl-design-system-candidate/paragraph-react": "2.2.2",
     "@nl-design-system-candidate/skip-link-css": "1.0.5",
     "@nl-design-system-candidate/skip-link-react": "1.1.7",
-    "@nl-design-system-community/design-tokens-schema": "2.1.0",
+    "@nl-design-system-community/clippy-components": "3.16.1",
+    "@nl-design-system-community/design-tokens-schema": "2.9.0",
     "@nl-design-system-community/documentation-i18n": "workspace:*",
     "@nl-design-system-community/documentation-index": "workspace:*",
     "@nl-design-system-community/documentation-markdown-plugins": "workspace:*",
@@ -62,7 +63,7 @@
     "@nl-design-system-community/ma-task-list-css": "0.1.0",
     "@nl-design-system-community/ma-task-list-react": "0.1.0",
     "@nl-design-system-community/wcag-data": "workspace:*",
-    "@nl-design-system-unstable/voorbeeld-design-tokens": "14.0.1",
+    "@nl-design-system-unstable/voorbeeld-design-tokens": "17.0.0",
     "@rijkshuisstijl-community/card-css": "1.0.0",
     "@rijkshuisstijl-community/card-react": "1.0.0",
     "@tabler/icons-react": "3.36.1",
@@ -125,7 +126,8 @@
     "prismjs": "1.30.0",
     "react-hook-form": "7.71.1",
     "react-markdown": "10.1.0",
-    "unist-util-visit": "5.1.0"
+    "unist-util-visit": "5.1.0",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@astrojs/markdown-remark": "7.3.4",

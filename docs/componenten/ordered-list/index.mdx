@@ -75,6 +75,8 @@ import Markdown from "@nl-design-system-community/documentation-components/src/m
 import Usage from "./\_usage.md";
 
 import { DesignTokens } from "@nl-design-system-community/documentation-components/src/components/DesignTokens";
+import { TokenGroupTable } from "@nl-design-system-community/documentation-components/src/token-group-table/token-group-table";
+import voorbeeldTokens from "@nl-design-system-unstable/voorbeeld-design-tokens/dist/tokens.json";
 
 import tokens from "@nl-design-system-candidate/ordered-list-tokens";
 
@@ -141,7 +143,9 @@ export const component = componentProgress.find((item) => item.number === issueN
 
 ## Design tokens
 
-<DesignTokens tokens={tokens} />
+<TokenGroupTable path="nl.ordered-list" tokens={voorbeeldTokens}>
+  <DesignTokens tokens={tokens} />
+</TokenGroupTable>
 
 ## Veel gemaakte fouten bij het inzetten van Ordered List
 
