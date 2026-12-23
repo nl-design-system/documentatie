@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime.BLXQ4ufn.js";import{t}from"./react.CuCxQ_pC.js";import{t as n}from"./jsx-runtime.XsnrO88c.js";var r=e(t(),1),i=n(),a=({children:e})=>{let t=r.useRef(null);return r.useEffect(()=>{t.current?.setAttribute(`style`,`background-color: red`)},[]),i.jsx(`div`,{ref:t,children:e})};export{a as DivWithStyle};

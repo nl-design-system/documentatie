@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime.BLXQ4ufn.js";import{t}from"./react.CuCxQ_pC.js";import"./paragraph.BtoD2uA8.js";var n=e(t(),1);function r(){let[e,t]=n.useState();return n.useEffect(()=>t(!0),[]),e}export{r as t};
