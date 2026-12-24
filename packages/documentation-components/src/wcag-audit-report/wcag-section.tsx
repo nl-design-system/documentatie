@@ -105,8 +105,9 @@ export const getAuditResultOutcome = (auditResults: Assertion[]): OutcomeId => {
 export interface WcagAuditResultsProps {
   auditResults: Assertion[];
   outcomeMapping: { [index: string]: string };
+  headingLevel: 1 | 2 | 3 | 4 | 5 | 6;
 }
-export const WcagAuditResults = ({ auditResults = [], outcomeMapping }: WcagAuditResultsProps) => {
+export const WcagAuditResults = ({ auditResults = [], headingLevel, outcomeMapping }: WcagAuditResultsProps) => {
   const state = getAuditResultOutcome(auditResults);
 
   const failedResults = Array.isArray(auditResults)
@@ -121,14 +122,11 @@ export const WcagAuditResults = ({ auditResults = [], outcomeMapping }: WcagAudi
       </Paragraph>
       {failedResults.length >= 1 && (
         <FormField invalid>
-          <Paragraph>
-            <b>
-              {failedResults.length === 1
-                ? t('wcagEvaluation.issue_found_singular')
-                : t('wcagEvaluation.issues_found_multiple')}
-              :
-            </b>
-          </Paragraph>
+          <Heading level={headingLevel}>
+            {failedResults.length === 1
+              ? t('wcagEvaluation.issue_found_singular')
+              : t('wcagEvaluation.issues_found_multiple')}
+          </Heading>
           {Array.isArray(auditResults) && auditResults.length > 1 ? (
             <UnorderedList>
               {auditResults.map((auditSample, index) => (

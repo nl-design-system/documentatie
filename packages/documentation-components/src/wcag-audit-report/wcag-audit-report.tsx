@@ -262,9 +262,11 @@ export const AuditRapport = ({
         conformanceTarget={conformanceTarget}
         successCriteria={targetSc}
       >
-        <Paragraph>
-          <Markdown className="ma-flow">{evaluation.reportFindings.summary}</Markdown>
-        </Paragraph>
+        {evaluation.reportFindings.summary ? (
+          <Paragraph>
+            <Markdown className="ma-flow">{evaluation.reportFindings.summary}</Markdown>
+          </Paragraph>
+        ) : null}
       </WcagSummary>
       {technicalAuditContent}
       <section>
@@ -310,40 +312,45 @@ export const AuditRapport = ({
           {t('wcagEvaluation.results_per_criterion_title')}
         </Heading>
         {/* TODO: Implement toggle button with web component */}
-        <div className="todo-filter-button-group" hidden>
-          <ActionGroup>
-            <Button
-              aria-expanded="true"
-              onClick={(evt) => {
-                if (evt.target instanceof HTMLElement) {
-                  let expanded = evt.target.getAttribute('aria-expanded') === 'true';
+        {/* eslint-disable-next-line no-constant-binary-expression */}
+        {false && (
+          <div className="todo-filter-button-group">
+            <ActionGroup>
+              <Button
+                aria-expanded="true"
+                onClick={(evt) => {
+                  if (evt.target instanceof HTMLElement) {
+                    let expanded = evt.target.getAttribute('aria-expanded') === 'true';
 
-                  expanded = !expanded;
+                    expanded = !expanded;
 
-                  document.body.classList.toggle('todo-only-wcag-sc-failed', !expanded);
-                  evt.target.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-                  evt.target.classList.toggle('utrecht-button--pressed', expanded);
-                  evt.target.textContent = expanded
-                    ? t('wcagEvaluation.only_show_does_not_suffice')
-                    : t('wcagEvaluation.show_all');
+                    document.body.classList.toggle('todo-only-wcag-sc-failed', !expanded);
+                    evt.target.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+                    evt.target.classList.toggle('utrecht-button--pressed', expanded);
+                    evt.target.textContent = expanded
+                      ? t('wcagEvaluation.only_show_does_not_suffice')
+                      : t('wcagEvaluation.show_all');
 
-                  const visibleSectionSelector = expanded ? '.todo-section--wcag-sc' : '.todo-section--wcag-sc-failed';
+                    const visibleSectionSelector = expanded
+                      ? '.todo-section--wcag-sc'
+                      : '.todo-section--wcag-sc-failed';
 
-                  evt.target.setAttribute('aria-describedby', 'filter-button-group-status');
+                    evt.target.setAttribute('aria-describedby', 'filter-button-group-status');
 
-                  const toggleButtonStatus = document.getElementById('filter-button-group-status');
-                  const visibleSectionLength = document.querySelectorAll(visibleSectionSelector).length;
-                  if (toggleButtonStatus) {
-                    toggleButtonStatus.textContent = `${visibleSectionLength} succescriteria zichtbaar`;
+                    const toggleButtonStatus = document.getElementById('filter-button-group-status');
+                    const visibleSectionLength = document.querySelectorAll(visibleSectionSelector).length;
+                    if (toggleButtonStatus) {
+                      toggleButtonStatus.textContent = `${visibleSectionLength} succescriteria zichtbaar`;
+                    }
                   }
-                }
-              }}
-            >
-              {t('wcagEvaluation.only_show_does_not_suffice')}
-            </Button>
-          </ActionGroup>
-          <Paragraph role="status" id="filter-button-group-status"></Paragraph>
-        </div>
+                }}
+              >
+                {t('wcagEvaluation.only_show_does_not_suffice')}
+              </Button>
+            </ActionGroup>
+            <Paragraph role="status" id="filter-button-group-status"></Paragraph>
+          </div>
+        )}
         <section>
           {targetSc.toSorted(successCriteriumSort).map((item) => {
             const title = lang === 'nl' ? item.nl.title : item.title;
@@ -359,7 +366,7 @@ export const AuditRapport = ({
                 print={print}
                 outcome={getAuditResultOutcome(auditResults[url] || [])}
               >
-                <WcagAuditResults auditResults={auditResults[url]} outcomeMapping={outcomeMapping} />
+                <WcagAuditResults auditResults={auditResults[url]} outcomeMapping={outcomeMapping} headingLevel={4} />
                 {lang === 'nl' && <WcagSection successCriterion={sc} />}
               </WcagScSection>
             );
