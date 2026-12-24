@@ -42,7 +42,7 @@ Het hebben van een ‘slashed-zero’ is handig. Zo kan men het cijfer 0 en de l
 
 ![Afgebeeld is twee keer het getal 67.890. Bij het eerste voorbeeld wordt er geen gebruik gemaakt van een slashed zero. Bij het twee voorbeeld wel.](https://raw.githubusercontent.com/nl-design-system/documentatie/assets/richtlijnen_stijl_typografie_slashed-zero.png)
 
-#### Vetgedrukt
+### Vetgedrukt
 
 Gebruik alleen lettertypes die zijn ontworpen voor goede leesbaarheid wanneer letters vetgedrukt ofwel `bold` zijn. Als je met CSS een eigen font gebruikt, dan moet je ook `font-weight` noemen. Gebruik in je site alleen `font-weight` waarvoor je ook echt een webfont hebt.
 
@@ -67,7 +67,7 @@ h3 {
 
 Soms wordt een lettertype aangeleverd met CSS-code waarin voor hetzelfde lettertype verschillende namen zijn gebruikt. Gebruik dan niet de naam zoals die is aangeleverd, maar pas de code aan zodat elke `@font-face` dezelfde `font-family` heeft.
 
-**Niet doen:**
+Niet doen:
 
 ```css
 /* Niet gebruiken is foute code */
@@ -94,7 +94,7 @@ h1 {
 
 Sommige gebruikers kiezen ervoor om alle tekst op hun scherm vetgedrukt te maken. In plaats van een beter leesbare pagina, krijgen zij door bovenstaande code een automatische bold variant van `GovernmentFont` in tegenstelling tot de speciaal ontworpen `GovernmentFontBold`.
 
-**Wel doen:**
+Wel doen:
 
 ```css
 @font-face {
@@ -128,7 +128,7 @@ Gebruik `font-smoothing` ook niet om de dikte van de tekst te optimaliseren, ver
 
 Alleen als je een <i lang="en">pixel font</i> gebruikt mag je daar `font-smoothing: none` voor gebruiken.
 
-**Niet doen:**
+Niet doen:
 
 ```css
 /* Niet gebruiken is foute code */
@@ -138,7 +138,7 @@ Alleen als je een <i lang="en">pixel font</i> gebruikt mag je daar `font-smoothi
 }
 ```
 
-**Wel doen:**
+Wel doen:
 Verwijder alle code om `font-smoothing` aan te passen. Zit de code in een externe library waar je niet makkelijk enkele regels kunt verwijderen? Dan kun je misschien CSS toevoegen om het ongedaan te maken.
 
 ```css

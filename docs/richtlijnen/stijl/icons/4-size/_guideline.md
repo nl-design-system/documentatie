@@ -6,7 +6,7 @@ Hoewel een iconenset op een bepaald grid wordt ontworpen kan het icoon wel op ve
 
 Functionele iconen worden vaak ontworpen en toegepast op een formaat van 16×16, 24×24 of 32×32. Deze formaten sluiten mooi aan bij het veelal toegepaste 8pt grid voor ruimte en de standaard browser lettergroote van 16px. Een evenwichtige balans van icoon en lettergrootte zou dan kunnen zijn lettergrootte 16px met een icoon van 24px. Of een lettergrootte 26px met een icoon van 32px.
 
-**Grootte als design token**
+## Grootte als design token
 
 Voor de grootte van functionele iconen kun je een common token zoals `basis.size.icon.md` inzetten. Op die manier kun je in 1 keer alle functionele iconen op component niveau in formaat aanpassen. Voor [Toptaak iconen](/richtlijnen/stijl/iconen/toptaak-iconen) zou dit een common token zoals `basis.size.icon.3xl` kunnen zijn.
 
