@@ -20,3 +20,8 @@ export const siteLang = 'nl';
 export const siteDir = 'ltr';
 
 export const twitterCard = 'summary_large_image';
+
+/**
+ * Display authoring tools, for example in a test environment.
+ */
+export const siteAuthoringTools = ['1', 'true'].includes(process.env['ENABLE_AUTHORING_TOOLS'] ?? '');
