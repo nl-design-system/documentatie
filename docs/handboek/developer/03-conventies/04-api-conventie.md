@@ -146,7 +146,7 @@ const ExampleButton = ({ children, className }) => <p className={clsx("example-b
 
 Als een prop een vaste set geldige waarden heeft, gebruik dan een union type in plaats van `string`. Dit geeft gebruikers directe feedback van de editor (autocomplete, typechecking) en voorkomt ongeldige waarden.
 
-**Vermijd:**
+Vermijd:
 
 ```tsx
 interface ButtonProps {
@@ -154,7 +154,7 @@ interface ButtonProps {
 }
 ```
 
-**Gebruik dit:**
+Gebruik dit:
 
 ```tsx
 type ButtonSize = "sm" | "md" | "lg";

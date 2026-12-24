@@ -1,5 +1,6 @@
 /* TODO: Remove global styling for `kbd` element */
-kbd,
+/* `<kbd><samp>Edit</samp></kbd>` is for UI elements */
+kbd:not(:has(samp)),
 .ma-user-input-badge {
   background-color: var(--ma-user-input-badge-background-color);
   border: var(--ma-user-input-badge-border-width, 1px) solid var(--ma-user-input-badge-border-color);

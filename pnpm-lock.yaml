@@ -433,7 +433,7 @@ importers:
         version: 1.0.0
       '@rijkshuisstijl-community/card-react':
         specifier: 1.0.0
-        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@utrecht/accordion-css':
         specifier: 4.0.1
         version: 4.0.1
@@ -609,6 +609,9 @@ importers:
       '@lhci/cli':
         specifier: 0.15.1
         version: 0.15.1(bare-buffer@3.7.4)(supports-color@7.2.0)
+      '@nl-design-system-community/clippy-a11y-validator':
+        specifier: 1.3.1
+        version: 1.3.1(@babel/runtime@7.28.6)(@types/react@18.3.27)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@nl-design-system-community/documentation-i18n':
         specifier: workspace:*
         version: link:../../packages/documentation-i18n
@@ -629,7 +632,7 @@ importers:
         version: 10.4.2
       '@testing-library/jest-dom':
         specifier: 7.0.1
-        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@testing-library/react':
         specifier: 16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.27))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -734,7 +737,7 @@ importers:
         version: 8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+        version: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   apps/praatmee.codefor.nl:
     dependencies:
@@ -981,7 +984,7 @@ importers:
         version: 1.0.0
       '@rijkshuisstijl-community/card-react':
         specifier: 1.0.0
-        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@tabler/icons-react':
         specifier: 3.36.1
         version: 3.36.1(react@18.3.1)
@@ -1183,7 +1186,7 @@ importers:
         version: 10.4.2
       '@testing-library/jest-dom':
         specifier: 7.0.1
-        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@testing-library/react':
         specifier: 16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.27))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -1243,7 +1246,7 @@ importers:
         version: 5.1.2(esbuild@0.28.2)(rolldown@1.5.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+        version: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   packages/documentation-i18n:
     dependencies:
@@ -1325,7 +1328,7 @@ importers:
         version: 6.0.3
       vitest:
         specifier: 4.1.11
-        version: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+        version: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   packages/nlds-design-tokens:
     dependencies:
@@ -3161,14 +3164,36 @@ packages:
   '@nl-design-system-candidate/unordered-list-tokens@1.0.1':
     resolution: {integrity: sha512-tIbUKepABZicv6Y4CgRgJuyiD06DyQIwFMnny88MqKC9ehVV/JsKAeAVTv4xclTtE3R/DTMsCbCX6zuP75ZuGw==}
 
+  '@nl-design-system-community/clippy-a11y-validator@1.3.1':
+    resolution: {integrity: sha512-gTdx/Pe7+JUt8QJk3jlfesB53PoiuOWJjHy3RfqUrB5h2ViLCJ1GupYj8NCxqqj+G56idPsGXZAVKc51R6JFug==}
+    hasBin: true
+
   '@nl-design-system-community/clippy-components@3.16.1':
     resolution: {integrity: sha512-vG74h0pzfxRfCM7j7XjeJbuWbt1Japft5eFO/ZsBHclYQFvzCJ073pYxcZB1AGdku1WmBZe9mVJiEzPehkIivQ==}
+
+  '@nl-design-system-community/design-tokens-schema@2.1.0':
+    resolution: {integrity: sha512-CZDR2CNbLxrt8y5kD3YjopszbZyaEd8fgBUsQMEJmaA+248NL4urcWAXSrNlQkc92mWrdhlWP+U0Nsyjb3NNaQ==}
 
   '@nl-design-system-community/design-tokens-schema@2.10.0':
     resolution: {integrity: sha512-5dD7qTSfFR/tHjIL+IoL8FM+OOjSaHijTH/x4zVZh/+nRoOvCtL80zOe/60NJSoxZnCfAtBSvKpRH32yfaEnOQ==}
 
   '@nl-design-system-community/design-tokens-schema@2.9.0':
     resolution: {integrity: sha512-F697ai/D5i4991v2F3rfpv5rcNqd/0jHi6+p9XkUs+CjkLnIQUVBjp78QsGzU2srJr/9B1Zvh9iHbXwXAYT8tQ==}
+
+  '@nl-design-system-community/documentation-components@2.0.0':
+    resolution: {integrity: sha512-0xRfdxxvLr2kphgkA8xAYliTJKOthkauQ//Efuqnu3prXpPwd7YGVx4qrONS12NbyfD6oHxlupTIjXSiw5HfZQ==}
+    peerDependencies:
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
+
+  '@nl-design-system-community/documentation-i18n@0.0.0':
+    resolution: {integrity: sha512-0kOsaMYpkKsjB9ohHAww1msXeTgsvOTxxjEAy0GJttsaLmelQ9d9Fy1h1BRWoPcfIc6AKzj5K52IdSoadjSh0w==}
+
+  '@nl-design-system-community/documentation-index@0.0.0':
+    resolution: {integrity: sha512-wYsPsqWuxEDOmLA7fZCpBgqhjkZIWWnmW2oQ+f9vU0eACqb4h6U4X0Wq2H/FJ0T2ZIU96OcbpbgGWdGum9BJDQ==}
+
+  '@nl-design-system-community/documentation-markdown-plugins@0.0.0':
+    resolution: {integrity: sha512-5LnkXXGnD/qfk9EK63NwqNP/22g8jz3DMgBGmMoBXn5yU5sklkm+7kr7ebuZP44DCbf2C4hMz5M9P5i2Jw2iIw==}
 
   '@nl-design-system-community/editor-react@1.2.0':
     resolution: {integrity: sha512-ilO1nIK1iagNUbtQvkySBk6gmgbEfaRdAqI2POkWI81ZgxAbKnkct5DgL2X9bZdMRjHDgQFsdLqE+T+WBb3ULA==}
@@ -3197,11 +3222,17 @@ packages:
   '@nl-design-system-unstable/basis-design-tokens@3.1.1':
     resolution: {integrity: sha512-eENh3scHg7ZXGERZy9SL7wdVi56sg1gqnSEAhC2QpWf60pd5p3FClPoQTI4/hISFnpFKvlHLsl4xJgjT/gLsmg==}
 
+  '@nl-design-system-unstable/documentation@2.2.1':
+    resolution: {integrity: sha512-VJjTLbNUYTNTB86KrTajLQgUZ1+9yeauRLZkBWOJXDDPKnKnShPs48MfGSMABzmSvU3Lo5qm2qCLbXS2O15vjQ==}
+
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2':
     resolution: {integrity: sha512-nIgtDusYF1UpiefHojQCJ7BhT3dlH5xBDGfB0j4MG9WlJaFK4rXuSpZMWlpmxe6KgRotUXL6k5QLbJ6aGCVZxg==}
 
   '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0':
     resolution: {integrity: sha512-VFHnPZaFQCr5AvabF96DI+Gz3XXWA5wOYI7I1HCCIXt/qek6eFj7v82GpsIzgt4ErWdbrkyXBUGQDjg//F4eJQ==}
+
+  '@nl-design-system/component-progress@1.1.21':
+    resolution: {integrity: sha512-NPwFLi2MAP1mv9qV61MzFag8B8p6xNIBNEev2OQPe5xdF/qm5bD+CSKCySiwyb02y9oceqo5VpbXkK1goKy13g==}
 
   '@nl-design-system/component-progress@1.1.24':
     resolution: {integrity: sha512-oHGBraPYqXvR6TLq6U8EBb+VaQNTbtn+zxiHEEihXttkeIHDw4w36uFrFfJ6BsnisHy6zUpZ9RivccrDFV2aVw==}
@@ -3358,6 +3389,9 @@ packages:
   '@projectwallace/css-design-tokens@0.12.3':
     resolution: {integrity: sha512-4LqdPJ2K4IsmxALNR1TPBkNryC/Zl8xKhXeFqSBtkSnFocs9yr57YX53b2wS4hGCVhJ+cpakEcLKu8db5a0r4g==}
     engines: {node: '>=22', pnpm: '>=11.1.0'}
+
+  '@projectwallace/css-parser@0.13.11':
+    resolution: {integrity: sha512-UHGmnSX7u84IMWOuAiIf8YqHDirb6MXWriiHFPBJK3QqIEK5BuJ0R2/P42mWbcW2hZf25Kqwya8I6WDeFBL3XQ==}
 
   '@projectwallace/css-parser@0.20.0':
     resolution: {integrity: sha512-DACi18aYryfiiEs/orFYB+1aE9uPkq8DmwwOkrKZydbwqPnP0hUl+0xESnIfbld2p2zF23ufJNfBZyV3HQD0/g==}
@@ -3992,6 +4026,12 @@ packages:
 
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
+
+  '@types/whatwg-mimetype@3.0.2':
+    resolution: {integrity: sha512-c2AKvDT8ToxLIOUlN51gTiHXflsfIFisS4pO7pDPoKouJCESkhZnEy623gwP9laCy5lnLDAw1vAzu2vM2YLOrA==}
+
+  '@types/ws@8.18.2':
+    resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
   '@types/yauzl@2.10.3':
     resolution: {integrity: sha512-oJoftv0LSuaDZE3Le4DbKX+KS9G36NzOeSap90UIK0yMA/NhKJhqlSGtNDORNRaIbQfzjXDrQa0ytJ6mNRGz/Q==}
@@ -5364,6 +5404,10 @@ packages:
   buffer-crc32@0.2.13:
     resolution: {integrity: sha512-VO9Ht/+p3SN7SKWqcrgEzjGbRSJYTx+Q1pTQC0wrWqHx0vpJraQ6GtHx8tvcg1rlK1byhU5gccxgOgj7B0TDkQ==}
 
+  buffer-image-size@0.6.4:
+    resolution: {integrity: sha512-nEh+kZOPY1w+gcCMobZ6ETUp9WfibndnosbpwB1iJk/8Gt5ZF2bhS6+B6bPYz424KtwsR6Rflc3tCz1/ghX2dQ==}
+    engines: {node: '>=4.0'}
+
   buffer@6.0.3:
     resolution: {integrity: sha512-FTiCpNxtwiZZHEZbcbTIcZjERVICn9yq/pDFkTl95/AxzD1naBctN7YO68riM/gLSDY7sdrMby8hofADYuuqOA==}
 
@@ -5573,6 +5617,9 @@ packages:
 
   colorjs.io@0.5.2:
     resolution: {integrity: sha512-twmVoizEW7ylZSN32OgKdXRmo1qg+wT5/6C3xu5b9QsWzSFAhHLn2xd8ro0diCsKfCj1RdaTP/nrcW+vAoQPIw==}
+
+  colorjs.io@0.6.1:
+    resolution: {integrity: sha512-8lyR2wHzuIykCpqHKgluGsqQi5iDm3/a2IgP2GBZrasn2sBRkE4NOGsglZxWLs/jZQoNkmA/KM/8NV16rLUdBg==}
 
   colorjs.io@0.7.1:
     resolution: {integrity: sha512-LY7OHnJZxHwT5UlzNa9bbhHHDbzB6yE5+3MIPwJEQKRvSCt/T4G7epsj+9j2BExUIIfXFIJGsIXUKdfrK9Q5tA==}
@@ -6527,6 +6574,10 @@ packages:
 
   h3@1.15.11:
     resolution: {integrity: sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg==}
+
+  happy-dom@21.0.4:
+    resolution: {integrity: sha512-tFm+GaLBgo6o0awHnvHaNoraVo27qJ+2tZEtZ+cIa08hXbeitrxAJajLI05hsUy/2/YTKcUjQYzHe5mCcraLBw==}
+    engines: {node: '>=20.0.0'}
 
   hard-rejection@2.1.0:
     resolution: {integrity: sha512-VIZB+ibDhx7ObhAe7OVtoEbuP4h/MuOTHJ+J8h/eBXotJYl0fBgR72xDFCKgIh22OJZIOVNxBMWuhAr10r8HdA==}
@@ -9859,6 +9910,10 @@ packages:
   whatwg-fetch@3.6.20:
     resolution: {integrity: sha512-EqhiFU6daOA8kpjOWTL0olhVOF3i7OrFzSYiGsEMB8GcXS+RrzauAERX65xMeNWVqxA6HXH2m69Z9LaKKdisfg==}
 
+  whatwg-mimetype@3.0.0:
+    resolution: {integrity: sha512-nt+N2dzIutVRxARx1nghPKGv1xHikU7HKdfafKkLNLindmPU/ch3U31NOCGGA/dmPcmb1VlofO0vnKAcsm0o/Q==}
+    engines: {node: '>=12'}
+
   whatwg-mimetype@4.0.0:
     resolution: {integrity: sha512-QaKxh0eNIi2mE9p2vEdzfagOKHCcj1pJ56EEHGQOVxp8r9/iszLUUV7v89x9O1p/T+NlTM5W7jW6+cz4Fq1YVg==}
     engines: {node: '>=18'}
@@ -10061,6 +10116,9 @@ packages:
 
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
+
+  zod@4.3.6:
+    resolution: {integrity: sha512-rftlrkhHZOcjDwkGlnUtZZkvaPHCsDATp4pGpuOOMDaTdDDXF91wuVDJoWoPsKX/3YPQ5fHuF3STjcYyKr+Qhg==}
 
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
@@ -11971,6 +12029,27 @@ snapshots:
 
   '@nl-design-system-candidate/unordered-list-tokens@1.0.1': {}
 
+  '@nl-design-system-community/clippy-a11y-validator@1.3.1(@babel/runtime@7.28.6)(@types/react@18.3.27)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+    dependencies:
+      '@clack/prompts': 1.9.0
+      '@nl-design-system-unstable/documentation': 2.2.1(@babel/runtime@7.28.6)(@types/react@18.3.27)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      diff: 9.0.0
+      happy-dom: 21.0.4
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+      - '@babel/runtime'
+      - '@types/react'
+      - '@vitest/browser'
+      - bufferutil
+      - date-fns
+      - react-vega
+      - supports-color
+      - utf-8-validate
+      - vega
+      - vite
+      - vitest
+
   '@nl-design-system-community/clippy-components@3.16.1':
     dependencies:
       '@amsterdam/design-system-css': 4.5.0
@@ -12023,6 +12102,25 @@ snapshots:
       - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-tokens'
 
+  '@nl-design-system-community/design-tokens-schema@2.1.0':
+    dependencies:
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-tokens': 2.0.4
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@projectwallace/css-parser': 0.13.11
+      colorjs.io: 0.6.1
+      dequal: 2.0.3
+      dlv: 1.1.3
+      zod: 4.3.6
+
   '@nl-design-system-community/design-tokens-schema@2.10.0':
     dependencies:
       '@nl-design-system-candidate/button-tokens': 1.0.0
@@ -12068,6 +12166,136 @@ snapshots:
       es-toolkit: 1.53.2
       zod: 4.6.7
 
+  '@nl-design-system-community/documentation-components@2.0.0(@babel/runtime@7.28.6)(@types/react@18.3.27)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+    dependencies:
+      '@amsterdam/design-system-css': 4.4.0
+      '@amsterdam/design-system-react': 4.4.0(@amsterdam/design-system-css@4.4.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gemeente-denhaag/iconbutton': 3.1.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gemeente-denhaag/side-navigation': 4.1.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@iframe-resizer/react': 5.5.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@nl-design-system-candidate/button-css': 1.1.0
+      '@nl-design-system-candidate/button-react': 1.1.0(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/code-block-css': 1.2.0
+      '@nl-design-system-candidate/code-block-react': 1.4.0(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/code-css': 3.0.0
+      '@nl-design-system-candidate/code-react': 1.2.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/data-badge-css': 1.0.5
+      '@nl-design-system-candidate/data-badge-react': 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/heading-css': 1.1.3
+      '@nl-design-system-candidate/heading-react': 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/link-css': 2.0.3
+      '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/mark-css': 1.0.5
+      '@nl-design-system-candidate/paragraph-css': 2.1.3
+      '@nl-design-system-candidate/paragraph-react': 2.2.2(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-candidate/skip-link-css': 1.0.5
+      '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
+      '@nl-design-system-community/design-tokens-schema': 2.1.0
+      '@nl-design-system-community/documentation-i18n': 0.0.0
+      '@nl-design-system-community/documentation-index': 0.0.0
+      '@nl-design-system-community/documentation-markdown-plugins': 0.0.0(supports-color@7.2.0)
+      '@nl-design-system-community/editor-react': 1.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@nl-design-system-community/ma-task-list-css': 0.1.0
+      '@nl-design-system-community/ma-task-list-react': 0.1.0(@babel/runtime@7.28.6)(react@18.3.1)
+      '@rijkshuisstijl-community/card-css': 1.0.0
+      '@rijkshuisstijl-community/card-react': 1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@tabler/icons-react': 3.36.1(react@18.3.1)
+      '@utrecht/accordion-css': 4.0.1
+      '@utrecht/action-group-css': 4.0.1
+      '@utrecht/badge-list-css': 4.0.1
+      '@utrecht/blockquote-css': 3.0.1
+      '@utrecht/body-css': 4.0.0
+      '@utrecht/body-react': 0.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/breadcrumb-nav-css': 3.0.0
+      '@utrecht/button-css': 4.0.1
+      '@utrecht/button-group-css': 3.0.1
+      '@utrecht/button-link-css': 3.0.1
+      '@utrecht/card-css': 2.0.1
+      '@utrecht/checkbox-css': 3.0.1
+      '@utrecht/color-sample-css': 3.0.1
+      '@utrecht/component-library-css': 8.2.1
+      '@utrecht/component-library-react': 10.3.10(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/custom-checkbox-css': 3.0.1
+      '@utrecht/data-badge-css': 3.0.1
+      '@utrecht/drawer-css': 3.0.1
+      '@utrecht/emphasis-css': 3.0.1
+      '@utrecht/figure-css': 3.0.1
+      '@utrecht/form-field-css': 3.0.1
+      '@utrecht/form-field-description-css': 3.0.1
+      '@utrecht/form-fieldset-css': 3.0.1
+      '@utrecht/form-label-css': 3.0.1
+      '@utrecht/icon-css': 4.0.1
+      '@utrecht/img-css': 3.0.1
+      '@utrecht/link-css': 3.0.1
+      '@utrecht/link-list-css': 4.0.0
+      '@utrecht/nav-bar-css': 3.1.0
+      '@utrecht/nav-bar-react': 1.1.0(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/nav-list-css': 2.0.0
+      '@utrecht/note-css': 1.0.0
+      '@utrecht/note-react': 1.0.0(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/ordered-list-css': 4.0.1
+      '@utrecht/page-body-css': 2.0.0
+      '@utrecht/page-body-react': 1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/page-footer-css': 4.0.0
+      '@utrecht/page-footer-react': 1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/page-header-css': 3.0.0
+      '@utrecht/page-header-react': 1.0.10(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/page-layout-css': 4.0.0
+      '@utrecht/page-layout-react': 1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/root-css': 4.1.2
+      '@utrecht/root-react': 1.0.17(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/separator-css': 3.0.1
+      '@utrecht/table-css': 3.0.1
+      '@utrecht/textarea-css': 4.0.1
+      '@utrecht/textbox-css': 4.0.1
+      '@utrecht/textbox-react': 1.0.16(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@utrecht/unordered-list-css': 3.1.1
+      clsx: 2.1.1
+      color: 5.0.3
+      dompurify: 3.4.17
+      es-toolkit: 1.45.1
+      prettier: 3.8.1
+      prism-react-renderer: 2.4.1(react@18.3.1)
+      prismjs: 1.30.0
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      react-hook-form: 7.71.1(react@18.3.1)
+      react-markdown: 10.1.0(@types/react@18.3.27)(react@18.3.1)(supports-color@7.2.0)
+      unist-util-visit: 5.1.0
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+      - '@babel/runtime'
+      - '@types/react'
+      - '@vitest/browser'
+      - date-fns
+      - react-vega
+      - supports-color
+      - vega
+      - vite
+      - vitest
+
+  '@nl-design-system-community/documentation-i18n@0.0.0': {}
+
+  '@nl-design-system-community/documentation-index@0.0.0': {}
+
+  '@nl-design-system-community/documentation-markdown-plugins@0.0.0(supports-color@7.2.0)':
+    dependencies:
+      hast: 1.0.0
+      hast-util-is-element: 3.0.0
+      hast-util-select: 6.0.4
+      mdast-util-from-markdown: 2.0.3(supports-color@7.2.0)
+      mdast-util-mdx-jsx: 3.2.0(supports-color@7.2.0)
+      rehype: 13.0.2
+      rehype-parse: 9.0.1
+      rehype-stringify: 10.0.1
+      remark: 15.0.1(supports-color@7.2.0)
+      remark-custom-header-id: 1.0.0
+      remark-directive: 4.0.0(supports-color@7.2.0)
+      unified: 11.0.5
+    transitivePeerDependencies:
+      - supports-color
+
   '@nl-design-system-community/editor-react@1.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@nl-design-system-community/editor': 1.3.1
@@ -12101,6 +12329,13 @@ snapshots:
 
   '@nl-design-system-community/ma-task-list-css@0.1.0': {}
 
+  '@nl-design-system-community/ma-task-list-react@0.1.0(@babel/runtime@7.28.6)(react@18.3.1)':
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@nl-design-system-candidate/heading-react': 1.1.7(@babel/runtime@7.28.6)(react@18.3.1)
+      clsx: 2.1.1
+      react: 18.3.1
+
   '@nl-design-system-community/ma-task-list-react@0.1.0(@babel/runtime@7.29.20)(react@18.3.1)':
     dependencies:
       '@babel/runtime': 7.29.20
@@ -12110,9 +12345,57 @@ snapshots:
 
   '@nl-design-system-unstable/basis-design-tokens@3.1.1': {}
 
+  '@nl-design-system-unstable/documentation@2.2.1(@babel/runtime@7.28.6)(@types/react@18.3.27)(date-fns@2.30.0)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+    dependencies:
+      '@nl-design-system-candidate/button-docs': 1.0.2
+      '@nl-design-system-candidate/button-tokens': 1.0.0
+      '@nl-design-system-candidate/code-block-docs': 1.2.1
+      '@nl-design-system-candidate/code-block-tokens': 2.0.3
+      '@nl-design-system-candidate/code-docs': 1.1.2
+      '@nl-design-system-candidate/code-tokens': 2.0.4
+      '@nl-design-system-candidate/color-sample-docs': 1.2.2
+      '@nl-design-system-candidate/color-sample-tokens': 2.0.3
+      '@nl-design-system-candidate/data-badge-docs': 1.2.0
+      '@nl-design-system-candidate/data-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/form-field-description-tokens': 1.0.0
+      '@nl-design-system-candidate/form-field-error-message-tokens': 1.0.0
+      '@nl-design-system-candidate/heading-css': 1.1.3
+      '@nl-design-system-candidate/heading-docs': 1.2.1
+      '@nl-design-system-candidate/heading-tokens': 1.1.2
+      '@nl-design-system-candidate/link-docs': 1.2.1
+      '@nl-design-system-candidate/link-tokens': 3.0.3
+      '@nl-design-system-candidate/mark-docs': 1.2.1
+      '@nl-design-system-candidate/mark-tokens': 2.0.3
+      '@nl-design-system-candidate/number-badge-docs': 1.2.1
+      '@nl-design-system-candidate/number-badge-tokens': 2.0.3
+      '@nl-design-system-candidate/paragraph-docs': 1.2.1
+      '@nl-design-system-candidate/paragraph-tokens': 1.1.3
+      '@nl-design-system-candidate/skip-link-docs': 1.2.1
+      '@nl-design-system-candidate/skip-link-tokens': 1.0.4
+      '@nl-design-system-community/documentation-components': 2.0.0(@babel/runtime@7.28.6)(@types/react@18.3.27)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@nl-design-system-unstable/basis-design-tokens': 3.1.1
+      '@nl-design-system/component-progress': 1.1.21
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+      - '@babel/runtime'
+      - '@types/react'
+      - '@vitest/browser'
+      - date-fns
+      - react-vega
+      - supports-color
+      - vega
+      - vite
+      - vitest
+
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2': {}
 
   '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0': {}
+
+  '@nl-design-system/component-progress@1.1.21': {}
 
   '@nl-design-system/component-progress@1.1.24': {}
 
@@ -12249,6 +12532,8 @@ snapshots:
       '@projectwallace/css-analyzer': 10.2.0
       '@projectwallace/css-parser': 0.20.0
 
+  '@projectwallace/css-parser@0.13.11': {}
+
   '@projectwallace/css-parser@0.20.0': {}
 
   '@projectwallace/css-parser@0.20.1': {}
@@ -12272,10 +12557,10 @@ snapshots:
 
   '@rijkshuisstijl-community/card-css@1.0.0': {}
 
-  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@rijkshuisstijl-community/card-css': 1.0.0
-      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@utrecht/component-library-react': 13.0.1(@babel/runtime@7.28.6)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -12289,10 +12574,10 @@ snapshots:
       - vite
       - vitest
 
-  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/card-react@1.0.0(patch_hash=c81451f5b5c55b13c5034472ed2735eaa7ee7b7ee0969f9c8ae9b845ad991247)(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@rijkshuisstijl-community/card-css': 1.0.0
-      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@rijkshuisstijl-community/link-react': 1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       '@utrecht/component-library-react': 13.0.1(@babel/runtime@7.29.20)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -12308,12 +12593,12 @@ snapshots:
 
   '@rijkshuisstijl-community/link-css@1.0.1': {}
 
-  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.28.6)(react@18.3.1)
       '@rijkshuisstijl-community/link-css': 1.0.1
       '@vitejs/plugin-react': 4.7.0(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
-      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
@@ -12323,12 +12608,12 @@ snapshots:
       - vite
       - vitest
 
-  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@rijkshuisstijl-community/link-react@1.0.1(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.20)(react@18.3.1)
       '@rijkshuisstijl-community/link-css': 1.0.1
       '@vitejs/plugin-react': 4.7.0(supports-color@7.2.0)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
-      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
+      '@vitest/coverage-v8': 3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
@@ -12615,7 +12900,7 @@ snapshots:
       picocolors: 1.1.1
       pretty-format: 27.5.1
 
-  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@adobe/css-tools': 4.5.0
       '@testing-library/dom': 10.4.2
@@ -12625,7 +12910,7 @@ snapshots:
       picocolors: 1.1.1
       redent: 3.0.0
     optionalDependencies:
-      vitest: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+      vitest: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
 
   '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.27))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -12813,6 +13098,12 @@ snapshots:
   '@types/unist@2.0.11': {}
 
   '@types/unist@3.0.3': {}
+
+  '@types/whatwg-mimetype@3.0.2': {}
+
+  '@types/ws@8.18.2':
+    dependencies:
+      '@types/node': 26.6.12
 
   '@types/yauzl@2.10.3':
     dependencies:
@@ -14305,6 +14596,14 @@ snapshots:
 
   '@utrecht/page-layout-css@4.0.0': {}
 
+  '@utrecht/page-layout-react@1.0.11(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@utrecht/page-layout-css': 4.0.0
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+
   '@utrecht/page-layout-react@1.0.11(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@babel/runtime': 7.29.20
@@ -14346,6 +14645,14 @@ snapshots:
   '@utrecht/root-css@2.0.1': {}
 
   '@utrecht/root-css@4.1.2': {}
+
+  '@utrecht/root-react@1.0.17(@babel/runtime@7.28.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@babel/runtime': 7.28.6
+      '@utrecht/root-css': 4.1.2
+      clsx: 2.1.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
 
   '@utrecht/root-react@1.0.17(@babel/runtime@7.29.20)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -14491,7 +14798,7 @@ snapshots:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
 
-  '@vitest/coverage-v8@3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@vitest/coverage-v8@3.2.4(supports-color@7.2.0)(vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@bcoe/v8-coverage': 1.0.2
@@ -14506,7 +14813,7 @@ snapshots:
       std-env: 3.10.0
       test-exclude: 7.0.2
       tinyrainbow: 2.0.0
-      vitest: 4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
+      vitest: 4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - supports-color
 
@@ -15045,6 +15352,10 @@ snapshots:
 
   buffer-crc32@0.2.13: {}
 
+  buffer-image-size@0.6.4:
+    dependencies:
+      '@types/node': 26.6.12
+
   buffer@6.0.3:
     dependencies:
       base64-js: 1.5.1
@@ -15305,6 +15616,8 @@ snapshots:
   colorette@2.0.20: {}
 
   colorjs.io@0.5.2: {}
+
+  colorjs.io@0.6.1: {}
 
   colorjs.io@0.7.1: {}
 
@@ -16460,6 +16773,19 @@ snapshots:
       radix3: 1.1.2
       ufo: 1.6.4
       uncrypto: 0.1.3
+
+  happy-dom@21.0.4:
+    dependencies:
+      '@types/node': 26.6.12
+      '@types/whatwg-mimetype': 3.0.2
+      '@types/ws': 8.18.2
+      buffer-image-size: 0.6.4
+      entities: 7.0.1
+      whatwg-mimetype: 3.0.0
+      ws: 8.23.4
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
 
   hard-rejection@2.1.0: {}
 
@@ -20383,7 +20709,7 @@ snapshots:
     optionalDependencies:
       vite: 8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)
 
-  vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
+  vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.11
       '@vitest/mocker': 4.1.11(vite@8.3.7(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
@@ -20407,11 +20733,12 @@ snapshots:
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.11
+      happy-dom: 21.0.4
       jsdom: 30.1.2
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.11(@types/node@26.6.11)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
+  vitest@4.1.11(@types/node@26.6.11)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.11
       '@vitest/mocker': 4.1.11(vite@8.4.5(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.97.3)(tsx@4.23.0)(yaml@2.9.1))
@@ -20435,6 +20762,7 @@ snapshots:
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.11
+      happy-dom: 21.0.4
       jsdom: 30.1.2
     transitivePeerDependencies:
       - msw
@@ -20560,6 +20888,8 @@ snapshots:
       iconv-lite: 0.6.3
 
   whatwg-fetch@3.6.20: {}
+
+  whatwg-mimetype@3.0.0: {}
 
   whatwg-mimetype@4.0.0: {}
 
@@ -20799,6 +21129,8 @@ snapshots:
   yoctocolors@2.2.0: {}
 
   zod@3.25.76: {}
+
+  zod@4.3.6: {}
 
   zod@4.6.7: {}
 

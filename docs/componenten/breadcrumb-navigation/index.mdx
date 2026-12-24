@@ -57,7 +57,7 @@ export const component = componentProgress.find((item) => item.number === issueN
 
 <AcIntro />
 
-<CriteriaList headingLevel={4} testCategory="Toegankelijkheid algemeen">
+<CriteriaList headingLevel={3} testCategory="Toegankelijkheid algemeen">
   {general.map(({ component: Wcag, ...item }) => (
     <CriteriaListItem {...item}>
       <Wcag />
@@ -65,7 +65,7 @@ export const component = componentProgress.find((item) => item.number === issueN
   ))}
 </CriteriaList>
 
-<CriteriaList headingLevel={4} testCategory="Toegankelijkheid visueel ontwerp">
+<CriteriaList headingLevel={3} testCategory="Toegankelijkheid visueel ontwerp">
   {visualDesign.map(({ component: Wcag, ...item }) => (
     <CriteriaListItem {...item}>
       <Wcag />
@@ -73,7 +73,7 @@ export const component = componentProgress.find((item) => item.number === issueN
   ))}
 </CriteriaList>
 
-<CriteriaList headingLevel={4} testCategory="Toegankelijkheid zoom en herschalen">
+<CriteriaList headingLevel={3} testCategory="Toegankelijkheid zoom en herschalen">
   {zoom.map(({ component: Wcag, ...item }) => (
     <CriteriaListItem {...item}>
       <Wcag />
@@ -81,7 +81,7 @@ export const component = componentProgress.find((item) => item.number === issueN
   ))}
 </CriteriaList>
 
-<CriteriaList headingLevel={4} testCategory="Toegankelijkheid toetsenbord">
+<CriteriaList headingLevel={3} testCategory="Toegankelijkheid toetsenbord">
   {keyboard.map(({ component: Wcag, ...item }) => (
     <CriteriaListItem {...item}>
       <Wcag />
