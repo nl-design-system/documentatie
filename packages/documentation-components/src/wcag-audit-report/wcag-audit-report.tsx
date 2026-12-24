@@ -415,28 +415,38 @@ export const AuditRapport = ({
                 <DataListValue>WCAG-EM</DataListValue>
               </DataListItem>
             ) : null}
-            <DataListItem>
-              <DataListKey>{t('wcagEvaluation.evaluation_scope')}:</DataListKey>
-              <DataListValue>
-                <Markdown className="ma-flow">{evaluation.defineScope.scope.description}</Markdown>
-              </DataListValue>
-            </DataListItem>
-            <DataListItem>
-              <DataListKey>{t('wcagEvaluation.evaluation_wcagVersion')}:</DataListKey>
-              <DataListValue>{evaluation.defineScope.wcagVersion}</DataListValue>
-            </DataListItem>
-            <DataListItem>
-              <DataListKey>{t('wcagEvaluation.evaluation_conformanceTarget')}:</DataListKey>
-              <DataListValue>{evaluation.defineScope.conformanceTarget}</DataListValue>
-            </DataListItem>
-            <DataListItem>
-              <DataListKey>{t('wcagEvaluation.evaluation_supportbaseline')}:</DataListKey>
-              <DataListValue>{evaluation.defineScope.accessibilitySupportBaseline}</DataListValue>
-            </DataListItem>
-            <DataListItem>
-              <DataListKey>{t('wcagEvaluation.evaluation_additionalReq')}:</DataListKey>
-              <DataListValue>{evaluation.defineScope.additionalEvaluationRequirements}</DataListValue>
-            </DataListItem>
+            {evaluation.defineScope.scope.description ? (
+              <DataListItem>
+                <DataListKey>{t('wcagEvaluation.evaluation_scope')}:</DataListKey>
+                <DataListValue>
+                  <Markdown className="ma-flow">{evaluation.defineScope.scope.description}</Markdown>
+                </DataListValue>
+              </DataListItem>
+            ) : null}
+            {evaluation.defineScope.wcagVersion ? (
+              <DataListItem>
+                <DataListKey>{t('wcagEvaluation.evaluation_wcagVersion')}:</DataListKey>
+                <DataListValue>{evaluation.defineScope.wcagVersion}</DataListValue>
+              </DataListItem>
+            ) : null}
+            {evaluation.defineScope.conformanceTarget ? (
+              <DataListItem>
+                <DataListKey>{t('wcagEvaluation.evaluation_conformanceTarget')}:</DataListKey>
+                <DataListValue>{evaluation.defineScope.conformanceTarget}</DataListValue>
+              </DataListItem>
+            ) : null}
+            {evaluation.defineScope.accessibilitySupportBaseline ? (
+              <DataListItem>
+                <DataListKey>{t('wcagEvaluation.evaluation_supportbaseline')}:</DataListKey>
+                <DataListValue>{evaluation.defineScope.accessibilitySupportBaseline}</DataListValue>
+              </DataListItem>
+            ) : null}
+            {evaluation.defineScope.additionalEvaluationRequirements ? (
+              <DataListItem>
+                <DataListKey>{t('wcagEvaluation.evaluation_additionalReq')}:</DataListKey>
+                <DataListValue>{evaluation.defineScope.additionalEvaluationRequirements}</DataListValue>
+              </DataListItem>
+            ) : null}
           </DataList>
         </section>
         <section>
