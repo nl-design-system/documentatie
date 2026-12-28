@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { siteDescription, siteTitle } from '../../seo.config.ts';
 import PageBodyContentLayout from '@layouts/page-body-content.astro';
 import { Grid } from '@nl-design-system-community/documentation-components/src/grid/grid.tsx';
+import { Link } from '@nl-design-system-community/documentation-components/src/link/link.tsx';
 
 const docs = await getCollection('docs');
 
@@ -38,7 +39,7 @@ const placeholderTitle = '(geen paginatitel)';
   <Grid>
     <Grid.Cell span="all">
       {
-        duplicates.length > 1 ? (
+        duplicates.length > 0 ? (
           <aside>
             <h2>Warning: Page Titles Must Be Unique</h2>
             <p>There are page titles used for multiple pages. Adjust page titles to be unique within this website.</p>
@@ -49,7 +50,7 @@ const placeholderTitle = '(geen paginatitel)';
                   <ul>
                     {group.map((doc) => (
                       <li>
-                        <a href={doc.id}>{doc.data.title ?? placeholderTitle}</a>
+                        <Link href={doc.id}>{doc.data.title ?? placeholderTitle}</Link>
                       </li>
                     ))}
                   </ul>
