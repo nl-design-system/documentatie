@@ -59,7 +59,7 @@
     "@nl-design-system-community/documentation-components": "workspace:*",
     "@nl-design-system-unstable/basis-design-tokens": "3.1.1",
     "@nl-design-system-unstable/voorbeeld-design-tokens": "17.0.0",
-    "@nl-design-system/component-progress": "1.1.24",
+    "@nl-design-system/component-progress": "1.1.26",
     "clsx": "2.1.1",
     "react": "18.3.1",
     "react-dom": "18.3.1"
