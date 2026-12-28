@@ -844,6 +844,12 @@ importers:
       '@nl-design-system-candidate/skip-link-tokens':
         specifier: 1.0.4
         version: 1.0.4
+      '@nl-design-system-candidate/text-area-tokens':
+        specifier: 1.0.0
+        version: 1.0.0
+      '@nl-design-system-candidate/text-input-tokens':
+        specifier: 1.0.0
+        version: 1.0.0
       '@nl-design-system-candidate/unordered-list-tokens':
         specifier: 1.0.1
         version: 1.0.1
@@ -3154,6 +3160,12 @@ packages:
 
   '@nl-design-system-candidate/skip-link-tokens@1.0.4':
     resolution: {integrity: sha512-MD1+m55nRqkj2eATcBNOLE8N5jWfvjJg2ax+POX8zXm49wJcBGTS6B/kK4kzIPbMuivYnxVtNlmA+Cz/upFBZA==}
+
+  '@nl-design-system-candidate/text-area-tokens@1.0.0':
+    resolution: {integrity: sha512-jWaDIYiNDPn/g3XM0l41w0TxqOkUh5sDbPdRvOqXBsbyPT6A9nC6VAS5VVvgaDsZvHcXfyPk4k1hKwyi3Ch3+g==}
+
+  '@nl-design-system-candidate/text-input-tokens@1.0.0':
+    resolution: {integrity: sha512-A/yvcBQJb3JVExOEIXB3OQ9SETax9e6/fNKQvbjdu1uua+8AeNwraaI3yK//oAFeHkVWVqnHPLTgZ8zCy1qzMg==}
 
   '@nl-design-system-candidate/unordered-list-docs@1.0.1':
     resolution: {integrity: sha512-ewDb8zDANFYKnXuR6/4ar6hyn79CZd25ivKi9oegLFYyeFoAjMVsI8DItvsnEmTpkDHCdNKZQ7XTGlxHvIzI7g==}
@@ -11966,6 +11978,10 @@ snapshots:
       react: 18.3.1
 
   '@nl-design-system-candidate/skip-link-tokens@1.0.4': {}
+
+  '@nl-design-system-candidate/text-area-tokens@1.0.0': {}
+
+  '@nl-design-system-candidate/text-input-tokens@1.0.0': {}
 
   '@nl-design-system-candidate/unordered-list-docs@1.0.1': {}
 
