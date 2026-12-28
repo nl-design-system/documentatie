@@ -48,8 +48,12 @@
     "update-minor": "npm-check-updates --configFileName .ncurc.minor.mjs",
     "update-major": "npm-check-updates --configFileName .ncurc.major.mjs",
     "publish:argos": "argos upload ./tmp/screenshots",
-    "test-update": "npm-run-all --sequential clean lint build",
     "test": "npm-run-all test:**",
+    "test-content": "pnpm --filter @nl-design-system/website run test-content",
+    "test-csp": "pnpm --filter @nl-design-system/website run test-csp",
+    "test-e2e": "pnpm --filter @nl-design-system/website run test-e2e",
+    "test-seo": "pnpm --filter @nl-design-system/website run test-seo",
+    "test-update": "npm-run-all --sequential clean lint build",
     "test:workspace": "pnpm run --recursive test"
   },
   "devDependencies": {
