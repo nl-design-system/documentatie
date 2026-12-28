@@ -34,6 +34,14 @@ keywords:
 
 import componentProgress from "@nl-design-system/component-progress/dist/index.json";
 import {
+  Card,
+  CardContent,
+  CardIllustration,
+} from "@nl-design-system-community/documentation-components/src/components/CardGroup";
+import { LinkList, LinkListLink } from "@nl-design-system-community/documentation-components/src/link-list/link-list";
+import { Heading } from "@nl-design-system-community/documentation-components/src/heading/heading";
+import { BrandIcon } from "@nl-design-system-community/documentation-components/src/components/BrandIcon";
+import {
   DefinitionOfDone,
   HelpImproveComponent,
   Implementations,
@@ -48,10 +56,43 @@ import {
   ChecklistItem,
 } from "@nl-design-system-community/documentation-components/src/components/Checklist";
 
+import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
+import usage from "./\_usage.md?raw";
+
+import { DesignTokens } from "@nl-design-system-community/documentation-components/src/components/DesignTokens";
+
+import tokens from "@nl-design-system-candidate/text-area-tokens";
+import { TokenGroupTable } from "@nl-design-system-community/documentation-components/src/token-group-table/token-group-table";
+import voorbeeldTokens from "@nl-design-system-unstable/voorbeeld-design-tokens/dist/tokens.json";
+
 export const title = "Text Area";
 export const issueNumber = 40;
 
 export const component = componentProgress.find((item) => item.number === issueNumber);
+
+<Card className="ma-implementation-card">
+  <CardContent>
+    <Heading level={2} appearance="level-4">Figma</Heading>
+    <LinkList>
+      <LinkListLink href="https://www.figma.com/design/FqAr99wvrlHxTJYAHkFRQN/NL-Design-System---Bibliotheek?node-id=969-2047"><BrandIcon brand='figma' />Figma - Start bibliotheek</LinkListLink>
+      <LinkListLink href="https://www.figma.com/design/0J3EiRpZH3LJ0cx396XLNC/NL-Design-System---Bibliotheek---Voorbeeld?node-id=969-2047"><BrandIcon brand='figma' />Figma - Voorbeeld bibliotheek</LinkListLink>
+    </LinkList>
+
+    <Heading level={2} appearance="level-4">Storybook</Heading>
+    <LinkList>
+      <LinkListLink href="https://nl-design-system.github.io/candidate/?path=/docs/css-text-area--documentatie"><BrandIcon brand='storybook' />Storybook - CSS</LinkListLink>
+      <LinkListLink href="https://nl-design-system.github.io/candidate/?path=/docs/text-area--documentatie"><BrandIcon brand='storybook' />Storybook - React</LinkListLink>
+    </LinkList>
+
+    <Heading level={2} appearance="level-4">npm</Heading>
+    <LinkList>
+      <LinkListLink href="https://www.npmjs.com/package/@nl-design-system-candidate/text-area-css"><BrandIcon brand='npm' /> @nl-design-system-candidate/text-area-css</LinkListLink>
+      <LinkListLink href="https://www.npmjs.com/package/@nl-design-system-candidate/text-area-react"><BrandIcon brand='npm' /> @nl-design-system-candidate/text-area-react</LinkListLink>
+      <LinkListLink href="https://www.npmjs.com/package/@nl-design-system-candidate/text-area-tokens"><BrandIcon brand='npm' /> @nl-design-system-candidate/text-area-tokens</LinkListLink>
+    </LinkList>
+
+  </CardContent>
+</Card>
 
 ## Checklist voor toegankelijkheid
 
@@ -81,14 +122,22 @@ export const component = componentProgress.find((item) => item.number === issueN
   ))}
 </Checklist>
 
+<Markdown omitH1 headingLevel={3} content={usage} />
+
+## Design tokens
+
+<TokenGroupTable path="nl.text-area" tokens={voorbeeldTokens}>
+  <DesignTokens tokens={tokens} />
+</TokenGroupTable>
+
 ## Definition of Done
 
 <DefinitionOfDone component={component} headingLevel={3} />
+
+<HelpImproveComponent component={component} headingLevel={2} />
 
 ## Community implementaties
 
 <Implementations component={component} headingLevel={3} />
 
 <Related component={component} />
-
-<HelpImproveComponent component={component} headingLevel={2} />
