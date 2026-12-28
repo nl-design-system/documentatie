@@ -36,7 +36,12 @@ export const appendCSPToHTAccess: () => AstroIntegration = () => {
             .use(rehypeStringify)
             .process(contents);
 
-          if (!cspValue) return;
+          // Ensure that every page has a CSP element. If one is missing something
+          // has gong wrong
+          if (!cspValue) {
+            throw new Error(`${indexFilepath} has no Content-Security-Policy <meta> element`);
+          }
+
           const htAccessContent = await createHtAccessString(htaccessFilepath, cspValue);
 
           await writeFile(indexFilepath, String(file));
