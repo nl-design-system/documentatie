@@ -6,10 +6,19 @@ interface Item {
   id?: string;
 }
 
+function escapeHtml(value: string | undefined) {
+  return value
+    ? value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
+    : value;
+}
+
 function buildTocItem(item: Item) {
+  const id = escapeHtml(item.id);
+  const label = escapeHtml(item.label);
+
   return item.id
-    ? `<li class="ams-unordered-list__item"><a class="nl-link" href="#${item.id}">${item.label}</a></li>`
-    : `<li class="ams-unordered-list__item">${item.label}</li>`;
+    ? `<li class="ams-unordered-list__item"><a class="nl-link" href="#${id}">${label}</a></li>`
+    : `<li class="ams-unordered-list__item">${label}</li>`;
 }
 
 function buildToc(items: Item[]) {
