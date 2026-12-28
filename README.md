@@ -114,56 +114,6 @@ slug: /button
 # Button
 ```
 
-### Documentatie hergebruiken
-
-Je kunt Markdown partials uit `docs/` importeren zoals hieronder:
-
-```mdx
-import MyMarkdownPartial from "@nl-design-system-unstable/documentation/wcag/_my-markdown-partial.md";
-
-# Documentatie pagina
-
-...tekst over een specifiek onderwerp...
-
-<MyMarkdownPartial />
-```
-
-### HTML gebruiken in Markdown
-
-Als je in MDX-bestanden HTML combineert met tekst, dan combineer je Markdown met HTML, en dat leidt regelmatig tot ongewenste situaties. Bijvoorbeeld: Markdown tekst die op een eigen regel staat, wordt in een `<p>...</p>` element gezet. Dat leidt tot ongewenste HTML:
-
-<!-- use `text` to avoid Prettier formatting -->
-
-```text
-...meld daarom aan voor de nieuwsbrief!
-
-<Button>
-   My button text
-</Button>
-```
-
-Bovenstaande code heeft ongewenste HTML als resultaat:
-
-```html
-<p>...meld daarom aan voor de nieuwsbrief!</p>
-
-<button class="example-button">
-  <p>My button text</p>
-</button>
-```
-
-Je kunt de ongewenste HTML op meerdere manieren voorkomen. Optie 1: gebruik JSX voor tekst:
-
-```mdx
-<Button>{"My button text"}</Button>
-```
-
-Optie 2: markeer het hele blok als JSX:
-
-```mdx
-{<Button>My button text</Button>}
-```
-
 ### OpenGraph image toevoegen aan een pagina
 
 De Astro omgeving biedt de mogelijkheid om per pagina een OpenGraph image toe te voegen.
