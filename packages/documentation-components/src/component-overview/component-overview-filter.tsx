@@ -7,7 +7,7 @@ import { Heading } from '../heading/heading.tsx';
 import { Paragraph } from '../paragraph/paragraph.tsx';
 import { UnorderedList } from '../unordered-list/unordered-list.tsx';
 import './component-overview-filter.css';
-import { COMPONENT_STATES } from '../utils.ts';
+import { COMPONENT_STATES, RELAY_STEP_SORT_ORDER } from '../utils.ts';
 
 const SEARCH_PARAM_FRAMEWORK = 'framework';
 const SEARCH_PARAM_STATUS = 'status';
@@ -122,6 +122,10 @@ export const ComponentOverviewFilter = () => {
     history.replaceState({}, '', url);
   }
 
+  const orderedComponentStates = Object.entries(COMPONENT_STATES)
+    .filter(([key]) => key !== 'UNKNOWN')
+    .sort(([a], [b]) => RELAY_STEP_SORT_ORDER.indexOf(a) - RELAY_STEP_SORT_ORDER.indexOf(b));
+
   return (
     <div className="ma-component-overview-filter ma-flow">
       <Accordion>
@@ -139,18 +143,16 @@ export const ComponentOverviewFilter = () => {
               Status
             </Heading>
             <UnorderedList markers={false}>
-              {Object.entries(COMPONENT_STATES)
-                .filter(([key]) => key !== 'UNKNOWN')
-                .map(([key, value]) => (
-                  <UnorderedList.Item key={key}>
-                    <FormField type="checkbox">
-                      <Checkbox id={key} checked={statusFilters.includes(key)} onChange={changeStatusFilter} />
-                      <FormLabel htmlFor={key}>
-                        <EstafetteBadge state={value} />
-                      </FormLabel>
-                    </FormField>
-                  </UnorderedList.Item>
-                ))}
+              {orderedComponentStates.map(([key, value]) => (
+                <UnorderedList.Item key={key}>
+                  <FormField type="checkbox">
+                    <Checkbox id={key} checked={statusFilters.includes(key)} onChange={changeStatusFilter} />
+                    <FormLabel htmlFor={key}>
+                      <EstafetteBadge state={value} />
+                    </FormLabel>
+                  </FormField>
+                </UnorderedList.Item>
+              ))}
             </UnorderedList>
           </Fieldset>
           <Fieldset
