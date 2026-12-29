@@ -26,6 +26,7 @@ keywords:
 
 import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
 import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
+import { Guideline } from "@nl-design-system-community/documentation-components/src/components/Guideline";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
 import disclaimer from "./_wcag-disclaimer.md?raw";
 import wcagFooterInfo from "./_wcag_footer_info.md?raw";
@@ -118,23 +119,23 @@ Een knop heeft een tekst die niet duidelijk maakt wat de knop doet. Een veelvoor
 Dit geldt ook voor knoppen met alleen een icoon. Het icoon zelf is een zichtbaar label, maar alleen voor wie het kan zien. Voor hulptechnologie is daarnaast een toegankelijke naam nodig, vaak in de vorm van een `aria-label`. Die toegankelijke naam is onzichtbaar voor mensen die geen hulptechnologie gebruiken. Vaak beschrijft het `aria-label` het uiterlijk van het icoon ("Oog") in plaats van de functie. Zowel het zichtbare als het onzichtbare label moeten de functie beschrijven, niet het uiterlijk.
 
 <Guideline appearance="dont" title="Onzichtbaar label beschrijft het icoon in plaats van de functie">
-    ```html
-    <button aria-label="Oog">
-      <svg aria-hidden="true" focusable="false">
-        <use href="assets/svg/icons-core-set.svg#icon-eye"></use>
-      </svg>
-    </button>
-    ```
+  ```html
+  <button aria-label="Oog">
+    <svg aria-hidden="true" focusable="false">
+      <use href="assets/svg/icons-core-set.svg#icon-eye"></use>
+    </svg>
+  </button>
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Onzichtbaar label beschrijft de functie">
-    ```html
-    <button aria-label="Wachtwoord tonen">
-      <svg aria-hidden="true" focusable="false">
-        <use href="assets/svg/icons-core-set.svg#icon-eye"></use>
-      </svg>
-    </button>
-    ```
+  ```html
+  <button aria-label="Wachtwoord tonen">
+    <svg aria-hidden="true" focusable="false">
+      <use href="assets/svg/icons-core-set.svg#icon-eye"></use>
+    </svg>
+  </button>
+  ```
 </Guideline>
 
 ### Labels die niet beschrijven wat er verwacht wordt
