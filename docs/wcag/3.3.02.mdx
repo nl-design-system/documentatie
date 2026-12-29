@@ -35,10 +35,6 @@ import disclaimer from "./\_wcag-disclaimer.md?raw";
 import wcagFooterInfo from "./\_wcag_footer_info.md?raw";
 import Summary from "./summaries/\_3.3.2-summary.md";
 
-<WcagHeadingGroup level={1} conformanceLevel="Niveau A">
-  {"WCAG-succescriterium 3.3.2 Labels of instructies"}
-</WcagHeadingGroup>
-
 <Summary />
 
 Labels zijn permanent zichtbaar, ook terwijl de bezoeker het veld invult. Een screenreader leest het label of de alt-tekst van een icoon zodra het veld focus krijgt. Instructies staan bij het veld en niet alleen in een inleidende tekst bovenaan het formulier.
@@ -321,16 +317,18 @@ Daarnaast heeft elk icoon een toegankelijke naam nodig zodat een screenreader he
 **Hoe te testen:** bekijk het formulier. Heeft elk veld een label dat je direct begrijpt? Herken je de betekenis van elk icoon zonder erover na te denken? Test met een screenreader: wordt er een duidelijke naam voorgelezen bij het veld?
 
 <Guideline appearance="dont" title="Onduidelijk icoon zonder tekst als label">
-    ```html
-    <label for="filter">
-      <svg aria-hidden="true"><use href="#icon-funnel" /></svg>
-    </label>
-    <select id="filter">
-      <option>Alle categorieën</option>
-      <option>Elektronisch</option>
-      <option>Kleding</option>
-    </select>
-    ```
+  ```html
+  <label for="filter">
+    <svg aria-hidden="true">
+      <use href="#icon-funnel" />
+    </svg>
+  </label>
+  <select id="filter">
+    <option>Alle categorieën</option>
+    <option>Elektronisch</option>
+    <option>Kleding</option>
+  </select>
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Icoon met zichtbare tekst als label">
