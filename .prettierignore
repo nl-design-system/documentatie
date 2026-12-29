@@ -22,9 +22,11 @@ pnpm-lock.yaml
 docs/componenten/Help Wanted/*.mdx
 docs/componenten/Community/*.mdx
 
+# Ignore files that are incorrectly recognized as Markdown by Prettier
+.github/CODEOWNERS
 
- # Ignore changeset files, because they are temporary and frequently contributed by non-developers
- .changeset/*.md
+# Ignore changeset files, because they are temporary and frequently contributed by non-developers
+.changeset/*.md
 
- # Ignore this config file, because apparently it considers `.markdown*` a Markdown file
- .markdownlintignore
+# Ignore this config file, because apparently it considers `.markdown*` a Markdown file
+.markdownlintignore
