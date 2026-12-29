@@ -27,7 +27,7 @@ keywords:
 
 import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
 import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
-import { guideline } from "@nl-design-system-community/documentation-components/src/guideline/Guideline";
+import { Guideline } from "@nl-design-system-community/documentation-components/src/components/Guideline";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
 import disclaimer from "./_wcag-disclaimer.md?raw";
 import wcagFooterInfo from "./_wcag_footer_info.md?raw";
@@ -70,9 +70,7 @@ Bij het inloggen staat een test met de opdracht om de tekens uit een plaatje ove
 <Guideline appearance="do" title="Een weg zonder geheugen- of denktest">
   ```html
   <h1>Inloggen</h1>
-  <p>
-    We sturen een inloglink naar jan@voorbeeld.nl. Klik op die link om in te loggen. Je hoeft niets over te typen.
-  </p>
+  <p>We sturen een inloglink naar jan@voorbeeld.nl. Klik op die link om in te loggen. Je hoeft niets over te typen.</p>
   <button type="submit">Stuur de inloglink</button>
   ```
 </Guideline>
