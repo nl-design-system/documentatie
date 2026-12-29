@@ -1,4 +1,5 @@
 import type { Loader, LoaderContext } from 'astro/loaders';
+import { normalisePath } from '@nl-design-system-community/documentation-index/src/normalise-path.ts';
 import { getCollection } from 'astro:content';
 import { defineCollection } from 'astro/content/config';
 import { glob } from 'astro/loaders';
@@ -28,7 +29,7 @@ export function customGlob(options: GlobOptions): Loader {
           }
 
           if (result.data.unlisted) {
-            globalThis.unlistedPages.add(`${id}/`);
+            globalThis.unlistedPages.add(normalisePath(id));
           }
         }
       }

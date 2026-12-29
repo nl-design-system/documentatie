@@ -1,3 +1,4 @@
+import { normalisePath } from '@nl-design-system-community/documentation-index/src/normalise-path.ts';
 import { AstroIntegration, AstroIntegrationLogger } from 'astro';
 import { Root } from 'hast';
 import { glob, readFile } from 'node:fs/promises';
@@ -17,8 +18,7 @@ export function reportDeadLinks(
   flag: () => void,
 ) {
   return function plugin() {
-    const normaliseTrailingSlash = (string: string) => `/${string}/`.replaceAll('//', '/');
-    const allPaths = new Set(availablePaths.map(normaliseTrailingSlash));
+    const allPaths = new Set(availablePaths.map(normalisePath));
 
     return function execute(tree: Root) {
       const deadLinks: string[] = [];
@@ -46,7 +46,7 @@ export function reportDeadLinks(
 
         if (isIgnored) return;
 
-        const pathname = normaliseTrailingSlash(url.pathname);
+        const pathname = normalisePath(url.pathname);
         if (!allPaths.has(pathname)) {
           deadLinks.push(url.pathname);
         }
