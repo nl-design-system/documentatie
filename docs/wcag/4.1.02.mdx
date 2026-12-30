@@ -145,47 +145,40 @@ Bij een zelfgemaakt bedieningselement ontbreekt de rol. Hulpsoftware kan dan nie
 
 **Hoe te testen:** inspecteer het element in de accessibility tree van je browser. Heeft het element de juiste rol?
 
+{/* All examples with event handler HTML-attributes are rendered as code. */}
+{/* The Content-Security-Policy does not allow rendering of inline event handlers. */}
+
 <Guideline appearance="dont" title="Een div als knop, zonder toegankelijke rol.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <div className="knop" onClick={() => {}}>
-        Versturen
-      </div>
-    )}
-  </Canvas>
+  ```html
+  <div className="knop" onclick="handleButtonClick()">
+    Versturen
+  </div>
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Een echt button-element, of een div met role='button'.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <>
-        <button onClick={() => {}}>Versturen</button>
-        <div className="knop" role="button" tabIndex="0" onClick={() => {}} onKeyDown={() => {}}>
-          Versturen
-        </div>
-      </>
-    )}
-  </Canvas>
+  ```html
+  <button onclick="handleButtonClick()">Versturen</button>
+  <div className="knop" role="button" tabIndex="0" onclick="handleButtonClick()" onkeydown="handleButtonKeydown()">
+    Versturen
+  </div>
+  ```
 </Guideline>
 
 <Guideline appearance="dont" title="Een zelfgemaakt selectievakje zonder toegankelijke rol.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <div className="checkbox" onClick={() => {}}>
-        <span className="vinkje">✓</span> Ik ga akkoord
-      </div>
-    )}
-  </Canvas>
+  ```html
+  <div className="checkbox" onclick="handleCheckboxClick()">
+    <span className="vinkje">✓</span> Ik ga akkoord
+  </div>
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Een echt checkbox-element.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <label>
-        <input type="checkbox" /> Ik ga akkoord
-      </label>
-    )}
-  </Canvas>
+  ```html
+  <label>
+    <input type="checkbox" onchange="handleCheckboxChange()" /> Ik ga akkoord
+  </label>
+  ```
 </Guideline>
 
 **Wie kan dit oplossen:** een developer vervangt de zelfgemaakte elementen door standaard HTML-elementen, of voegt de juiste `role` en toetsenbordafhandeling toe.
@@ -197,31 +190,29 @@ Een element met de verkeerde rol geeft misleidende informatie aan screenreaderge
 **Hoe te testen:** controleer of het gedrag van het element past bij de rol. Als het naar een andere pagina leidt, hoort het een link te zijn. Als het een actie uitvoert, hoort het een knop te zijn.
 
 <Guideline appearance="dont" title="Een knop die naar een andere pagina leidt.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => <button onClick={() => {}}>Contact</button>}
-  </Canvas>
+  ```html
+  <button onclick="handleButtonClick()">Contact</button>
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Een link voor navigatie naar een andere pagina.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => <a href="/contact">Contact</a>}
-  </Canvas>
+  ```html
+  <a href="/contact">Contact</a>
+  ```
 </Guideline>
 
 <Guideline appearance="dont" title="Een link die een actie uitvoert.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <a href="#" onClick={() => {}}>
-        Verwijderen
-      </a>
-    )}
-  </Canvas>
+  ```html
+  <a href="#" onclick="handleLinkClick()">
+    Verwijderen
+  </a>
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Een knop voor het uitvoeren van een actie.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => <button onClick={() => {}}>Verwijderen</button>}
-  </Canvas>
+  ```html
+  <button onclick="handleButtonClick()">Verwijderen</button>
+  ```
 </Guideline>
 
 **Wie kan dit oplossen:** een developer kiest het juiste HTML-element: `<a>` voor navigatie, `<button>` voor acties.
