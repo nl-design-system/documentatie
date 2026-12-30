@@ -92,10 +92,10 @@ Een veld heeft een `autocomplete`-attribuut, maar met een verkeerde waarde. Een 
 **Hoe te testen:** klik in een veld en accepteer de autocomplete-suggestie van de browser. Worden de juiste gegevens ingevuld? Inspecteer het veld in de <span lang="en">DevTools</span> en controleer of de `autocomplete`-waarde overeenkomt met wat het veld vraagt.
 
 <Guideline appearance="dont" title="Verkeerde autocomplete-waarde">
-    ```html
-    <label for="family-name">Achternaam</label>
-    <input type="text" id="family-name" autocomplete="given-name" />
-    ```
+  ```html
+  <label for="family-name">Achternaam</label>
+  <input type="text" id="family-name" autocomplete="given-name" />
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Correcte autocomplete-waarde">
