@@ -94,6 +94,12 @@ Als er geen placeholdertekst met voldoende contrast aanwezig is, moet de rand va
 **Hoe te testen:** meet het contrast van de randkleur van het invoerveld met de achtergrond. Als er placeholdertekst is met een contrast van minimaal 4,5:1, hoeft de rand niet gemeten te worden.
 
 <Guideline appearance="dont" title="Lichtgrijze rand op wit, contrast 1,5:1.">
+```css
+.invoerveld {
+  border: 1px solid #d9d9d9;
+  background-color: #ffffff;
+}
+```
   <Canvas language="html" defaultExpandedCode>
     {() => (
       <label style={{ display: "block", fontFamily: "system-ui", color: "#1a1a1a" }}>
@@ -113,17 +119,15 @@ Als er geen placeholdertekst met voldoende contrast aanwezig is, moet de rand va
       </label>
     )}
   </Canvas>
-
-```css
-.invoerveld {
-  border: 1px solid #d9d9d9;
-  background-color: #ffffff;
-}
-```
-
 </Guideline>
 
 <Guideline appearance="do" title="Donkerdere rand, contrast 3,1:1.">
+```css
+.invoerveld {
+  border: 1px solid #767676;
+  background-color: #ffffff;
+}
+```
   <Canvas language="html" defaultExpandedCode>
     {() => (
       <label style={{ display: "block", fontFamily: "system-ui", color: "#1a1a1a" }}>
@@ -143,14 +147,6 @@ Als er geen placeholdertekst met voldoende contrast aanwezig is, moet de rand va
       </label>
     )}
   </Canvas>
-
-```css
-.invoerveld {
-  border: 1px solid #767676;
-  background-color: #ffffff;
-}
-```
-
 </Guideline>
 
 **Wie kan dit oplossen:** een designer kiest een donkerdere randkleur. Een developer past de border-kleur aan in CSS.
@@ -162,6 +158,11 @@ Als de onderstreping de enige manier is om aan te geven welke pagina actief is, 
 **Hoe te testen:** meet het contrast van de onderstreping met de achtergrond.
 
 <Guideline appearance="dont" title="Lichtblauwe onderstreping op wit, contrast 2,5:1.">
+```css
+.nav-link--actief {
+  border-bottom: 3px solid #8ab4f8;
+}
+```
   <Canvas language="html" defaultExpandedCode>
     {() => (
       <nav style={{ display: "flex", gap: "1.5rem", fontFamily: "system-ui", padding: "0.5rem 0" }}>
@@ -172,24 +173,9 @@ Als de onderstreping de enige manier is om aan te geven welke pagina actief is, 
     )}
   </Canvas>
 
-```css
-.nav-link--actief {
-  border-bottom: 3px solid #8ab4f8;
-}
-```
-
 </Guideline>
 
 <Guideline appearance="do" title="Donkere onderstreping, contrast 4,6:1.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <nav style={{ display: "flex", gap: "1.5rem", fontFamily: "system-ui", padding: "0.5rem 0" }}>
-        <a href="#" style={{ color: "#1a1a1a", textDecoration: "none" }}>Home</a>
-        <a href="#" aria-current="true" style={{ color: "#1a1a1a", textDecoration: "none", paddingBottom: "0.25rem", borderBottom: "3px solid #2056a5" }}>Contact</a>
-        <a href="#" style={{ color: "#1a1a1a", textDecoration: "none" }}>Over ons</a>
-      </nav>
-    )}
-  </Canvas>
 
 ```css
 .nav-link--actief {
@@ -197,9 +183,42 @@ Als de onderstreping de enige manier is om aan te geven welke pagina actief is, 
 }
 ```
 
+<Canvas language="html" defaultExpandedCode>
+  {() => (
+    <nav style={{ display: "flex", gap: "1.5rem", fontFamily: "system-ui", padding: "0.5rem 0" }}>
+      <a href="#" style={{ color: "#1a1a1a", textDecoration: "none" }}>
+        Home
+      </a>
+      <a
+        href="#"
+        aria-current="true"
+        style={{
+          color: "#1a1a1a",
+          textDecoration: "none",
+          paddingBottom: "0.25rem",
+          borderBottom: "3px solid #2056a5",
+        }}
+      >
+        Contact
+      </a>
+      <a href="#" style={{ color: "#1a1a1a", textDecoration: "none" }}>
+        Over ons
+      </a>
+    </nav>
+  )}
+</Canvas>
+
 </Guideline>
 
 <Guideline appearance="do" title="Combineer meerdere visuele aanwijzingen.">
+
+```css
+.nav-link--actief {
+  border-bottom: 3px solid #2056a5;
+  font-weight: bold;
+}
+```
+
   <Canvas language="html" defaultExpandedCode>
     {() => (
       <nav style={{ display: "flex", gap: "1.5rem", fontFamily: "system-ui", padding: "0.5rem 0" }}>
@@ -209,14 +228,6 @@ Als de onderstreping de enige manier is om aan te geven welke pagina actief is, 
       </nav>
     )}
   </Canvas>
-
-```css
-.nav-link--actief {
-  border-bottom: 3px solid #2056a5;
-  font-weight: bold;
-}
-```
-
 </Guideline>
 
 **Wie kan dit oplossen:** een designer kiest een donkerdere kleur voor de onderstreping of voegt een extra visuele aanduiding toe. Een developer past de CSS aan.
@@ -228,10 +239,19 @@ Als je de standaard browserfocus vervangt door een eigen focusindicator, moet he
 **Hoe te testen:** ga met de Tab-toets door de pagina. Meet het contrast van de focusindicator met de achtergrond op alle plekken waar focus terechtkomt.
 
 <Guideline appearance="dont" title="Lichtblauwe outline op wit, contrast 1,8:1.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <div style={{ padding: "0.75rem 0" }}>
-        <button style={{
+
+```css
+button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px #99ccff;
+}
+```
+
+<Canvas language="html" defaultExpandedCode>
+  {() => (
+    <div style={{ padding: "0.75rem 0" }}>
+      <button
+        style={{
           padding: "0.5rem 1rem",
           fontSize: "1rem",
           outline: "none",
@@ -242,27 +262,30 @@ Als je de standaard browserfocus vervangt door een eigen focusindicator, moet he
           borderRadius: "4px",
           cursor: "pointer",
           fontFamily: "system-ui",
-        }}>
-          Verzenden
-        </button>
-      </div>
-    )}
-  </Canvas>
-
-```css
-button:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px #99ccff;
-}
-```
+        }}
+      >
+        Verzenden
+      </button>
+    </div>
+  )}
+</Canvas>
 
 </Guideline>
 
 <Guideline appearance="do" title="Contrastrijke focusring, contrast 4,6:1.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <div style={{ padding: "0.75rem 0" }}>
-        <button style={{
+
+```css
+button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px #2056a5;
+}
+```
+
+<Canvas language="html" defaultExpandedCode>
+  {() => (
+    <div style={{ padding: "0.75rem 0" }}>
+      <button
+        style={{
           padding: "0.5rem 1rem",
           fontSize: "1rem",
           outline: "none",
@@ -273,23 +296,26 @@ button:focus-visible {
           borderRadius: "4px",
           cursor: "pointer",
           fontFamily: "system-ui",
-        }}>
-          Verzenden
-        </button>
-      </div>
-    )}
-  </Canvas>
-
-```css
-button:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px #2056a5;
-}
-```
+        }}
+      >
+        Verzenden
+      </button>
+    </div>
+  )}
+</Canvas>
 
 </Guideline>
 
 <Guideline appearance="do" title="Twee kleuren om op zowel lichte als donkere achtergronden te werken.">
+
+```css
+button:focus-visible {
+  outline: 2px solid #2056a5;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px #ffffff;
+}
+```
+
   <Canvas language="html" defaultExpandedCode>
     {() => (
       <div style={{ padding: "0.75rem 0" }}>
@@ -311,15 +337,6 @@ button:focus-visible {
       </div>
     )}
   </Canvas>
-
-```css
-button:focus-visible {
-  outline: 2px solid #2056a5;
-  outline-offset: 2px;
-  box-shadow: 0 0 0 4px #ffffff;
-}
-```
-
 </Guideline>
 
 **Wie kan dit oplossen:** een designer kiest een focusringkleur met voldoende contrast op alle achtergronden. Een developer past de focusstijl aan in CSS.
@@ -369,23 +386,6 @@ Als je de standaard browser-checkboxen of -radiobuttons vervangt door eigen ontw
 **Hoe te testen:** meet het contrast van de rand van de checkbox of radiobutton met de achtergrond. Meet ook het contrast van het vinkje of de vulling in de aangevinkte staat.
 
 <Guideline appearance="dont" title="Lichtgrijze rand, contrast 1,9:1 op wit.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontFamily: "system-ui", color: "#1a1a1a" }}>
-        <span style={{
-          width: "20px",
-          height: "20px",
-          border: "2px solid #c0c0c0",
-          borderRadius: "3px",
-          display: "inline-block",
-          backgroundColor: "#ffffff",
-          flexShrink: 0,
-        }}></span>
-        Akkoord met de voorwaarden
-      </label>
-    )}
-  </Canvas>
-
 ```css
 .checkbox-custom {
   width: 20px;
@@ -395,26 +395,28 @@ Als je de standaard browser-checkboxen of -radiobuttons vervangt door eigen ontw
 }
 ```
 
-</Guideline>
-
-<Guideline appearance="do" title="Rand met voldoende contrast, 4,6:1 op wit.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontFamily: "system-ui", color: "#1a1a1a" }}>
-        <span style={{
+<Canvas language="html" defaultExpandedCode>
+  {() => (
+    <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontFamily: "system-ui", color: "#1a1a1a" }}>
+      <span
+        style={{
           width: "20px",
           height: "20px",
-          border: "2px solid #767676",
+          border: "2px solid #c0c0c0",
           borderRadius: "3px",
           display: "inline-block",
           backgroundColor: "#ffffff",
           flexShrink: 0,
-        }}></span>
-        Akkoord met de voorwaarden
-      </label>
-    )}
-  </Canvas>
+        }}
+      ></span>
+      Akkoord met de voorwaarden
+    </label>
+  )}
+</Canvas>
 
+</Guideline>
+
+<Guideline appearance="do" title="Rand met voldoende contrast, 4,6:1 op wit.">
 ```css
 .checkbox-custom {
   width: 20px;
@@ -424,13 +426,40 @@ Als je de standaard browser-checkboxen of -radiobuttons vervangt door eigen ontw
 }
 ```
 
+<Canvas language="html" defaultExpandedCode>
+  {() => (
+    <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontFamily: "system-ui", color: "#1a1a1a" }}>
+      <span
+        style={{
+          width: "20px",
+          height: "20px",
+          border: "2px solid #767676",
+          borderRadius: "3px",
+          display: "inline-block",
+          backgroundColor: "#ffffff",
+          flexShrink: 0,
+        }}
+      ></span>
+      Akkoord met de voorwaarden
+    </label>
+  )}
+</Canvas>
+
 </Guideline>
 
 <Guideline appearance="do" title="Aangevinkte staat: het vinkje moet ook voldoende contrast hebben.">
-  <Canvas language="html" defaultExpandedCode>
-    {() => (
-      <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontFamily: "system-ui", color: "#1a1a1a" }}>
-        <span style={{
+```css
+.checkbox-custom--checked {
+  background-color: #2056a5;
+  border-color: #2056a5;
+}
+```
+
+<Canvas language="html" defaultExpandedCode>
+  {() => (
+    <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontFamily: "system-ui", color: "#1a1a1a" }}>
+      <span
+        style={{
           width: "20px",
           height: "20px",
           border: "2px solid #2056a5",
@@ -444,18 +473,14 @@ Als je de standaard browser-checkboxen of -radiobuttons vervangt door eigen ontw
           fontWeight: "bold",
           lineHeight: "1",
           flexShrink: 0,
-        }}>✓</span>
-        Akkoord met de voorwaarden
-      </label>
-    )}
-  </Canvas>
-
-```css
-.checkbox-custom--checked {
-  background-color: #2056a5;
-  border-color: #2056a5;
-}
-```
+        }}
+      >
+        ✓
+      </span>
+      Akkoord met de voorwaarden
+    </label>
+  )}
+</Canvas>
 
 </Guideline>
 
