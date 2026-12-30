@@ -21,11 +21,248 @@ Ben je afnemer van de bibliotheken? Dan zie je hier welke updates zijn doorgevoe
 
 Wil je meer weten over hoe je deze changelog gebruikt? Bekijk dan de [uitleg over de changelog voor Figma bibliotheken](/handboek/designer/werken-met-figma-changelog). En wil je weten wat de versienummers precies betekenen? Lees dan over [versiebeheer](/handboek/designer/design-tokens-versiebeheer).
 
-Hulpvideo's:
+**Hulpvideo's**
 
 - [Component met design tokens overnemen in Figma](https://youtu.be/RZA4WtAGK1Y)
 - [Versienummer wijzigen in Figma](https://youtu.be/PPPT6oxIdWo)
 - [Changesets voor designers](https://youtu.be/A68Ntz4qlAE)
+
+## 25.6.0
+
+30 december 2026
+
+### Candidate component 'Text Input' toegevoegd
+
+Candidate component 'Text Input' is toegevoegd aan de bibliotheek.
+
+- [Bekijk Text Input in de NL Design System - Bibliotheek](https://www.figma.com/design/FqAr99wvrlHxTJYAHkFRQN/NL-Design-System---Bibliotheek?node-id=859-981).
+- Open Tokens Studio.
+- Ga naar de tokenset `text-input`.
+- Hernoem deze tokenset naar `components/text-input/utrecht`
+- Dupliceer de tokenset die nu 'utrecht' als naam heeft en geef deze de naam `components/text-input/nl`.
+- Positioneer de 'nl' tokenset boven de 'utrecht' tokenset.
+- Vervang de design tokens in de 'nl' tokenset voor onderstaande design tokens.
+
+```json
+{
+  "nl": {
+    "text-input": {
+      "background-color": {
+        "$type": "color",
+        "$value": "{basis.form-control.background-color}"
+      },
+      "border-color": {
+        "$type": "color",
+        "$value": "{basis.form-control.border-color}"
+      },
+      "border-radius": {
+        "$type": "dimension",
+        "$value": "{basis.form-control.border-radius}"
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{basis.form-control.border-width}"
+      },
+      "box-shadow": {
+        "$type": "boxShadow",
+        "$value": {
+          "x": "0px",
+          "y": "0px",
+          "blur": "0px",
+          "spread": "0px",
+          "color": "#000000",
+          "type": "innerShadow"
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{basis.form-control.color}"
+      },
+      "font-family": {
+        "$type": "fontFamilies",
+        "$value": "{basis.form-control.font-family}"
+      },
+      "font-size": {
+        "$type": "fontSizes",
+        "$value": "{basis.form-control.font-size}"
+      },
+      "font-weight": {
+        "$type": "fontWeights",
+        "$value": "{basis.form-control.font-weight}"
+      },
+      "line-height": {
+        "$type": "lineHeights",
+        "$value": "{basis.form-control.line-height}"
+      },
+      "min-block-size": {
+        "$type": "dimension",
+        "$value": "{basis.pointer-target.min-block-size}"
+      },
+      "min-inline-size": {
+        "$type": "dimension",
+        "$value": "{basis.pointer-target.min-inline-size}"
+      },
+      "padding-block-end": {
+        "$type": "dimension",
+        "$value": "{basis.form-control.padding-block-end}"
+      },
+      "padding-block-start": {
+        "$type": "dimension",
+        "$value": "{basis.form-control.padding-block-start}"
+      },
+      "padding-inline-end": {
+        "$type": "dimension",
+        "$value": "{basis.form-control.padding-inline-end}"
+      },
+      "padding-inline-start": {
+        "$type": "dimension",
+        "$value": "{basis.form-control.padding-inline-start}"
+      },
+      "autocomplete-button": {
+        "inline-size": {
+          "$type": "dimension",
+          "$value": "44px"
+        }
+      },
+      "value": {
+        "xs": {
+          "inline-size": {
+            "$type": "dimension",
+            "$value": "58px",
+            "$description": "6ch"
+          }
+        },
+        "sm": {
+          "inline-size": {
+            "$type": "dimension",
+            "$value": "134px",
+            "$description": "14ch"
+          }
+        },
+        "md": {
+          "inline-size": {
+            "$type": "dimension",
+            "$value": "192px",
+            "$description": "20ch"
+          }
+        },
+        "lg": {
+          "inline-size": {
+            "$type": "dimension",
+            "$value": "307px",
+            "$description": "32ch"
+          }
+        },
+        "xl": {
+          "inline-size": {
+            "$type": "dimension",
+            "$value": "460px",
+            "$description": "48ch"
+          }
+        }
+      },
+      "placeholder": {
+        "color": {
+          "$type": "color",
+          "$value": "{basis.form-control.placeholder.color}"
+        }
+      },
+      "active": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.active.background-color}"
+        },
+        "border-width": {
+          "$type": "dimension",
+          "$value": "{basis.form-control.active.border-width}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.form-control.active.color}"
+        }
+      },
+      "disabled": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.disabled.background-color}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.disabled.border-color}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.form-control.disabled.color}"
+        }
+      },
+      "focus": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.focus.background-color}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.focus.border-color}"
+        },
+        "border-width": {
+          "$type": "dimension",
+          "$value": "{basis.form-control.focus.border-width}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.form-control.focus.color}"
+        }
+      },
+      "hover": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.hover.background-color}"
+        },
+        "border-width": {
+          "$type": "dimension",
+          "$value": "{basis.form-control.hover.border-width}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.form-control.hover.color}"
+        }
+      },
+      "invalid": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.invalid.background-color}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.invalid.border-color}"
+        },
+        "border-width": {
+          "$type": "dimension",
+          "$value": "{basis.form-control.invalid.border-width}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.form-control.invalid.color}"
+        }
+      },
+      "read-only": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.read-only.background-color}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{basis.form-control.read-only.border-color}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{basis.form-control.read-only.color}"
+        }
+      }
+    }
+  }
+}
+```
 
 ## 25.5.0
 
@@ -242,7 +479,7 @@ Candidate component 'Unordered List' is toegevoegd aan de bibliotheek.
 
 De verticale uitlijning van de componenten Date Input, Password Input en Text Input is aangepast van 'top' naar 'center'. Daarmee komt de uitlijning overeen met het gedrag in code.
 
-Wat moet je doen?
+**Wat moet je doen?**
 
 - Ga naar de pagina '[Date Input](https://www.figma.com/design/FqAr99wvrlHxTJYAHkFRQN/NL-Design-System---Bibliotheek?node-id=27654-33780)' in de Bibliotheek.
 - Selecteer bij elke variant de layer 'input'.
@@ -257,35 +494,45 @@ Wat moet je doen?
 
 Er zijn nieuwe basis-tokens toegevoegd. Hiermee kun je onder andere een vloeiende schaal gebruiken in het thema van jouw organisatie. Daarnaast zijn 2 basis-tokens uitgefaseerd.
 
-De volgende basis-tokens zijn verwijderd:
+**De volgende basis-tokens zijn verwijderd:**
 
 - `basis.text.font-family.default`
 - `basis.text.font-weight.default`
 
-De volgende basis-tokens zijn toegevoegd:
+**De volgende basis-tokens zijn toegevoegd:**
 
-- Font-family
-  - `basis.text.font-family.primary`
-  - `basis.text.font-family.secondary`
-- Font-weight
-  - `basis.text.font-weight.normal`
-  - `basis.text.font-weight.semi-bold`
-- Font-size
-  - `basis.text.font-size.min.sm` tot `basis.text.font-size.min.4xl` - `basis.text.font-size.max.sm` tot `basis.text.font-size.max.4xl`
-- Size
-  - `basis.size.min.5xs` tot `basis.size.min.2xl`
-  - `basis.size.max.5xs` tot `basis.size.max.2xl`
-- Icon-size
-  - `basis.size.icon.min.sm` tot `basis.size.icon..min.4xl`
-  - `basis.size.icon.max.sm` tot `basis.size.icon.max.4xl`
+Font-family
 
-Wat moet je doen?
+- `basis.text.font-family.primary`
+- `basis.text.font-family.secondary`
+
+Font-weight
+
+- `basis.text.font-weight.normal`
+- `basis.text.font-weight.semi-bold`
+
+Font-size
+
+- `basis.text.font-size.min.sm` tot `basis.text.font-size.min.4xl`
+- `basis.text.font-size.max.sm` tot `basis.text.font-size.max.4xl`
+
+Size
+
+- `basis.size.min.5xs` tot `basis.size.min.2xl`
+- `basis.size.max.5xs` tot `basis.size.max.2xl`
+
+Icon-size
+
+- `basis.size.icon.min.sm` tot `basis.size.icon..min.4xl`
+- `basis.size.icon.max.sm` tot `basis.size.icon.max.4xl`
+
+**Wat moet je doen?**
 
 - [Bekijk de basis-tokens in de NL Design System - Bibliotheek](https://www.figma.com/design/FqAr99wvrlHxTJYAHkFRQN/NL-Design-System---Bibliotheek?node-id=21501-5391).
 - [Bekijk de video 'Changelog: Basis-tokens uitbreiding'](https://youtu.be/9sjvAQVYYhA) waarin wordt uitgelegd hoe je deze uitbreiding zelf kunt doorvoeren.
 - Hieronder vind je de bijbehorende design tokens als json code.
 
-JSON code voor font-size:
+**JSON code voor font-size:**
 
 ```json
 "font-size": {
@@ -387,7 +634,7 @@ JSON code voor font-size:
 },
 ```
 
-JSON code voor space:
+**JSON code voor space:**
 
 ```json
 "space": {
@@ -1041,7 +1288,7 @@ JSON code voor space:
 },
 ```
 
-JSON code voor icon-size:
+**JSON code voor icon-size:**
 
 ```json
 "icon": {
@@ -1150,7 +1397,7 @@ JSON code voor icon-size:
 }
 ```
 
-JSON code voor size:
+**JSON code voor size:**
 
 ```json
 "size": {
@@ -1290,7 +1537,7 @@ JSON code voor size:
   },
 ```
 
-JSON code voor preset: Viewport - Large:
+**JSON code voor preset: Viewport - Large:**
 
 ```json
 {
@@ -1589,7 +1836,7 @@ JSON code voor preset: Viewport - Large:
 }
 ```
 
-JSON code voor preset: Project type - Information dense:
+**JSON code voor preset: Project type - Information dense:**
 
 ```json
 {
