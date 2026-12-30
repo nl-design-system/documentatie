@@ -6,6 +6,9 @@ importers:
   .:
     configDependencies: {}
     packageManagerDependencies:
+      '@pnpm/exe':
+        specifier: 12.28.0
+        version: 12.28.0
       pnpm:
         specifier: 12.28.0
         version: 12.28.0
@@ -100,6 +103,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@pnpm/exe@12.28.0':
+    resolution: {integrity: sha512-gx04wtHmx/pKPSoF+bE5PDS0CGpS+GLfPePAVIndgysNL3O1YDkta7NM8IXIhA7vigQ5ezB8jDHZCrIrxRz6pA==}
+    engines: {node: '>=18'}
+    hasBin: true
+
   pnpm@12.28.0:
     resolution: {integrity: sha512-Hb5zvDuXWpKAPLWLXmXnYawi5gmQ5rxbXYm3PfYW7sdKruX4MpDd1ij+wpiP6Gn7+4gRf2iiyGxdElvatzITaQ==}
     engines: {node: '>=18'}
@@ -154,6 +162,25 @@ snapshots:
 
   '@pnpm/exe.win32-x64@12.28.0':
     optional: true
+
+  '@pnpm/exe@12.28.0':
+    optionalDependencies:
+      '@pnpm/exe.android-arm64': 12.28.0
+      '@pnpm/exe.android-x64': 12.28.0
+      '@pnpm/exe.darwin-arm64': 12.28.0
+      '@pnpm/exe.darwin-x64': 12.28.0
+      '@pnpm/exe.freebsd-x64': 12.28.0
+      '@pnpm/exe.linux-arm64': 12.28.0
+      '@pnpm/exe.linux-arm64-musl': 12.28.0
+      '@pnpm/exe.linux-loong64': 12.28.0
+      '@pnpm/exe.linux-ppc64': 12.28.0
+      '@pnpm/exe.linux-riscv64': 12.28.0
+      '@pnpm/exe.linux-s390x': 12.28.0
+      '@pnpm/exe.linux-x64': 12.28.0
+      '@pnpm/exe.linux-x64-musl': 12.28.0
+      '@pnpm/exe.netbsd-x64': 12.28.0
+      '@pnpm/exe.win32-arm64': 12.28.0
+      '@pnpm/exe.win32-x64': 12.28.0
 
   pnpm@12.28.0:
     optionalDependencies:
@@ -426,8 +453,8 @@ importers:
         specifier: 9.2.0
         version: 9.2.0
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 17.0.0
-        version: 17.0.0
+        specifier: 17.1.0
+        version: 17.1.0
       '@nl-design-system/component-progress':
         specifier: 1.1.26
         version: 1.1.26
@@ -863,8 +890,8 @@ importers:
         specifier: 3.1.1
         version: 3.1.1
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 17.0.0
-        version: 17.0.0
+        specifier: 17.1.0
+        version: 17.1.0
       '@nl-design-system/component-progress':
         specifier: 1.1.26
         version: 1.1.26
@@ -983,8 +1010,8 @@ importers:
         specifier: workspace:*
         version: link:../wcag-data
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 17.0.0
-        version: 17.0.0
+        specifier: 17.1.0
+        version: 17.1.0
       '@rijkshuisstijl-community/card-css':
         specifier: 1.0.0
         version: 1.0.0
@@ -3288,8 +3315,8 @@ packages:
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2':
     resolution: {integrity: sha512-nIgtDusYF1UpiefHojQCJ7BhT3dlH5xBDGfB0j4MG9WlJaFK4rXuSpZMWlpmxe6KgRotUXL6k5QLbJ6aGCVZxg==}
 
-  '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0':
-    resolution: {integrity: sha512-VFHnPZaFQCr5AvabF96DI+Gz3XXWA5wOYI7I1HCCIXt/qek6eFj7v82GpsIzgt4ErWdbrkyXBUGQDjg//F4eJQ==}
+  '@nl-design-system-unstable/voorbeeld-design-tokens@17.1.0':
+    resolution: {integrity: sha512-+yCbPC/rxLy1AuCWNg8eC3UEgEU4WT19WzOdWecXcglWxhBsyxt5PFxge5CNxdIE1KgMtbIHw61wUg9mcAImrA==}
 
   '@nl-design-system/component-progress@1.1.21':
     resolution: {integrity: sha512-NPwFLi2MAP1mv9qV61MzFag8B8p6xNIBNEev2OQPe5xdF/qm5bD+CSKCySiwyb02y9oceqo5VpbXkK1goKy13g==}
@@ -12888,7 +12915,7 @@ snapshots:
 
   '@nl-design-system-unstable/postcss-remove-unused-design-tokens@0.0.2': {}
 
-  '@nl-design-system-unstable/voorbeeld-design-tokens@17.0.0': {}
+  '@nl-design-system-unstable/voorbeeld-design-tokens@17.1.0': {}
 
   '@nl-design-system/component-progress@1.1.21': {}
 
