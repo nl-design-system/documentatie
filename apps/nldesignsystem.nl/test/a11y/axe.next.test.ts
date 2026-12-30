@@ -40,9 +40,16 @@ async function verifyPageAccessibility(page: Page, pathname: string): Promise<vo
 
   violations.push(results);
 
-  const violationsWhichFail = results.violations
-    .filter((v) => CONFIG.failOnImpact.includes(v.impact || ''))
-    .map((violation) => `[${violation.id}] ${violation.description}`);
+  const violationsWhichFail = results.violations.filter((v) => CONFIG.failOnImpact.includes(v.impact || ''));
 
-  expect(violationsWhichFail).toEqual([]);
+  const violationsWhichFailSummaries = violationsWhichFail.map(
+    (violation) => `[${violation.id}] ${violation.description}`,
+  );
+
+  if (violationsWhichFail.length > 0) {
+    console.log(violationsWhichFail);
+    console.log(violationsWhichFail.map((violation) => violation.nodes));
+  }
+
+  expect(violationsWhichFailSummaries).toEqual([]);
 }

@@ -23,6 +23,8 @@ keywords:
 import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
 import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
 import { Guideline } from "@nl-design-system-community/documentation-components/src/components/Guideline";
+import { Canvas } from "@nl-design-system-community/documentation-components/src/components/Canvas/Canvas";
+import { Button } from "@nl-design-system-community/documentation-components/src/button/button.tsx";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
 import disclaimer from "./_wcag-disclaimer.md?raw";
 import wcagFooterInfo from "./_wcag_footer_info.md?raw";
@@ -105,24 +107,46 @@ Het getal waarmee je dit meet, staat in een ander succescriterium. Een focusindi
 **Hoe te testen:** ga met <kbd>Tab</kbd> naar een element en bekijk of de focusindicator opvalt. Test op alle achtergrondkleuren die op de website voorkomen. Gebruik een contrasttool om het contrast te meten.
 
 <Guideline appearance="dont" title="Lichtgrijze outline op witte achtergrond.">
-    ```css
-    :root {
-      background-color: white;
-    }
 
-    button:focus-visible {
-      outline: 1px solid lightgray;
-    }
-    ```
+```css
+:root {
+  background-color: white;
+}
 
+:focus-visible {
+  outline: 1px solid lightgray;
+}
+```
+
+  <Canvas language="html">
+    {() => (
+  <p>
+    Lees verder op <a href="https://example.com/a" style="outline: 1px solid lightgray">pagina A</a> of op <a href="https://example.com/b">pagina B</a>.
+    </p>
+    )}
+  </Canvas>
 </Guideline>
 
 <Guideline appearance="do" title="Outline met voldoende contrast door currentColor.">
-    ```css
-    button:focus-visible {
-      outline: 2px solid currentColor;
-    }
-    ```
+  ```css
+  :root {
+    background-color: white;
+  }
+
+:focus-visible {
+outline: 1px solid currentColor;
+}
+
+````
+
+<Canvas language="html">
+  {() => (
+<p>
+  Lees verder op <a href="https://example.com/a" style="outline: 1px solid currentColor">pagina A</a> of op <a href="https://example.com/b">pagina B</a>.
+  </p>
+  )}
+</Canvas>
+
 </Guideline>
 
 **Wie kan dit oplossen:** een developer past de kleur van de focusindicator aan zodat die voldoende contrast heeft met de achtergrond.
@@ -134,35 +158,43 @@ Een element met een donkere achtergrondkleur, een achtergrondafbeelding of een v
 **Hoe te testen:** ga met <kbd>Tab</kbd> naar elementen met een donkere achtergrond of afbeelding. Is de focusindicator zichtbaar?
 
 <Guideline appearance="dont" title="Zwarte outline op een element met zwarte achtergrond.">
-
-<div aria-hidden="true">
-  <span
-    style={{
-      backgroundColor: "black",
-      color: "white",
-      padding: "8px 16px",
-      display: "inline-block",
-      outline: "2px solid black",
-      outlineOffset: "0px",
-    }}
-  >
-    Lees meer
-  </span>
-</div>
-
 ```css
 a:focus-visible {
   outline: 2px solid black;
   background-color: black;
   color: white;
 }
-```
+````
 
+  <Canvas language="html">
+    {() => (
+      <span
+        style={{
+          backgroundColor: "black",
+          color: "white",
+          padding: "8px 16px",
+          display: "inline-block",
+          outline: "2px solid black",
+          outlineOffset: "0px",
+        }}
+      >
+        Lees meer
+      </span>
+    )}
+  </Canvas>
 </Guideline>
 
 <Guideline appearance="do" title="Witte outline met offset op een element met zwarte achtergrond.">
-
-<div aria-hidden="true">
+  ```css
+  a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
+    background-color: black;
+    color: white;
+  }
+  ```
+  <Canvas language="html">
+    {() => (
   <span
     style={{
       backgroundColor: "black",
@@ -175,17 +207,8 @@ a:focus-visible {
   >
     Lees meer
   </span>
-</div>
-
-```css
-a:focus-visible {
-  outline: 2px solid white;
-  outline-offset: 2px;
-  background-color: black;
-  color: white;
-}
-```
-
+    )}
+  </Canvas>
 </Guideline>
 
 **Wie kan dit oplossen:** een developer kiest een outline-kleur die contrasteert met het element.
@@ -197,57 +220,59 @@ Een negatieve `outline-offset` duwt de outline naar binnen, onder de achtergrond
 **Hoe te testen:** ga met <kbd>Tab</kbd> naar elementen met een gekleurde achtergrond. Controleer in de DevTools of `outline-offset` op een negatieve waarde staat.
 
 <Guideline appearance="dont" title="Negatieve offset duwt de outline onder de achtergrondkleur van het element.">
-
-<div aria-hidden="true">
-  <span
-    style={{
-      backgroundColor: "black",
-      color: "white",
-      padding: "8px 16px",
-      display: "inline-block",
-      outline: "2px solid black",
-      outlineOffset: "-4px",
-    }}
-  >
-    Lees meer
-  </span>
-</div>
-
-```css
-a:focus-visible {
-  outline: 2px solid black;
-  outline-offset: -4px;
-  background-color: black;
-  color: white;
-}
-```
-
+  ```css
+  a:focus-visible {
+    outline: 2px solid black;
+    outline-offset: -4px;
+    background-color: black;
+    color: white;
+  }
+  ```
+  <Canvas language="html">
+    {() => (
+      <div style={{
+        backgroundColor: "black",
+        color: "white",
+        paddingInline: "var(--basis-space-inline-lg)",
+        paddingBlock: "var(--basis-space-block-lg)",
+      }}>
+      <button
+        type="button"
+        style={{
+          outline: "2px solid black",
+          outlineOffset: "-4px",
+        }}
+      >
+        Lees meer
+      </button>
+      </div>
+    )}
+  </Canvas>
 </Guideline>
 
 <Guideline appearance="do" title="Positieve offset creëert ruimte zodat de outline zichtbaar is.">
-
-<div aria-hidden="true">
-  <span
-    style={{
-      backgroundColor: "black",
-      color: "white",
-      padding: "8px 16px",
-      display: "inline-block",
-      outline: "2px solid black",
-      outlineOffset: "2px",
-    }}
-  >
-    Lees meer
-  </span>
-</div>
-
-```css
-a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
-```
-
+  ```css
+  a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+  ```
+  <Canvas language="html">
+    {() => (
+      <span
+        style={{
+          backgroundColor: "black",
+          color: "white",
+          padding: "8px 16px",
+          display: "inline-block",
+          outline: "2px solid black",
+          outlineOffset: "2px",
+        }}
+      >
+        Lees meer
+      </span>
+    )}
+  </Canvas>
 </Guideline>
 
 **Wie kan dit oplossen:** een developer past de `outline-offset` aan naar een positieve waarde.
@@ -259,31 +284,31 @@ De focusindicator wordt afgesneden als de omlijning buiten de rand van een omlig
 **Hoe te testen:** ga met <kbd>Tab</kbd> naar interactieve elementen die in een container met afgeronde hoeken of een vaste hoogte staan. Controleer of de focusindicator volledig zichtbaar is.
 
 <Guideline appearance="dont" title="Overflow hidden snijdt de focus-outline af">
-    ```css
-    .card {
-      overflow: hidden;
-      border-radius: 8px;
-    }
-    ```
+  ```css
+  .card {
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Voldoende padding voor de outline">
-    ```css
-    .card {
-      overflow: hidden;
-      border-radius: 8px;
-      padding: 4px;
-    }
-    ```
+  ```css
+  .card {
+    overflow: hidden;
+    border-radius: 8px;
+    padding: 4px;
+  }
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Outline vervangen door een inset box-shadow">
-    ```css
-    .card a:focus-visible {
-      outline: none;
-      box-shadow: inset 0 0 0 2px currentColor;
-    }
-    ```
+  ```css
+  .card a:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 2px currentColor;
+  }
+  ```
 </Guideline>
 
 **Wie kan dit oplossen:** een developer voegt padding toe aan de container of gebruikt een `box-shadow` in plaats van een `outline`.
@@ -307,11 +332,11 @@ searchForm.addEventListener("submit", () => {
 </Guideline>
 
 <Guideline appearance="dont" title="Outline via JavaScript verwijderen op een invoerveld.">
-    ```javascript
-    searchField.addEventListener("focus", () => {
-      searchField.style.outline = "none";
-    });
-    ```
+  ```javascript
+  searchField.addEventListener("focus", () => {
+    searchField.style.outline = "none";
+  });
+  ```
 </Guideline>
 
 Als je dit soort code tegenkomt, zoek dan eerst uit waarom het is toegevoegd. Vaak is het een poging om een visueel probleem op te lossen, zoals een ongewenste omlijning bij muisklikken. De oplossing is dan niet om de code zonder meer te verwijderen, maar om het onderliggende probleem anders op te lossen, bijvoorbeeld met `:focus-visible` in plaats van `outline: none` via JavaScript.
@@ -325,22 +350,22 @@ De focusindicator bestaat alleen uit een kleurverandering, zoals tekst die blauw
 **Hoe te testen:** bekijk de focusindicator in grijswaarden (gebruik de DevTools-optie "Emulate vision deficiencies" > "Achromatopsia"). Is het verschil tussen gefocust en niet-gefocust nog zichtbaar?
 
 <Guideline appearance="dont" title="Alleen kleurverandering">
-    ```css
-    a:focus-visible {
-      outline: none;
-      color: blue;
-    }
-    ```
+  ```css
+  a:focus-visible {
+    outline: none;
+    color: blue;
+  }
+  ```
 </Guideline>
 
 <Guideline appearance="do" title="Kleurverandering in combinatie met outline">
-    ```css
-    a:focus-visible {
-      outline: 2px solid currentColor;
-      outline-offset: 2px;
-      color: #0066cc;
-    }
-    ```
+  ```css
+  a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+    color: #0066cc;
+  }
+  ```
 </Guideline>
 
 **Wie kan dit oplossen:** een developer voegt een vormverandering toe aan de focusstijl.
