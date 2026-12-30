@@ -71,7 +71,7 @@
     "globals": "15.15.0",
     "husky": "9.1.7",
     "lint-staged": "15.5.2",
-    "npm-check-updates": "22.2.9",
+    "npm-check-updates": "23.1.0",
     "npm-package-json-lint": "8.0.0",
     "npm-run-all": "4.1.5",
     "prettier": "3.8.1",
