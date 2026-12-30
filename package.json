@@ -28,7 +28,7 @@
     "clean:generated": "rimraf dist/ tmp/",
     "clean:workspaces": "pnpm run --recursive clean",
     "serve": "pnpm --filter @nl-design-system/website run preview",
-    "serve:test-report": "pnpm exec playwright show-report tmp/playwright-html-report",
+    "serve:test-report": "pnpm exec playwright show-report apps/nldesignsystem.nl/tmp/playwright-html-report",
     "lint": "npm-run-all --continue-on-error lint:**",
     "lint:css": "stylelint --allow-empty-input '**/*.{css,scss}'",
     "lint:js": "eslint",
@@ -48,8 +48,12 @@
     "update-minor": "npm-check-updates --configFileName .ncurc.minor.mjs",
     "update-major": "npm-check-updates --configFileName .ncurc.major.mjs",
     "publish:argos": "argos upload ./tmp/screenshots",
-    "test-update": "npm-run-all --sequential clean lint build",
     "test": "npm-run-all test:**",
+    "test-content": "pnpm --filter @nl-design-system/website run test-content",
+    "test-csp": "pnpm --filter @nl-design-system/website run test-csp",
+    "test-e2e": "pnpm --filter @nl-design-system/website run test-e2e",
+    "test-seo": "pnpm --filter @nl-design-system/website run test-seo",
+    "test-update": "npm-run-all --sequential clean lint build",
     "test:workspace": "pnpm run --recursive test"
   },
   "devDependencies": {
