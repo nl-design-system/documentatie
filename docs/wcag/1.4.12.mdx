@@ -29,6 +29,7 @@ keywords:
 import Markdown from "@nl-design-system-community/documentation-components/src/markdown/markdown.astro";
 import { Note } from "@nl-design-system-community/documentation-components/src/note/note";
 import { Guideline } from "@nl-design-system-community/documentation-components/src/components/Guideline";
+import { Canvas } from "@nl-design-system-community/documentation-components/src/components/Canvas/Canvas";
 import CTAGebruikersonderzoek from "./_cta_gebruikersonderzoek.md";
 import disclaimer from "./_wcag-disclaimer.md?raw";
 import wcagFooterInfo from "./_wcag_footer_info.md?raw";
@@ -59,38 +60,61 @@ export const demoLabel = {
 
 ## Uitleg
 
-## Uitleg
-
 <Summary />
 
-Een bezoeker zet de afstanden ruimer en de pagina moet bruikbaar blijven bij vier minimumwaarden:
+## Voorbeelden
 
-- regelhoogte, ook wel regelafstand: minstens 1,5 keer de lettergrootte;
-- afstand tussen alinea's: minstens 2 keer de lettergrootte;
-- letterafstand: minstens 0,12 keer de lettergrootte;
-- woordafstand: minstens 0,16 keer de lettergrootte.
+Enkele stukjes tekst, met de minimumwaarden toegepast:
 
-Hetzelfde stukje tekst, met en zonder de minimumwaarden toegepast:
+<Guideline appearance="do" title="De tekst is leesbaar met een 12% grotere letter-afstand.">
+  <Canvas language="html">
+    {() => (
+      <div style="letter-spacing: 0.12em">
+        <p>Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen.</p>
+      </div>
+    )}
+  </Canvas>
+</Guideline>
 
-<div
-  aria-hidden="true"
-  style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 16, marginBlock: 24 }}
->
-  <div style={{ ...demoSurface, border: "1px solid rgba(0,0,0,0.1)" }}>
-    <span style={demoLabel}>Standaard</span>
-    <p style={{ margin: 0, marginBottom: "1em" }}>
-      De bezoeker past de afstand tussen letters, woorden, regels en alinea's aan.
-    </p>
-    <p style={{ margin: 0 }}>Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen.</p>
-  </div>
-  <div style={{ ...demoSurface, border: "1px solid rgba(0,0,0,0.1)" }}>
-    <span style={demoLabel}>Minimumwaarden 1.4.12</span>
-    <p style={{ margin: 0, marginBottom: "2em", ...tekstafstand }}>
-      De bezoeker past de afstand tussen letters, woorden, regels en alinea's aan.
-    </p>
-    <p style={{ margin: 0, ...tekstafstand }}>Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen.</p>
-  </div>
-</div>
+<Guideline appearance="do" title="De tekst is leesbaar met een 16% grotere woord-afstand.">
+  <Canvas language="html">
+    {() => (
+      <div style="word-spacing: 0.12em">
+        <p>Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen.</p>
+      </div>
+    )}
+  </Canvas>
+</Guideline>
+
+<Guideline appearance="do" title="De tekst is leesbaar met een regelhoogte van 1,5 keer de lettergrootte.">
+  <Canvas language="html">
+    {() => (
+      <div>
+        <p style="line-height: 2">
+          Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen. Zo wordt de tekst leesbaarder voor wie moeite
+          heeft met lezen. Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen.
+        </p>
+      </div>
+    )}
+  </Canvas>
+</Guideline>
+
+<Guideline appearance="do" title="De tekst is leesbaar met 2 keer de lettergrootte als afstand tussen alinea's.">
+  <Canvas language="html">
+    {() => (
+      <div>
+        <p style="margin-block-end: 2em;">
+          Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen. Zo wordt de tekst leesbaarder voor wie moeite
+          heeft met lezen. Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen.
+        </p>
+        <p style="margin-block-start: 2em;">
+          Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen. Zo wordt de tekst leesbaarder voor wie moeite
+          heeft met lezen. Zo wordt de tekst leesbaarder voor wie moeite heeft met lezen.
+        </p>
+      </div>
+    )}
+  </Canvas>
+</Guideline>
 
 ## Veelgemaakte fouten
 
@@ -104,13 +128,13 @@ Een container heeft een vaste hoogte in pixels. Bij de standaard regelafstand pa
 
 <Guideline appearance="dont" title="Vaste hoogte snijdt de tekst af">
     <div aria-hidden="true" style={demoSurface}>
-      <div style={{height: 160, overflow: "hidden", maxWidth: 260, border: "1px solid rgba(0,0,0,0.15)", padding: 12, ...tekstafstand}}>
+      <div style={{height: '9em', overflow: "hidden", maxWidth: '260px', border: "1px solid rgba(0,0,0,0.15)", padding: 12, ...tekstafstand}}>
         Een productkaart met een korte beschrijving. Bij ruimere regelafstand wordt deze tekst hoger dan de container en valt het laatste deel onder de rand weg.
       </div>
     </div>
     ```css
     .kaart {
-      height: 160px;
+      height: 3em;
       overflow: hidden;
     }
     ```
@@ -118,13 +142,13 @@ Een container heeft een vaste hoogte in pixels. Bij de standaard regelafstand pa
 
 <Guideline appearance="do" title="Minimale hoogte laat de container meegroeien">
     <div aria-hidden="true" style={demoSurface}>
-      <div style={{minHeight: 160, maxWidth: 260, border: "1px solid rgba(0,0,0,0.15)", padding: 12, ...tekstafstand}}>
+      <div style={{minHeight: '9em', maxWidth: '260px', border: "1px solid rgba(0,0,0,0.15)", padding: 12, ...tekstafstand}}>
         Een productkaart met een korte beschrijving. Bij ruimere regelafstand wordt deze tekst hoger dan de container en valt het laatste deel onder de rand weg.
       </div>
     </div>
     ```css
     .kaart {
-      min-height: 160px;
+      min-height: 3em;
     }
     ```
 </Guideline>
@@ -228,10 +252,10 @@ window.addEventListener("load", () => {
 
 <Guideline appearance="do" title="De hoogte volgt de inhoud, ook na een wijziging">
 
-```css
-.example-card {
-  min-block-size: 8rem;
-}
+```javascript
+window.addEventListener("load", () => {
+  card.style.minHeight = `${card.scrollHeight}px`;
+});
 ```
 
 </Guideline>
@@ -242,7 +266,7 @@ Moet de maat toch met JavaScript worden gezet, laat een `ResizeObserver` het scr
 
 ```javascript
 new ResizeObserver(() => {
-  card.style.height = `${card.scrollHeight}px`;
+  card.style.minHeight = `${card.scrollHeight}px`;
 }).observe(card);
 ```
 
