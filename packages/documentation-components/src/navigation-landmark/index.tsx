@@ -29,7 +29,7 @@ export const NavigationLandmark = ({
 }: PropsWithChildren<NavigationLandmarkProps>) => {
   return (
     <nav aria-labelledby={headingId} className={clsx('ma-navigation-landmark', className)} {...restProps}>
-      <HTMLHeading aria-hidden="true" level={headingLevel} className="ma-navigation-landmark__heading">
+      <HTMLHeading aria-hidden="true" id={headingId} level={headingLevel} className="ma-navigation-landmark__heading">
         {heading}
       </HTMLHeading>
       {children}
