@@ -1,0 +1,155 @@
+---
+title: Nieuwsbericht
+page_layout: detail
+description: Een nieuwsbericht pagina toont een afzonderlijk nieuwsbericht over een specifieke gebeurtenis, ontwikkeling of actualiteit. Hiermee kunnen gebruikers zich op de hoogte stellen van het nieuws.
+slug: /templates/layout/nieuwsbericht
+keywords:
+  - voorbeelden
+  - patronen
+  - templates
+---
+
+{/* TODO: De volgorde van de informatie, en de specifieke verwoordingen zijn nog veranderbaar */}
+
+{/* @license CC0-1.0 */}
+import { Card, CardContent, CardIllustration } from "@nl-design-system-community/documentation-components/src/components/CardGroup";
+import { LinkList, LinkListLink } from "@nl-design-system-community/documentation-components/src/link-list/link-list";
+import { Heading } from "@nl-design-system-community/documentation-components/src/heading/heading";
+import { Link } from "@nl-design-system-community/documentation-components/src/link/link";
+import { Paragraph } from "@nl-design-system-community/documentation-components/src/paragraph/paragraph";
+import { BrandIcon } from "@nl-design-system-community/documentation-components/src/components/BrandIcon";
+
+Een nieuwsbericht pagina toont een afzonderlijk nieuwsbericht over een specifieke gebeurtenis, ontwikkeling of actualiteit. Hiermee kunnen gebruikers zich op de hoogte stellen van het nieuws.
+
+Ook bekend als Nieuwsartikel, Artikelpagina.
+
+{/* TODO: In de toekomst willen we dat dit een HTML Image kan zijn, net als bij Rijkshuisstijl Community, waar de template gerendered word in het klein als HTML Image. */}
+
+<img className={""} src={"/voorbeelden/placeholder.png"} alt={""} style={{ width: "100%" }} />
+
+## Paginastructuur
+
+De pagina bestaat uit de volgorde onderdelen, in volgorde van boven naar beneden:
+
+- Page Header
+- Breadcrumb
+- Article / Content Header
+  - Heading 1
+  - Metadata (publicatiedatum)
+  - Lead Paragraph
+- Hero Image
+- Article Body
+- Spotlight / Note (newsletter)
+- Section Heading
+- News Card (3x)
+- Page Footer
+
+## Doelgroepen en in welke context
+
+- Bewoners van de gemeente die geinteresseerd zijn in wat er gaande is in de gemeente en de website bekijken om nieuwsberichten te lezen.
+- Bezoekers die geinteresseerd zijn in een specifiek onderwerp waarvan ze weten dat het gaande is is in de gemeente en de website bekijken om nieuwsberichten te lezen.
+- Bewoners van de gemeente die een bericht (post of mail) hebben gekregen over dit nieuwsbericht, en het nieuwsbericht komen lezen.
+- Bezoekers van andere websites waar dit bericht is gelinked, en het nieuwsbericht komen lezen.
+
+## Gebruikersdoelen
+
+- Meer te weten komen over een actuele gebeurtenis of ontwikkeling.
+- Aanvullende informatie vinden over het onderwerp.
+- Achterhalen welke mogelijkheden er zijn om naar aanleiding van het nieuws actie te ondernemen.
+
+## Gebruikersreizen
+
+Introductietekst.
+
+{/* Note: Al dit soort dingen willen we als checklist. Zodat zowel random persoon als bijvoorbeeld agents de checklists zonder extra context kunnen controleren. Dit soort dingen zouden we ook kunnen opslaan, net als de acceptatiecriteria in Candidate, zodat journeys makkelijk gedeeld kunnen worden tussen templates. */}
+
+### Specifieke user journeys
+
+- Op de hoogte blijven van nieuws: homepagina → nieuwsoverzicht bekijken → nieuwsbericht selecteren → nieuwsbericht lezen.
+- Gericht informatie zoeken: anywhere → zoeken naar een onderwerp → relevant nieuwsbericht vinden → nieuwsbericht lezen.
+- Verdiepen in een onderwerp: nieuwsbericht → nieuwsbericht lezen → gerelateerde informatie raadplegen.
+- Actie ondernemen naar aanleiding van nieuws: nieuwsbericht → nieuwsbericht lezen → vervolgmogelijkheden bekijken → actie ondernemen.
+
+### Common user journeys
+
+- Vind een manier om contact op te nemen met de gemeente.
+- Vind de privacy statement.
+- Vind de toegankelijkheid statement.
+- Stel mijn cookies in voor deze site.
+
+## Eisen
+
+In de vorm van een checklist.
+
+Het moet strict kunnen zijn dat elke organisatie de template kan bouwen, dus hier zitten geen specifieke eisen van de organisatie tussen. Deze kunnen terecht in de README van de template van de organisatie. Zo kan het zijn dat de ene organisatie wel een eis heeft om KVK in de footer te zetten, en de andere niet.
+
+Met gelinkte richtlijnen voor alle gebruikte componenten/dingen zoals koppen.
+Per eis hoe je dit test, ie handmatig, clippy, automatisch, etc.
+Laagdrempelig: bovenin de tabel staan de eisen die het meest kapot gaan.
+Zowel specifiek aan dit template, als algemeen, zoals de Skip Link en HTML landmarks en:
+
+- Paginatitel (verplicht)
+- Contactformulier (niet verplicht)
+- Andere contactmogelijkheden (niet verplicht)
+- Organisatiespecfieke informatie (vrij invulbaar)
+- Als de focus verplaatsen van belang is voor de pagina, dan is dat gedocumenteerd en onderdeel van de end-to-end tests.
+- De pagina moet vertaald kunnen worden, de niet vertaalbare onderdelen zijn gemarkeerd met no translate.
+
+## Do's en Don'ts
+
+## Implementaties
+
+<Card className="ma-implementation-card">
+  <CardContent>
+    <Heading level={3} appearance="level-2">Demodam</Heading>
+    <Heading level={4} appearance="level-4">Figma</Heading>
+    <LinkList>
+      <LinkListLink href="https://www.figma.com/design/FqAr99wvrlHxTJYAHkFRQN/NL-Design-System---Bibliotheek?node-id=153-1138"><BrandIcon brand='figma' />Figma - Start bibliotheek</LinkListLink>
+      <LinkListLink href="https://www.figma.com/design/0J3EiRpZH3LJ0cx396XLNC/NL-Design-System---Bibliotheek---Voorbeeld?node-id=153-1138"><BrandIcon brand='figma' />Figma - Voorbeeld bibliotheek</LinkListLink>
+      <LinkListLink href="https://www.figma.com/design/0J3EiRpZH3LJ0cx396XLNC/NL-Design-System---Bibliotheek---Voorbeeld?node-id=153-1138"><BrandIcon brand='figma' />Figma - Demodam bibliotheek</LinkListLink>
+    </LinkList>
+
+    <Heading level={4} appearance="level-4">Storybook</Heading>
+    <LinkList>
+      <LinkListLink href="https://nl-design-system.github.io/candidate/?path=/docs/css-button--documentatie"><BrandIcon brand='storybook' />Storybook Themes</LinkListLink>
+      <LinkListLink href="https://nl-design-system.github.io/candidate/?path=/docs/css-button--documentatie"><BrandIcon brand='storybook' />Storybook Demodam</LinkListLink>
+    </LinkList>
+
+    <Heading level={4} appearance="level-4">npm</Heading>
+    <LinkList>
+      <LinkListLink href="https://www.npmjs.com/package/@nl-design-system-candidate/button-css"><BrandIcon brand='npm' /> @demodam/article-page</LinkListLink>
+    </LinkList>
+
+    <Heading level={4} appearance="level-4">Theme Wizard</Heading>
+    <LinkList>
+      <LinkListLink href="https://www.npmjs.com/package/@nl-design-system-candidate/button-css"><BrandIcon brand='npm' />Bekijk in de Theme Wizard</LinkListLink>
+    </LinkList>
+
+  </CardContent>
+</Card>
+
+{/* TODO: in geval van Nieuwsbericht laten we dit kopje weg, maar voor de volledigheid in de POC laat ik het staan */}
+
+Gerelateerde templates: Foo, Bar.
+
+## Onderzoek
+
+Introductietekst.
+
+- [Eyetracking Study of Web Readers - Nielsen Norman Group](https://www.nngroup.com/articles/eyetracking-study-of-web-readers/)  
+  Eyetracking onderzoek naar het leesgedrag van gebruikers op online nieuwswebsites. Uit het onderzoek blijkt dat gebruikers nieuwsberichten voornamelijk scannen, waarbij hun aandacht in eerste instantie uitgaat naar titels, samenvattingen en bijschriften. Gebruikers verdiepen zich vervolgens in informatie die voor hen relevant is. Deze inzichten onderbouwen het belang van duidelijke titels, samenvattingen, een scanbare inhoud van het nieuwsbericht en mogelijkheden om zich te oriënteren op de website.
+- ['Give it to me straight': what people need from news on GOV.UK - Government Digital Service](https://insidegovuk.blog.gov.uk/2014/10/10/give-it-to-me-straight-what-people-need-from-news-on-gov-uk/)  
+  Gebruikersonderzoek naar de informatiebehoeften van gebruikers van nieuwsberichten op GOV.UK. Uit het onderzoek blijkt dat gebruikers behoefte hebben aan feitelijke informatie over actuele ontwikkelingen, praktische informatie over veranderingen, achtergrondinformatie en eventuele vervolgstappen.
+- [Onderzoek gemeentelijke communicatiemiddelen - Gemeente Zuidplas](https://www.zuidplas.nl/onderzoek-gemeentelijke-communicatiemiddelen)  
+  Onderzoek naar de behoefte aan gemeentelijke informatie en de kanalen die inwoners daarvoor gebruiken. Van de inwoners die de gemeentelijke website in het afgelopen jaar hebben bezocht, geeft 52% aan dit te hebben gedaan om nieuwsberichten te lezen.
+- [Monitor Ontwikkeling Mediagebruik 2025 - CommunicatieRijk](https://www.communicatierijk.nl/documenten/2026/02/16/monitor-ontwikkeling-mediagebruik-2025)  
+  Onderzoek naar het mediagebruik van Nederlanders rondom overheidsnieuws. Uit het onderzoek blijkt dat 44% van de Nederlanders van 16 jaar en ouder actief op zoek gaat naar nieuws over de overheid en 66% internet gebruikt voor overheidsnieuws.
+- [Gemeente Nijkerk onderzocht communicatievoorkeuren van inwoners - Gemeente Nijkerk](https://www.nijkerk.eu/gemeente-nijkerk-onderzocht-communicatievoorkeuren-van-inwoners)  
+  Onderzoek naar de informatiebehoeften en communicatievoorkeuren van inwoners. Inwoners hebben vooral behoefte aan actuele, begrijpelijke informatie over ontwikkelingen die invloed hebben op hun eigen leefomgeving.
+
+## Help om deze template te verbeteren
+
+We vinden het belangrijk dat de template Nieuwsbericht goed te gebruiken is door iedereen. Help je mee?
+
+- Vul de <Link href="/">GitHub Discussion</Link> aan met de eisen en wensen voor jouw project of organisatie.
+- Draag bij aan de voortgang van Nieuwsbericht door te zorgen dat deze aan meer checkpoints van de <Link href="/handboek/estafettemodel/templates/definition-of-done/">Definition of Done</Link> voldoet. Deze houden we bij in de projectborden bij de <Link href="/">publieke GitHub Backlog</Link>.

@@ -89,6 +89,8 @@ De Storybook omgeving moet te bekijken zijn zonder te hoeven inloggen.
 
 ### Template documentatie beschikbaar voor designers
 
+{/* TODO: Het komt wel vaker voor dat het template niet beschikbaar is binnen de organisatie. Hier moeten we iets mee in deze stap; ofwel motiveren dat het wel degelijk nodig is, of aangeven dat deze stap dan leeg gelaten mag worden. */}
+
 <b>Door wie</b>: iedereen
 
 #### Doel
@@ -120,7 +122,7 @@ De keuzes die in de template zijn gemaakt, zijn navolgbaar doordat duidelijk is 
 - Beschrijf de belangrijkste gebruikssituaties. Maak concreet wat de gebruiker wil bereiken en in welke context. Beschrijf niet vooraf welke route de gebruiker moet volgen.
 - Beschrijf welke functionaliteit en informatie de template biedt om deze doelen te ondersteunen.
 - Beschrijf eventuele varianten en in welke gebruikssituatie je deze toepast.
-- Controleer of er al relevant gebruikersonderzoek beschikbaar is op [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl) en verwijs naar de onderzoeken die de gemaakte keuzes onderbouwen. Bekijk ook de [onderzoeksvoorbeelden van NL Design System](/voorbeelden/onderzoek/).
+- Controleer of er al relevant gebruikersonderzoek beschikbaar is op [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl) en verwijs naar de onderzoeken die de gemaakte keuzes onderbouwen.
 - Leg de beschrijving vast in de documentatie van de template of in de GitHub Discussion.
 
 :::tip[Tip]
@@ -184,6 +186,8 @@ Problemen die gebruikers ervaren bij het uitvoeren van hun taken zijn bekend, zo
 7. Verwerk de belangrijkste bevindingen in de template en herhaal de test waar nodig.
 8. Deel de onderzoeksresultaten op [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/onderzoek-delen/).
 
+{/* TODO: Eerste impressie is dat de eerste drie als overkill voelen en hetzelfde zijn. Maar als ik het eenmaal uitschrijf zijn ze wel degelijk verschillend. Maar ik denk dat er iets verbeterd kan worden in de verwoording. */}
+
 :::tip[Tip]
 
 Een opdracht is bijvoorbeeld: "Je wilt een afspraak maken. Zoek een geschikt moment en rond het maken van de afspraak af."
@@ -238,10 +242,12 @@ Zorg ervoor dat de design tokens voldoen aan de naamgevingsconventie.
 
 Voldoen de gebruikte design tokens aan de naamgeving conventie van NL Design System? Selecteer dan 'Done'.
 Zijn er geen design tokens gebruikt en nodig in de template? Selecteer dan 'Not Needed'.
-
+{/* TODO: Verwerk in de Template projectborden (bestaand en template ervan) dat deze opties bestaan */}
 :::
 
 <b>🚩 Checkpoint</b>: Naamgeving design tokens
+{/* TODO: Bespreek: 
+Ik wil eigenlijk ergens eerder in een stap, net als dat we de Storybook URL meegeven, dat we ergens de GitHub URL meegeven, want dat maakt veel dingen makkelijker om te controleren, bijvoorbeeld dat iets een changelog heeft en dergelijke: https://github.com/Amsterdam/design-system/blob/d503a37bf8a0dafddf6bca62e9fc1156a6723f8d/storybook/src/pages/public/ArticlePage/ArticlePage.stories.tsx#L4 */}
 
 ### Implementatie is volledig vertaalbaar
 
@@ -474,7 +480,7 @@ Door gebruik te maken van Community componenten in de template, voldoet de imple
 - Controleer of er geen huisstijl-specifieke waarden of hardcoded waarden zijn gebruikt die ervoor zorgen dat de template niet goed werkt met een ander thema.
 
 {/* TODO: (dry-run) Geef een duidelijk voorbeeld aan de hand van de dry-run. Dit is bijvoorbeeld niet hetzelfde als de PageComponent. */}
-
+{/* ... */}
 :::tip[Tip]
 
 Soms heeft een template geen specifieke design tokens nodig. Gebruik in dit soort gevallen je gezonde verstand.
@@ -593,6 +599,7 @@ Controleer of de gepubliceerde npm package een versienummer heeft volgens het fo
 Controleer of de Figma template een versienummer heeft volgens het format `major.minor.patch`.
 
 <b>🚩 Checkpoint</b>: Semantic versioning
+{/* TODO: Voeg als optie to "No", omdat we nu enkel "Done" en "In progress" hebben. Bij "No" weet je zeker dat de stap is gechecked, en dat ie dus nog faalt, dus je hoeft niet eerst de stap helemaal uit te voeren om op dezelfde conclusie uit te komen; je kan het direct gaan fixen. */}
 
 ### Changelog wordt gepubliceerd bij nieuwe versies
 
@@ -617,6 +624,7 @@ Controleer of de changelog voor iedere versie minimaal de volgende informatie be
 - Eventuele breaking changes en welke aanpassingen gebruikers moeten doen om de nieuwe versie te kunnen gebruiken.
 
 <b>🚩 Checkpoint</b>: Changelog
+{/* TODO: Voeg als optie to "No", omdat we nu enkel "Done" en "In progress" hebben. Bij "No" weet je zeker dat de stap is gechecked, en dat ie dus nog faalt, dus je hoeft niet eerst de stap helemaal uit te voeren om op dezelfde conclusie uit te komen; je kan het direct gaan fixen. */}
 
 ### Externe developers kunnen bijdragen
 
@@ -636,6 +644,7 @@ Developers die een bugfix willen bijdragen hebben een prettige ervaring die vold
 - Controleer dat er issues gemeld kunnen worden in een publieke issue tracker.
 
 <b>🚩 Checkpoint</b>: Extern bijdragen
+{/* TODO: Voeg als optie to "No", omdat we nu enkel "Done" en "In progress" hebben. Bij "No" weet je zeker dat de stap is gechecked, en dat ie dus nog faalt, dus je hoeft niet eerst de stap helemaal uit te voeren om op dezelfde conclusie uit te komen; je kan het direct gaan fixen. */}
 
 ### Backup van de code
 
@@ -653,7 +662,7 @@ Als de template in een eigen infrastructuur wordt ontwikkeld, stel dan zelf auto
 
 <b>🚩 Checkpoint</b>: Backup code
 
-## 3. Publicatiefase
+## 4. Publicatiefase
 
 ### Beschikbaar in de Storybook met alle NL Design System thema's
 
@@ -664,7 +673,7 @@ Als de template in een eigen infrastructuur wordt ontwikkeld, stel dan zelf auto
 Met het Voorbeeld-thema kan getest worden of de essentiële design tokens in code en design werken.
 
 {/* TODO: (dry-run) Mogelijk is het stuk over de npm package niet relevant, omdat dat vooral voor intern gebruik is. */}
-
+{/* ... */}
 Er wordt aangetoond dat de npm package van de template ook werkt als dependency in andere projecten.
 
 Organisaties die wel een eigen huisstijl hebben, maar geen eigen Storybook, kunnen met visuele regressietests controleren dat nieuwe versies van templates goed blijven werken in combinatie met hun huisstijl. Wanneer een wijziging zichtbaar de bestaande werking van de template verstoort, dan wordt dit automatisch herkend door een visuele regressietest, en de wijziging wordt op die grond afgewezen.
@@ -678,6 +687,7 @@ Voorkomen dat de makers van de template geen externe bijdragen meer willen accep
 Maak de template beschikbaar in de ['Themes' repository](https://github.com/nl-design-system/themes), zodat deze terug te vinden is in de [Storybook met alle NL Design System thema's](https://nl-design-system.github.io/themes/). Andere organisaties kunnen de templates vervolgens gebruiken.
 
 {/* TODO: (dry-run) Uitschrijven tijdens de dry-run, op basis van de stap 'Component beschikbaar voor visuele regressietests' in het Community stappenplan voor organisaties (componenten). */}
+{/* ... */}
 
 <b>🚩 Checkpoint</b>: Theme Storybook URL
 
@@ -736,7 +746,7 @@ Help je mee hem te gebruiken, testen en input te verzamelen in deze discussion?
 
 <b>🚩 Checkpoint</b>: Status
 
-### (dry-run) Informatie van de template bijgewerkt op nldesignsystem.nl
+### Informatie van de template bijgewerkt op nldesignsystem.nl
 
 <b>Door wie</b>: kernteam
 
@@ -770,6 +780,7 @@ build: update template {naam-template} to community status
 ```
 
 {/* TODO: (dry-run) Stappen uitschrijven aan de hand van de dry-run. Templates gebruiken geen component progress, zoals componenten in de stap 'Informatie van de component bijgewerkt op nldesignsystem.nl' in het Community stappenplan voor het kernteam. */}
+{/* ... */}
 
 - Publiceer je branch naar GitHub om een pull request (PR) aan te maken.
 - Ga naar GitHub en gebruik de volgende opzet voor je PR:

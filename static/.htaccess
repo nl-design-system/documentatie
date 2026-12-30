@@ -241,3 +241,5 @@ Redirect 307 "/project/expertteam-digitale-toegankelijkheid/meedenken" "https://
 Redirect 307 "/expertteam-digitale-toegankelijkheid/meedenken" "https://laposta.nl/f/ssrxdc7irqdj"
 
 ErrorDocument 404 /404.html
+
+# TODO: Redirects toevoegen voor de nieuwe Voorbeelden opzet

@@ -23,7 +23,7 @@ export const DocCardList = (props: DocCardListProps) => {
   return (
     <UnorderedList markers={false}>
       {filteredItems.map((page) => {
-        let heading, description, href, lang;
+        let heading, description, href, lang, image;
 
         if (isNavigationItem(page)) {
           heading = page.label;
@@ -48,6 +48,11 @@ export const DocCardList = (props: DocCardListProps) => {
 
         const metadata = (page as { metadata?: string })?.metadata;
 
+        // TODO: this hardcoded img and style should be dynamic and nicely styled
+        if (page.href?.startsWith('/patronen/') || page.href?.startsWith('/templates/')) {
+          image = <img className={''} src={'/voorbeelden/placeholder.png'} alt={''} style={{ width: '200px' }} />;
+        }
+
         return (
           <UnorderedList.Item key={href}>
             <Card
@@ -57,6 +62,7 @@ export const DocCardList = (props: DocCardListProps) => {
               href={href}
               metadata={metadata}
               lang={lang}
+              image={image}
             />
           </UnorderedList.Item>
         );

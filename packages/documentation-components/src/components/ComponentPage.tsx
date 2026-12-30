@@ -65,6 +65,17 @@ export const DefinitionOfDone = ({ component, headingLevel }: ComponentPageSecti
 
 export const Implementations = ({ component, headingLevel }: ComponentPageSectionProps) => {
   const implementations = component && component.projects.filter((project) => !relayProjectIds.includes(project.id));
+
+  // TODO: Om te zien of een Community implementatie bruikbaar is met het start thema en voorbeeld thema, wat alleen word gedaan in het "Kernteam" onderdeel van het Componenten Community stappenplan, willen we dat hier graag weergeven.
+  // Op dit moment kunnen we alleen via het Components - 2 - Community bord zien of iets ook in het Voorbeeld Thema en Start Thema staat.
+  // Terwijl het best mogelijk is dat we het ook voor de niet "Chosen One" component hebben gedaan.
+  const communityProject = component.projects.find((project) => ['COMMUNITY'].includes(project.id));
+  const supportedInKernteamThemes =
+    communityProject &&
+    communityProject.tasks.find((task) => task.name === 'Welk bord')?.checked &&
+    communityProject.tasks.find((task) => task.name === 'Figma URL')?.checked &&
+    communityProject.tasks.find((task) => task.name === 'Welk bord')?.value;
+
   return component && implementations.length ? (
     <CardGroup appearance="large" className="ma-implementation-card-group">
       {implementations
@@ -116,6 +127,9 @@ export const Implementations = ({ component, headingLevel }: ComponentPageSectio
                             : [];
                         })}
                       />
+                    )}
+                    {supportedInKernteamThemes && project.title.endsWith(supportedInKernteamThemes) && (
+                      <p>Beschikbaar in het Start Thema en Voorbeeld Thema.</p>
                     )}
                   </div>
                   {frameworks.length > 0 &&
