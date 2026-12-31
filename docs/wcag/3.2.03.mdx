@@ -93,7 +93,7 @@ In het foute voorbeeld hieronder staat eerst het menu van de homepage en daarna 
 
 Op een pagina waar een menu-item niet van toepassing is, valt dat item weg. De bezoeker vindt de andere items dan nog steeds terug, zolang die hun onderlinge volgorde houden.
 
-**Wie kan dit oplossen:**
+Wie kan dit oplossen:
 
 - Een webredacteur zet de menu-items in het CMS op elke pagina in dezelfde volgorde. Hetzelfde geldt voor de links in de footer.
 - Een developer plaatst de navigatie in één gedeelde template of navigatiecomponent die op elke pagina terugkomt. Dan is de volgorde overal vanzelf gelijk.
@@ -134,7 +134,7 @@ In het foute voorbeeld hieronder staat de zoekfunctie op de eerste pagina in de 
   ```
 </Guideline>
 
-**Wie kan dit oplossen:**
+Wie kan dit oplossen:
 
 - Een webredacteur die de blokken op een pagina zelf plaatst, zet de zoekfunctie, het menu en de inlogknop op elke pagina in dezelfde volgorde.
 - Een developer geeft die onderdelen in de template dezelfde plaats. Dan komt de bezoeker ze ook in dezelfde volgorde tegen bij het lezen van boven naar beneden en bij het gaan met <kbd>Tab</kbd> door de pagina.
@@ -172,7 +172,7 @@ De indeling verandert mee met de schermbreedte. Onderdelen die op een breed sche
     ```
 </Guideline>
 
-**Wie kan dit oplossen:**
+Wie kan dit oplossen:
 
 - Een designer tekent het menu voor smalle schermen in dezelfde volgorde als het menu voor brede schermen.
 - Een developer houdt die volgorde aan in de CSS. Met `order`, `flex-direction: row-reverse`, `flex-direction: column-reverse`, `grid-auto-flow: dense` en losse waarden voor `grid-row` of `grid-column` komen onderdelen op het scherm op een andere plaats te staan dan in de code. Gebruik ze niet om onderdelen om te wisselen.
