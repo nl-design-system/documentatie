@@ -1,5 +1,8 @@
 /* stylelint-disable-next-line selector-class-pattern */
 .voorbeeld-theme {
+  /* Add missing token */
+  --utrecht-table-header-cell-color: var(--utrecht-table-cell-color);
+
   color-scheme: light;
 }
 
