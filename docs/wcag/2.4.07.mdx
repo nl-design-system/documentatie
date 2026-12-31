@@ -215,7 +215,7 @@ a:focus-visible {
 
 ### Negatieve outline-offset verbergt de focusindicator
 
-Een negatieve `outline-offset` duwt de outline naar binnen, onder de achtergrondkleur van het element. De indicator is er technisch wel, maar niet zichtbaar. Dit speelt bij componenten die het volledige scherm of een groot vlak beslaan, zoals een Map, Drawer of fullscreen Dialog.
+Een negatieve `outline-offset` duwt de outline naar binnen, en er is niet voldoende contrast met de achtergrondkleur van het element en met de border-color. De indicator is er technisch wel, maar niet zichtbaar. Dit speelt bij componenten die het volledige scherm of een groot vlak beslaan, zoals een Map, Drawer of fullscreen Dialog.
 
 **Hoe te testen:** ga met <kbd>Tab</kbd> naar elementen met een gekleurde achtergrond. Controleer in de DevTools of `outline-offset` op een negatieve waarde staat.
 
@@ -223,7 +223,7 @@ Een negatieve `outline-offset` duwt de outline naar binnen, onder de achtergrond
   ```css
   a:focus-visible {
     outline: 2px solid black;
-    outline-offset: -4px;
+    outline-offset: -2px;
     background-color: black;
     color: white;
   }
@@ -231,8 +231,6 @@ Een negatieve `outline-offset` duwt de outline naar binnen, onder de achtergrond
   <Canvas language="html">
     {() => (
       <div style={{
-        backgroundColor: "black",
-        color: "white",
         paddingInline: "var(--basis-space-inline-lg)",
         paddingBlock: "var(--basis-space-block-lg)",
       }}>
@@ -240,7 +238,8 @@ Een negatieve `outline-offset` duwt de outline naar binnen, onder de achtergrond
         type="button"
         style={{
           outline: "2px solid black",
-          outlineOffset: "-4px",
+          outlineOffset: "-2px",
+          borderWidth: "2px"
         }}
       >
         Lees meer
