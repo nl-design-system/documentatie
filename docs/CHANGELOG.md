@@ -1,5 +1,18 @@
 # @nl-design-system-unstable/documentation
 
+## 2.3.0
+
+### Minor Changes
+
+- 7668289: Toevoegen acceptatiecriteria voor toegankelijkheid voor Text Area.
+- 330b2b0: Toevoegen acceptatiecriterium 1.3.5 autocomplete voor toegankelijkheid voor Text Area.
+
+### Patch Changes
+
+- Updated dependencies [97a0207]
+- Updated dependencies [4bb76aa]
+  - @nl-design-system-community/documentation-components@3.0.0
+
 ## 2.2.1
 
 ### Patch Changes
